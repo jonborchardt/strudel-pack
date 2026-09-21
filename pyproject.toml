@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strudle-pack"
+version = "0.1.0"
+description = "Make indexed Strudel sample packs from multitrack stems."
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "soundfile>=0.12"]
+
+[project.optional-dependencies]
+voice = ["faster-whisper>=1.1"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+packer = "packer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["packer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
