@@ -1,0 +1,59 @@
+from pathlib import Path
+
+from packer.source import Song, read_midi, role_of, section_at, slug, stem_names
+
+
+def _vlq(n):
+    out = [n & 0x7F]
+    n >>= 7
+    while n:
+        out.append(0x80 | (n & 0x7F))
+        n >>= 7
+    return bytes(reversed(out))
+
+
+def _midi(tpb=480, bpm=120, markers=()):
+    ev = b"\x00\xff\x51\x03" + int(60e6 / bpm).to_bytes(3, "big") + b"\x00\xff\x58\x04\x04\x02\x18\x08"
+    tick = 0
+    for bar, name in markers:
+        t = (bar - 1) * tpb * 4
+        ev += _vlq(t - tick) + b"\xff\x06" + bytes([len(name)]) + name.encode()
+        tick = t
+    ev += b"\x00\xff\x2f\x00"
+    return (b"MThd" + (6).to_bytes(4, "big") + b"\x00\x00\x00\x01" + tpb.to_bytes(2, "big")
+            + b"MTrk" + len(ev).to_bytes(4, "big") + ev)
+
+
+def test_read_midi_six_eight(tmp_path):
+    p = tmp_path / "x.mid"
+    raw = _midi(bpm=132, markers=[(1, "start")]).replace(bytes.fromhex("ff58040402"), bytes.fromhex("ff58040603"))
+    p.write_bytes(raw)
+    bpm, bpb, markers = read_midi(p)
+    assert bpm == 132 and bpb == 3.0 and markers == [(1, "start")]
+
+
+def test_read_midi(tmp_path):
+    p = tmp_path / "x.mid"
+    p.write_bytes(_midi(bpm=122, markers=[(1, "intro"), (9, "v1"), (25, "ch1")]))
+    bpm, bpb, markers = read_midi(p)
+    assert round(bpm) == 122 and bpb == 4 and markers == [(1, "intro"), (9, "v1"), (25, "ch1")]
+
+
+def test_roles():
+    assert role_of("Lead Voc") == "vocal" and role_of("BV") == "vocal" and role_of("LV") == "vocal"
+    assert role_of("Drums") == "drums" and role_of("Tamb") == "perc" and role_of("Vostok Bass") == "bass"
+    assert role_of("Gtr Riff") == "guitar" and role_of("Piano") == "keys" and role_of("Drone") == "drone"
+    assert role_of("Xpander") == "synth" and role_of("Breakdown") == "other" and role_of("Lo Tone") == "synth"
+    assert role_of("weirdGtr") == "guitar"
+
+
+def test_stem_names_strip_shared_prefix():
+    assert stem_names(["LITS Flute", "LITS Piano", "LITS Voc", "Lights Amb"]) == ["flute", "piano", "voc", "lights-amb"]
+    assert stem_names(["Corona Radiata Drone", "Corona Radiata Gtr"]) == ["drone", "gtr"]
+    assert slug("999,999 Bass") == "999-999-bass"
+
+
+def test_section_at():
+    song = Song(id="x", title="x", dir=Path("."), bpm=120, beats_per_bar=4, markers=[(1, "intro"), (9, "v1")], stems=[])
+    assert section_at(song, 1) == "intro" and section_at(song, 8) == "intro"
+    assert section_at(song, 9) == "v1" and section_at(song, 40) == "v1"
