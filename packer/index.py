@@ -20,7 +20,7 @@ then play a clip by its `sound` name: `s("discipline_drums_l2_003")`, or a bank 
 Banks: `<pack>_<stem>` (every clip of a stem), `<pack>_<stem>_<kind>`. Kinds: `l1`/`l2`/`l4` are 1/2/4-bar loops cut on the
 song's bar grid (`bars` tells Strudel how long they are at the song tempo), `hit` is a detected burst with a little tail,
 `ph` is a sung phrase with its `transcript`. `file` is relative to `packs/`. `index.json` has the same records as JSON,
-plus strudle-bench's axes per clip (`density brightness weight space articulation aggression groove variation organicness
+plus strudel-bench's axes per clip (`density brightness weight space articulation aggression groove variation organicness
 width register`, 0..1 as a percentile of the whole store, .5 = middle) and the vocabulary words they spell (`feel`, `moods`).
 """
 
@@ -54,7 +54,7 @@ def build_index(packs_dir: Path) -> dict[str, Any]:
 
 
 def add_axes(clips: list[dict[str, Any]]) -> None:
-    """Each strudle axis as the clip's percentile rank of its metric across every clip that has it (ties share the
+    """Each strudel-bench axis as the clip's percentile rank of its metric across every clip that has it (ties share the
     middle of their run), then the words those values spell. Clips without metrics get None. Raw metrics are dropped."""
     for axis, metric in AXES.items():
         vals = sorted(c["metrics"][metric] for c in clips if c["metrics"].get(metric) is not None)

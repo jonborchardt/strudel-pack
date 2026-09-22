@@ -134,7 +134,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
 
     song_info = {"id": song.id, "title": song.title, "album": song.album, "bpm": song.bpm, "beats_per_bar": song.beats_per_bar, "markers": song.markers}
     manifest = {
-        "packer": {"name": "strudle-pack", "version": __version__},
+        "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "song": song_info, "sourceDir": str(song.dir), "license": LICENSE, "config": asdict(cfg),
         "bytes": sum(p.stat().st_size for p in pack_dir.rglob("*.wav")),

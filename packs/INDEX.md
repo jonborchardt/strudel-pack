@@ -6,7 +6,7 @@ then play a clip by its `sound` name: `s("discipline_drums_l2_003")`, or a bank 
 Banks: `<pack>_<stem>` (every clip of a stem), `<pack>_<stem>_<kind>`. Kinds: `l1`/`l2`/`l4` are 1/2/4-bar loops cut on the
 song's bar grid (`bars` tells Strudel how long they are at the song tempo), `hit` is a detected burst with a little tail,
 `ph` is a sung phrase with its `transcript`. `file` is relative to `packs/`. `index.json` has the same records as JSON,
-plus strudle-bench's axes per clip (`density brightness weight space articulation aggression groove variation organicness
+plus strudel-bench's axes per clip (`density brightness weight space articulation aggression groove variation organicness
 width register`, 0..1 as a percentile of the whole store, .5 = middle) and the vocabulary words they spell (`feel`, `moods`).
 
 | pack | title | bpm | clips | MB | sections |

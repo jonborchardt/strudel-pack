@@ -1,4 +1,4 @@
-# strudle-pack design
+# strudel-pack design
 
 Turn the Nine Inch Nails *The Slip* multitracks (10 songs, 98 timeline-aligned stereo 44.1 kHz 16-bit WAV stems, a MIDI file per song with BPM and section markers) into Strudel sample packs, one per song, fully indexed so an AI agent can find a clip by role, section, bars or lyric text.
 
@@ -18,7 +18,7 @@ packer/           the code: python -m packer build <nin-dir> [--out packs]
   index.py        packs/index.json + packs/INDEX.md over every pack
   server.py       stdlib http server for the repo root       (from mvp)
   cli.py          build / index / serve
-packs/<song>/     output, strudle-bench user-pack layout:
+packs/<song>/     output, strudel-bench user-pack layout:
   <sound>/<sound>-001.wav   a sound with numbered variants (s("discipline_drums:3"))
   pack.json       { deploy, license, source, bpm, samples: { name: { bars } } }
   strudel.json    plain Strudel sample map, _base "./"

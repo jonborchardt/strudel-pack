@@ -1,5 +1,5 @@
-"""strudle-bench's vocabulary, copied from E:/github2/strudle/lib (descriptors.json, overlays.json). Refresh by copying
-again; the words are theirs so a shopper's request and strudle's own describeAxes agree."""
+"""strudel-bench's vocabulary, copied from https://github.com/jonborchardt/strudel-bench lib/ (descriptors.json, overlays.json). Refresh by copying
+again; the words are theirs so a shopper's request and strudel-bench's own describeAxes agree."""
 from __future__ import annotations
 
 import json
@@ -9,14 +9,14 @@ _HERE = Path(__file__).parent
 DESCRIPTORS: dict[str, dict[str, float]] = json.loads((_HERE / "descriptors.json").read_text(encoding="utf-8"))
 OVERLAYS: dict[str, dict[str, float]] = json.loads((_HERE / "overlays.json").read_text(encoding="utf-8"))
 
-# axis -> the metric that measures it, as declared in strudle's lib/axes.mjs (drive has none there; register is ours, from pitch)
+# axis -> the metric that measures it, as declared in strudel-bench's lib/axes.mjs (drive has none there; register is ours, from pitch)
 AXES = {"density": "onsetsPerSec", "brightness": "centroidHz", "weight": "lowRatio", "space": "tail", "articulation": "crest",
         "aggression": "flatness", "groove": "swing", "variation": "novelty", "organicness": "jitter", "width": "width",
         "register": "pitchHz"}
 
 
 def describe(axes: dict[str, float | None], min_dist: float = 0.15) -> list[str]:
-    """Port of strudle's describeAxes: for each axis at least `min_dist` from .5, the descriptor whose main axis it is,
+    """Port of strudel-bench's describeAxes: for each axis at least `min_dist` from .5, the descriptor whose main axis it is,
     in that direction; "very" when .35 or more away."""
     words = []
     for axis, v in axes.items():

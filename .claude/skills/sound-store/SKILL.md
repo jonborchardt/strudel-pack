@@ -1,14 +1,14 @@
 ---
 name: sound-store
-description: Shop for Strudel samples from the strudle-pack store (Nine Inch Nails "The Slip" stems cut into bar-exact loops, hits and transcribed vocal phrases). Use when a song, riff or Strudel project in this repo needs real drum/bass/guitar/synth loops or sung phrases, when the user mentions strudle-pack, NIN, The Slip, or "the sound store", or asks to add / export / pull in a sample pack. Searches the catalog, picks a subset, exports it as a self-contained pack folder into this repo.
+description: Shop for Strudel samples from the strudel-pack store (Nine Inch Nails "The Slip" stems cut into bar-exact loops, hits and transcribed vocal phrases). Use when a song, riff or Strudel project in this repo needs real drum/bass/guitar/synth loops or sung phrases, when the user mentions strudel-pack, NIN, The Slip, or "the sound store", or asks to add / export / pull in a sample pack. Searches the catalog, picks a subset, exports it as a self-contained pack folder into this repo.
 ---
 
 # Sound store
 
-The store is a separate clone of `strudle-pack`. Default location: `E:\github2\strudle-pack`. If it is not there, ask for the path. Everything below runs from that directory with its venv:
+The store is a separate clone of `strudel-pack`. Default location: `E:\github2\strudel-pack`. If it is not there, ask for the path. Everything below runs from that directory with its venv:
 
 ```
-cd /d E:\github2\strudle-pack
+cd /d E:\github2\strudel-pack
 .venv\Scripts\python -m packer <command>
 ```
 
@@ -24,7 +24,7 @@ Two Nine Inch Nails multitrack releases (CC BY-NC-SA 3.0, attribution required, 
 
 Sound names look like `discipline_drums_l2_015`: `<song>_<stem>_<kind>_<nnn>`. Every clip record has: `sound pack title album bpm stem role kind bars seconds startBar section rmsDb peakDb transcript file`. `section` is the song's own marker label at that bar (`Chorus 1`, `a2`, `Drm break`), `rmsDb` is loudness (higher is louder), `role` is one of `vocal drums perc bass guitar keys strings winds drone synth other` (guitar includes banjo and mandolin; keys includes vibes, kalimba, dulcimer, mellotron; drone includes the Ghosts saarang and atmosphere stems).
 
-**Feel columns, in strudle-bench's own vocabulary.** Each clip also carries the strudle axes as 0..1 percentiles of the whole store (0.5 is the middle clip): `density brightness weight space articulation aggression groove variation organicness width register` (register only on tonal stems). They are measured with a port of strudle's `lib/analyze.mjs`, so a request like "darker, punchier" maps straight onto them: `brightness="<.3"`, `articulation=">.7"`. Two list columns spell them as words, using strudle's descriptors and overlays: `feel` (dark, bright, punchy, smooth, sparse, busy, heavy, light, spacious, dry, wide, narrow, swung, straight, human, mechanical, aggressive; *very* when far out) and `moods` (sad, happy, ominous, euphoric, hypnotic, chaotic, playful, cinematic). Vocal phrases add `pitchHz`, `pitchRange` (semitones spanned; under 3 is a held note, over 7 a melodic line) and `wordsPerSec` (over 3 is spoken or rapped, under 1.5 is sung slowly).
+**Feel columns, in strudel-bench's own vocabulary.** Each clip also carries the strudel-bench axes as 0..1 percentiles of the whole store (0.5 is the middle clip): `density brightness weight space articulation aggression groove variation organicness width register` (register only on tonal stems). They are measured with a port of strudel-bench's `lib/analyze.mjs`, so a request like "darker, punchier" maps straight onto them: `brightness="<.3"`, `articulation=">.7"`. Two list columns spell them as words, using strudel-bench's descriptors and overlays: `feel` (dark, bright, punchy, smooth, sparse, busy, heavy, light, spacious, dry, wide, narrow, swung, straight, human, mechanical, aggressive; *very* when far out) and `moods` (sad, happy, ominous, euphoric, hypnotic, chaotic, playful, cinematic). Vocal phrases add `pitchHz`, `pitchRange` (semitones spanned; under 3 is a held note, over 7 a melodic line) and `wordsPerSec` (over 3 is spoken or rapped, under 1.5 is sung slowly).
 
 When the user's brief is in that vocabulary ("something ominous and sparse", "a punchy dark drum loop"), filter on `feel=` / `moods=` first, then tighten with an axis number. When the brief is about content ("a chorus bass line", "the line about falling"), start from `role`, `section`, `transcript`.
 
@@ -66,7 +66,7 @@ Sound names and filters can mix; the result is their union. `<pack-name>` is you
   LICENSE-ASSETS.md    keep it with the audio
 ```
 
-- **strudle-bench repo** (`samples/user/` exists, songs use `song({...})`): export straight into `samples/user/<pack-name>/`, add `packs: ['<pack-name>']` to the song, run `npm run check`. `--deploy` if the pack should ship with the Pages build (the license allows it; attribution is in the folder).
+- **strudel-bench repo** (`samples/user/` exists, songs use `song({...})`): export straight into `samples/user/<pack-name>/`, add `packs: ['<pack-name>']` to the song, run `npm run check`. `--deploy` if the pack should ship with the Pages build (the license allows it; attribution is in the folder).
 - **Any other Strudel project**: export anywhere it will be served, then `samples('<url>/<pack-name>/strudel.json', '<url>/<pack-name>/')` (the map, then its folder). Set `setcps(<bpm>/60/<beats per cycle>)` from the song's bpm so the loops line up.
 
 Re-running `export` into the same folder adds files and rewrites the JSON to the new selection only, so export the full wanted set in one command. Never edit the wavs; never commit them without the LICENSE-ASSETS.md beside them.

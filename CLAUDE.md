@@ -1,4 +1,4 @@
-# strudle-pack
+# strudel-pack
 
 A sound store: multitrack stems in, one Strudel sample pack per song out, plus a catalog other repos shop from. Nine Inch Nails *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0, are the stock. README.md has the human walkthrough; this file is what an agent working in this repo needs.
 
@@ -28,8 +28,8 @@ Use the venv: `.venv\Scripts\python -m packer ...`.
 - `packer/source.py` finds songs (folder per song, `*.wav` stems, first `*.mid` for bpm / meter / markers), names stems, assigns roles.
 - `packer/loops.py`, `segmentation.py`, `analysis.py`, `audio.py`: bar-grid loops, activity hits, RMS, WAV I/O.
 - `packer/voice.py`: faster-whisper phrases with word times (optional dependency).
-- `packer/pack.py`: writes one pack folder. `packer/features.py`: numpy port of strudle's `lib/analyze.mjs` plus pitch; `analyze_pack` writes `metrics` on each manifest clip. `packer/index.py`: folds manifests into the catalog and turns metrics into the 0..1 axes (percentile over the store), `feel` and `moods`.
-- `packer/vocab/`: strudle's `descriptors.json` and `overlays.json`, copied, plus `describe` (their `describeAxes` rule) and `moods`. `AXES` there maps axis → metric. Refresh by copying the JSON again; do not edit the words here.
+- `packer/pack.py`: writes one pack folder. `packer/features.py`: numpy port of strudel-bench's `lib/analyze.mjs` plus pitch; `analyze_pack` writes `metrics` on each manifest clip. `packer/index.py`: folds manifests into the catalog and turns metrics into the 0..1 axes (percentile over the store), `feel` and `moods`.
+- `packer/vocab/`: strudel-bench's `descriptors.json` and `overlays.json`, copied, plus `describe` (their `describeAxes` rule) and `moods`. `AXES` there maps axis → metric. Refresh by copying the JSON again; do not edit the words here.
 - `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all.
 - `site/`: static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
 - `.claude/skills/sound-store/`: the skill a *different* repo's agent uses to shop here. Keep it in step with `find` / `export` flags.
@@ -37,9 +37,9 @@ Use the venv: `.venv\Scripts\python -m packer ...`.
 ## Conventions
 
 - Sound name = `<pack>_<stem>_<kind>_<nnn>` with `-` → `_`; pack id = song title slug, with the track number prepended when titles collide within the source (`1-ghosts-i`). Album comes from the folder name (`song_title` in source.py) and rides in `song.album` everywhere a license is written. Kinds: `l1` `l2` `l4` loops (bar-exact), `hit`, `ph` (phrase with transcript).
-- Catalog columns beyond the basics: eleven axes (`density brightness weight space articulation aggression groove variation organicness width register`, 0..1, None when unmeasured), `feel` and `moods` (lists of strudle words), `pitchHz`, `pitchRange`, `wordsPerSec`. Adding a metric: compute it in `features.analyze`, map it in `vocab.AXES` if it is an axis, add it to `METRIC_KEYS` in index.py if it deserves a raw column, then to `NUMERIC` in store.py and `COLS` in site/index.html. Raw `metrics` never reach index.json.
+- Catalog columns beyond the basics: eleven axes (`density brightness weight space articulation aggression groove variation organicness width register`, 0..1, None when unmeasured), `feel` and `moods` (lists of strudel-bench words), `pitchHz`, `pitchRange`, `wordsPerSec`. Adding a metric: compute it in `features.analyze`, map it in `vocab.AXES` if it is an axis, add it to `METRIC_KEYS` in index.py if it deserves a raw column, then to `NUMERIC` in store.py and `COLS` in site/index.html. Raw `metrics` never reach index.json.
 - Axes are percentiles over the whole store, not per role. A build or `analyze` of one pack shifts every clip's percentile a little; that is expected.
-- Exported packs follow strudle-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudle's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
+- Exported packs follow strudel-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudel-bench's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
 - Reuse what is here before writing a helper (audio/segmentation come from the multitrack-compiler-mvp). Clips are never normalized or resampled.
 - Every module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
 - License is CC BY-NC-SA 3.0, attribution Nine Inch Nails; every pack and every export carries LICENSE-ASSETS.md. Do not drop it.

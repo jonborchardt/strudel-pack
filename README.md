@@ -1,4 +1,4 @@
-# strudle-pack
+# strudel-pack
 
 A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack stems into sample packs, one per song, and keeps a catalog an AI agent (or you) can search by role, section, bar length, lyric or feel. Built for the Nine Inch Nails multitrack releases: *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0.
 
@@ -65,7 +65,7 @@ packs/discipline/
   drums/drums-l2-003.wav       <stem>/<stem>-<kind>-NNN.wav          (gitignored)
   lead-voc/lead-voc-ph-012.wav
   strudel.json                 the Strudel sample map: banks + one name per clip
-  pack.json                    strudle-bench user-pack file: license, source, song, samples { name: { sound, bars } }
+  pack.json                    strudel-bench user-pack file: license, source, song, samples { name: { sound, bars } }
   manifest.json                everything: source sha256, seconds, bars, section, levels, transcripts, words
   LICENSE-ASSETS.md
 ```
@@ -88,7 +88,7 @@ s("discipline_drums:0")               // every drum clip, loops then hits
 sound  pack  title  album  bpm  stem  role  kind  bars  seconds  startBar  section  rmsDb  peakDb  transcript  file
 ```
 
-plus, per clip, the **feel**: strudle-bench's axes and the words they spell.
+plus, per clip, the **feel**: strudel-bench's axes and the words they spell.
 
 ```
 density brightness weight space articulation aggression groove variation organicness width register   0..1 each
@@ -110,9 +110,9 @@ python -m packer find role=vocal kind=ph pitchRange=">7" wordsPerSec="<1.5"   # 
 
 Filters are `key=value` over any clip column. Text matches as a case-insensitive substring (a list column like `feel` matches any of its words); numbers take `=`, `>x` or `<x`. Every filter must hold.
 
-## Feel: the strudle-bench vocabulary, measured
+## Feel: the strudel-bench vocabulary, measured
 
-[strudle-bench](../strudle) describes music with twelve axes in 0..1 (0.5 is baseline) and words that move them: *dark* is brightness −0.3, *punchy* is articulation +0.4, *sparse* is density −0.35, *ominous* is a mood over several. Ten of the axes have a measurement in its `lib/analyze.mjs`, the code its Verify card runs on renders. `packer/features.py` is a numpy port of that file, metric for metric, so a clip's numbers are the ones strudle would measure back:
+[strudel-bench](https://github.com/jonborchardt/strudel-bench) describes music with twelve axes in 0..1 (0.5 is baseline) and words that move them: *dark* is brightness −0.3, *punchy* is articulation +0.4, *sparse* is density −0.35, *ominous* is a mood over several. Ten of the axes have a measurement in its `lib/analyze.mjs`, the code its Verify card runs on renders. `packer/features.py` is a numpy port of that file, metric for metric, so a clip's numbers are the ones strudel-bench would measure back:
 
 | axis | metric | what it reads |
 |---|---|---|
@@ -128,17 +128,17 @@ Filters are `key=value` over any clip column. Text matches as a case-insensitive
 | width | width | side/mid energy |
 | register | pitchHz | autocorrelation pitch, tonal stems only |
 
-`drive` has no honest measurement in strudle either, so it is left out. Each axis is the clip's **percentile within the whole store** (so brightness 0.9 is brighter than 90% of every clip here, and 0.5 is the middle), computed at index time. `feel` applies strudle's own `describeAxes` rule with a vendored copy of its `descriptors.json` (`packer/vocab/`): every axis at least 0.15 from the middle names its strongest word, *very* at 0.35. `moods` are the overlays (`overlays.json`) whose direction the clip's axes agree with. Vocal phrases add `pitchHz`, `pitchRange` (semitones between the 10th and 90th percentile) and `wordsPerSec`.
+`drive` has no honest measurement in strudel-bench either, so it is left out. Each axis is the clip's **percentile within the whole store** (so brightness 0.9 is brighter than 90% of every clip here, and 0.5 is the middle), computed at index time. `feel` applies strudel-bench's own `describeAxes` rule with a vendored copy of its `descriptors.json` (`packer/vocab/`): every axis at least 0.15 from the middle names its strongest word, *very* at 0.35. `moods` are the overlays (`overlays.json`) whose direction the clip's axes agree with. Vocal phrases add `pitchHz`, `pitchRange` (semitones between the 10th and 90th percentile) and `wordsPerSec`.
 
-The raw metrics live on each clip in `manifest.json` under `metrics`; `build` measures a pack as it cuts it, and `python -m packer analyze [--only id]` re-measures the packs already on disk and rebuilds the catalog. The vocabulary is copied, not linked: when strudle's words change, copy the two JSON files again.
+The raw metrics live on each clip in `manifest.json` under `metrics`; `build` measures a pack as it cuts it, and `python -m packer analyze [--only id]` re-measures the packs already on disk and rebuilds the catalog. The vocabulary is copied, not linked: when strudel-bench's words change, copy the two JSON files again.
 
 ## Shopping: take a subset into another repo
 
 This repo is the store; other repos keep only what they use. `export` copies chosen clips into one self-contained pack folder:
 
 ```
-python -m packer export ..\strudle\samples\user\nin-slip  discipline_drums_l2_015 discipline_bass_l2_009  pack=discipline kind=ph
-python -m packer export ..\strudle\samples\user\nin-slip  role=drums kind=l2 section=chorus --dry-run   # list, copy nothing
+python -m packer export ..\strudel-bench\samples\user\nin-slip  discipline_drums_l2_015 discipline_bass_l2_009  pack=discipline kind=ph
+python -m packer export ..\strudel-bench\samples\user\nin-slip  role=drums kind=l2 section=chorus --dry-run   # list, copy nothing
 ```
 
 Arguments are sound names and/or `find` filters (all filters apply together); the two sets are unioned. The folder gets:
@@ -146,13 +146,13 @@ Arguments are sound names and/or `find` filters (all filters apply together); th
 ```
 nin-slip/
   discipline_drums_l2_015.wav       one loose wav per sound, named after the sound   → s("discipline_drums_l2_015")
-  pack.json                         { deploy, license, source, samples: { <sound>: { bars } } }   strudle-bench user pack
+  pack.json                         { deploy, license, source, samples: { <sound>: { bars } } }   strudel-bench user pack
   strudel.json                      { <sound>: "<sound>.wav" }                                     plain Strudel: samples('<url>/strudel.json')
   manifest.json                     the clips' catalog records (song, stem, bar, section, transcript) and the songs' tempo + markers
   LICENSE-ASSETS.md                 CC BY-NC-SA 3.0, attribution Nine Inch Nails
 ```
 
-In a [strudle-bench](../strudle) repo the destination is `samples/user/<pack>/`, the song declares `packs: ['<pack>']`, and `npm run check` will confirm every sound resolves. `--deploy` writes `deploy: true` so the pack ships with a Pages build. Sound names carry the song id, so packs exported from different songs never collide; two exports of the same clip into two pack folders would.
+In a [strudel-bench](https://github.com/jonborchardt/strudel-bench) repo the destination is `samples/user/<pack>/`, the song declares `packs: ['<pack>']`, and `npm run check` will confirm every sound resolves. `--deploy` writes `deploy: true` so the pack ships with a Pages build. Sound names carry the song id, so packs exported from different songs never collide; two exports of the same clip into two pack folders would.
 
 An agent in another repo does this through the skill in [.claude/skills/sound-store/SKILL.md](.claude/skills/sound-store/SKILL.md): copy that folder into the other repo's `.claude/skills/` (or into `~/.claude/skills/` to have it everywhere) and tell it where this clone lives.
 
@@ -174,4 +174,4 @@ python -m packer serve          # the same server in the foreground
 
 ## Origin
 
-The audio core (RMS windows, region merge, WAV I/O, CORS server) comes from the multitrack-compiler-mvp. What changed: bar-grid loops from the MIDI tempo, vocal transcription, strudle-bench pack layout, a cross-pack catalog, find/export, and no review UI.
+The audio core (RMS windows, region merge, WAV I/O, CORS server) comes from the multitrack-compiler-mvp. What changed: bar-grid loops from the MIDI tempo, vocal transcription, strudel-bench pack layout, a cross-pack catalog, find/export, and no review UI.

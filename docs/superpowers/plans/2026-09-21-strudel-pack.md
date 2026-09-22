@@ -1,4 +1,4 @@
-# strudle-pack Implementation Plan
+# strudel-pack Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -8,7 +8,7 @@
 
 **Tech Stack:** Python 3.11+, numpy, soundfile, faster-whisper (optional, CPU, model `small`), @strudel/web from CDN in the browser. No node.
 
-**Spec:** `docs/superpowers/specs/2026-09-21-strudle-pack-design.md`
+**Spec:** `docs/superpowers/specs/2026-09-21-strudel-pack-design.md`
 
 ## Global Constraints
 
@@ -40,7 +40,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "strudle-pack"
+name = "strudel-pack"
 version = "0.1.0"
 description = "Make indexed Strudel sample packs from multitrack stems."
 requires-python = ">=3.11"

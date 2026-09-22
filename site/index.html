@@ -1,19 +1,19 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>strudle-pack · packs</title>
+<title>strudel-pack · packs</title>
 <link rel="stylesheet" href="site.css">
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a><a href="../packs/INDEX.md">INDEX.md</a></nav>
 <h1>Packs</h1>
 <p class="muted" id="summary">loading packs/index.json…</p>
-<p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff. <b>feel</b> and <b>moods</b> are strudle-bench vocabulary words (dark, punchy, sparse, ominous…) spelled from the axis columns, each 0..1 as a percentile of the whole store: <code>brightness &lt;.3</code> is the darkest third.</p>
+<p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff. <b>feel</b> and <b>moods</b> are strudel-bench vocabulary words (dark, punchy, sparse, ominous…) spelled from the axis columns, each 0..1 as a percentile of the whole store: <code>brightness &lt;.3</code> is the darkest third.</p>
 <div class="topscroll" id="topscroll"><div></div></div>
 <div class="tablewrap" id="wrap"><table id="t"><thead></thead><tbody></tbody></table></div>
 <p class="muted" id="more"></p>
 <script>
   const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   const $ = (id) => document.getElementById(id);
-  // the strudle-bench axes ride along as 0..1 percentiles of the store; feel and moods are the words they spell
+  // the strudel-bench axes ride along as 0..1 percentiles of the store; feel and moods are the words they spell
   const AXES = ['density', 'brightness', 'weight', 'space', 'articulation', 'aggression', 'groove', 'variation', 'organicness', 'width', 'register'];
   const COLS = ['sound', 'pack', 'album', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'section', 'rmsDb', 'feel', 'moods', ...AXES, 'pitchHz', 'transcript', 'file'];
   const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'rmsDb', 'pitchHz', ...AXES]);

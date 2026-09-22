@@ -1,7 +1,7 @@
-"""Per-clip audio metrics: a numpy port of strudle-bench's lib/analyze.mjs (E:/github2/strudle), metric for metric, so a
-clip's numbers are the ones strudle's Verify card measures on a render. Plus a pitch estimate for tonal stems and a
+"""Per-clip audio metrics: a numpy port of strudel-bench's lib/analyze.mjs (https://github.com/jonborchardt/strudel-bench), metric for metric, so a
+clip's numbers are the ones strudel-bench's Verify card measures on a render. Plus a pitch estimate for tonal stems and a
 words-per-second figure for phrases. `analyze_pack` writes them into each clip of a pack's manifest as `metrics`;
-index.py turns them into strudle's 0..1 axes and vocabulary words across the whole catalog.
+index.py turns them into strudel-bench's 0..1 axes and vocabulary words across the whole catalog.
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ def _blocks(x: np.ndarray, size: int) -> np.ndarray:
 
 
 def analyze(audio: np.ndarray, sr: int, cps: float, steps: int = 16) -> dict[str, float]:
-    """strudle's metrics for one clip. `cps` is cycles (bars) per second; `steps` the grid per bar (16 for 4/4)."""
+    """strudel-bench's metrics for one clip. `cps` is cycles (bars) per second; `steps` the grid per bar (16 for 4/4)."""
     mono = audio.mean(axis=1) if audio.ndim == 2 else audio
     n = len(mono)
     peak = float(np.abs(mono).max())

@@ -1,6 +1,6 @@
 """The store counter: search packs/index.json and export chosen clips as a pack another repo can keep.
 
-An exported pack is the strudle-bench user-pack layout (one loose wav per sound, pack.json with license and
+An exported pack is the strudel-bench user-pack layout (one loose wav per sound, pack.json with license and
 `samples` definitions) plus a plain Strudel map (strudel.json) and the clips' index records (manifest.json).
 """
 from __future__ import annotations
@@ -65,11 +65,11 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
     pack = {
         "deploy": deploy,
         "license": LICENSE["license"],
-        "source": f"{LICENSE['attribution']} - {albums} multitracks ({titles}), {LICENSE['source_url']}; cut by strudle-pack",
+        "source": f"{LICENSE['attribution']} - {albums} multitracks ({titles}), {LICENSE['source_url']}; cut by strudel-pack",
         "samples": {c["sound"]: {"bars": c["bars"]} for c in clips},
     }
     manifest = {
-        "packer": {"name": "strudle-pack", "version": __version__},
+        "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "license": LICENSE, "packs": packs, "clips": out_clips,
     }
