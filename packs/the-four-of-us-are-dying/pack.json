@@ -1,0 +1,2507 @@
+{
+ "deploy": false,
+ "license": "CC-BY-NC-SA-3.0",
+ "source": "Nine Inch Nails - The Slip - The Four of Us are Dying multitracks, 83 bpm, https://www.nin.com/",
+ "song": {
+  "id": "the-four-of-us-are-dying",
+  "title": "The Four of Us are Dying",
+  "bpm": 83.0,
+  "beats_per_bar": 4.0,
+  "markers": [
+   [
+    3,
+    "Top"
+   ],
+   [
+    11,
+    "Bass"
+   ],
+   [
+    19,
+    "Weird Gtrs enter"
+   ],
+   [
+    67,
+    "New Sect"
+   ],
+   [
+    75,
+    "Bass"
+   ],
+   [
+    83,
+    "Bak in"
+   ],
+   [
+    87,
+    "Riff"
+   ],
+   [
+    101,
+    "end"
+   ]
+  ]
+ },
+ "samples": {
+  "the_four_of_us_are_dying_bass_l1_001": {
+   "sound": "bass:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_002": {
+   "sound": "bass:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_003": {
+   "sound": "bass:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_004": {
+   "sound": "bass:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_005": {
+   "sound": "bass:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_006": {
+   "sound": "bass:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_007": {
+   "sound": "bass:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_008": {
+   "sound": "bass:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_009": {
+   "sound": "bass:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_010": {
+   "sound": "bass:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_011": {
+   "sound": "bass:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_012": {
+   "sound": "bass:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_013": {
+   "sound": "bass:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_014": {
+   "sound": "bass:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_015": {
+   "sound": "bass:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_016": {
+   "sound": "bass:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_017": {
+   "sound": "bass:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_018": {
+   "sound": "bass:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_019": {
+   "sound": "bass:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_020": {
+   "sound": "bass:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_021": {
+   "sound": "bass:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_022": {
+   "sound": "bass:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_023": {
+   "sound": "bass:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_024": {
+   "sound": "bass:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_025": {
+   "sound": "bass:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_026": {
+   "sound": "bass:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_027": {
+   "sound": "bass:26",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_028": {
+   "sound": "bass:27",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_029": {
+   "sound": "bass:28",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_030": {
+   "sound": "bass:29",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_031": {
+   "sound": "bass:30",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_032": {
+   "sound": "bass:31",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_033": {
+   "sound": "bass:32",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_034": {
+   "sound": "bass:33",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_035": {
+   "sound": "bass:34",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_036": {
+   "sound": "bass:35",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_037": {
+   "sound": "bass:36",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_038": {
+   "sound": "bass:37",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_039": {
+   "sound": "bass:38",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_040": {
+   "sound": "bass:39",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_041": {
+   "sound": "bass:40",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_042": {
+   "sound": "bass:41",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_043": {
+   "sound": "bass:42",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_044": {
+   "sound": "bass:43",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_045": {
+   "sound": "bass:44",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_046": {
+   "sound": "bass:45",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_047": {
+   "sound": "bass:46",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_048": {
+   "sound": "bass:47",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_049": {
+   "sound": "bass:48",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_050": {
+   "sound": "bass:49",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_051": {
+   "sound": "bass:50",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_052": {
+   "sound": "bass:51",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_053": {
+   "sound": "bass:52",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_054": {
+   "sound": "bass:53",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_055": {
+   "sound": "bass:54",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_056": {
+   "sound": "bass:55",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_057": {
+   "sound": "bass:56",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_058": {
+   "sound": "bass:57",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_059": {
+   "sound": "bass:58",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_060": {
+   "sound": "bass:59",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_061": {
+   "sound": "bass:60",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_062": {
+   "sound": "bass:61",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_063": {
+   "sound": "bass:62",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_064": {
+   "sound": "bass:63",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_065": {
+   "sound": "bass:64",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_066": {
+   "sound": "bass:65",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_067": {
+   "sound": "bass:66",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_068": {
+   "sound": "bass:67",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_069": {
+   "sound": "bass:68",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_070": {
+   "sound": "bass:69",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_071": {
+   "sound": "bass:70",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_072": {
+   "sound": "bass:71",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_073": {
+   "sound": "bass:72",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_074": {
+   "sound": "bass:73",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_075": {
+   "sound": "bass:74",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_076": {
+   "sound": "bass:75",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l1_077": {
+   "sound": "bass:76",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_bass_l2_001": {
+   "sound": "bass:77",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_002": {
+   "sound": "bass:78",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_003": {
+   "sound": "bass:79",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_004": {
+   "sound": "bass:80",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_005": {
+   "sound": "bass:81",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_006": {
+   "sound": "bass:82",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_007": {
+   "sound": "bass:83",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_008": {
+   "sound": "bass:84",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_009": {
+   "sound": "bass:85",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_010": {
+   "sound": "bass:86",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_011": {
+   "sound": "bass:87",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_012": {
+   "sound": "bass:88",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_013": {
+   "sound": "bass:89",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_014": {
+   "sound": "bass:90",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_015": {
+   "sound": "bass:91",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_016": {
+   "sound": "bass:92",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_017": {
+   "sound": "bass:93",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_018": {
+   "sound": "bass:94",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_019": {
+   "sound": "bass:95",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_020": {
+   "sound": "bass:96",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_021": {
+   "sound": "bass:97",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_022": {
+   "sound": "bass:98",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_023": {
+   "sound": "bass:99",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_024": {
+   "sound": "bass:100",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_025": {
+   "sound": "bass:101",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_026": {
+   "sound": "bass:102",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_027": {
+   "sound": "bass:103",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_028": {
+   "sound": "bass:104",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_029": {
+   "sound": "bass:105",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_030": {
+   "sound": "bass:106",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_031": {
+   "sound": "bass:107",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_032": {
+   "sound": "bass:108",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_033": {
+   "sound": "bass:109",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_034": {
+   "sound": "bass:110",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_035": {
+   "sound": "bass:111",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_036": {
+   "sound": "bass:112",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_037": {
+   "sound": "bass:113",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l2_038": {
+   "sound": "bass:114",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_bass_l4_001": {
+   "sound": "bass:115",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_002": {
+   "sound": "bass:116",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_003": {
+   "sound": "bass:117",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_004": {
+   "sound": "bass:118",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_005": {
+   "sound": "bass:119",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_006": {
+   "sound": "bass:120",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_007": {
+   "sound": "bass:121",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_008": {
+   "sound": "bass:122",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_009": {
+   "sound": "bass:123",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_010": {
+   "sound": "bass:124",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_011": {
+   "sound": "bass:125",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_012": {
+   "sound": "bass:126",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_013": {
+   "sound": "bass:127",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_014": {
+   "sound": "bass:128",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_015": {
+   "sound": "bass:129",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_016": {
+   "sound": "bass:130",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_017": {
+   "sound": "bass:131",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_bass_l4_018": {
+   "sound": "bass:132",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l1_001": {
+   "sound": "drums:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_002": {
+   "sound": "drums:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_003": {
+   "sound": "drums:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_004": {
+   "sound": "drums:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_005": {
+   "sound": "drums:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_006": {
+   "sound": "drums:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_007": {
+   "sound": "drums:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_008": {
+   "sound": "drums:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_009": {
+   "sound": "drums:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_010": {
+   "sound": "drums:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_011": {
+   "sound": "drums:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_012": {
+   "sound": "drums:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_013": {
+   "sound": "drums:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_014": {
+   "sound": "drums:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_015": {
+   "sound": "drums:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_016": {
+   "sound": "drums:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_017": {
+   "sound": "drums:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_018": {
+   "sound": "drums:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_019": {
+   "sound": "drums:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_020": {
+   "sound": "drums:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_021": {
+   "sound": "drums:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_022": {
+   "sound": "drums:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_023": {
+   "sound": "drums:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_024": {
+   "sound": "drums:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_025": {
+   "sound": "drums:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_026": {
+   "sound": "drums:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_027": {
+   "sound": "drums:26",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_028": {
+   "sound": "drums:27",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_029": {
+   "sound": "drums:28",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_030": {
+   "sound": "drums:29",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_031": {
+   "sound": "drums:30",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_032": {
+   "sound": "drums:31",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_033": {
+   "sound": "drums:32",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_034": {
+   "sound": "drums:33",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_035": {
+   "sound": "drums:34",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_036": {
+   "sound": "drums:35",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_037": {
+   "sound": "drums:36",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_038": {
+   "sound": "drums:37",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_039": {
+   "sound": "drums:38",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_040": {
+   "sound": "drums:39",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_041": {
+   "sound": "drums:40",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_042": {
+   "sound": "drums:41",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_043": {
+   "sound": "drums:42",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_044": {
+   "sound": "drums:43",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_045": {
+   "sound": "drums:44",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_046": {
+   "sound": "drums:45",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_047": {
+   "sound": "drums:46",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_048": {
+   "sound": "drums:47",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_049": {
+   "sound": "drums:48",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_050": {
+   "sound": "drums:49",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_051": {
+   "sound": "drums:50",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_052": {
+   "sound": "drums:51",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_053": {
+   "sound": "drums:52",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_054": {
+   "sound": "drums:53",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_055": {
+   "sound": "drums:54",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_056": {
+   "sound": "drums:55",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_057": {
+   "sound": "drums:56",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_058": {
+   "sound": "drums:57",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_059": {
+   "sound": "drums:58",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_060": {
+   "sound": "drums:59",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_061": {
+   "sound": "drums:60",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_062": {
+   "sound": "drums:61",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_063": {
+   "sound": "drums:62",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_064": {
+   "sound": "drums:63",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_065": {
+   "sound": "drums:64",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_066": {
+   "sound": "drums:65",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_067": {
+   "sound": "drums:66",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_068": {
+   "sound": "drums:67",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_069": {
+   "sound": "drums:68",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_070": {
+   "sound": "drums:69",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_071": {
+   "sound": "drums:70",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_072": {
+   "sound": "drums:71",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_073": {
+   "sound": "drums:72",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_074": {
+   "sound": "drums:73",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_075": {
+   "sound": "drums:74",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_076": {
+   "sound": "drums:75",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_077": {
+   "sound": "drums:76",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_078": {
+   "sound": "drums:77",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_079": {
+   "sound": "drums:78",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_080": {
+   "sound": "drums:79",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_081": {
+   "sound": "drums:80",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_082": {
+   "sound": "drums:81",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_083": {
+   "sound": "drums:82",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_084": {
+   "sound": "drums:83",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_085": {
+   "sound": "drums:84",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_086": {
+   "sound": "drums:85",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_087": {
+   "sound": "drums:86",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_088": {
+   "sound": "drums:87",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_089": {
+   "sound": "drums:88",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_090": {
+   "sound": "drums:89",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_091": {
+   "sound": "drums:90",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_092": {
+   "sound": "drums:91",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_093": {
+   "sound": "drums:92",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l1_094": {
+   "sound": "drums:93",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_drums_l2_001": {
+   "sound": "drums:94",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_002": {
+   "sound": "drums:95",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_003": {
+   "sound": "drums:96",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_004": {
+   "sound": "drums:97",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_005": {
+   "sound": "drums:98",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_006": {
+   "sound": "drums:99",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_007": {
+   "sound": "drums:100",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_008": {
+   "sound": "drums:101",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_009": {
+   "sound": "drums:102",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_010": {
+   "sound": "drums:103",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_011": {
+   "sound": "drums:104",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_012": {
+   "sound": "drums:105",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_013": {
+   "sound": "drums:106",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_014": {
+   "sound": "drums:107",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_015": {
+   "sound": "drums:108",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_016": {
+   "sound": "drums:109",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_017": {
+   "sound": "drums:110",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_018": {
+   "sound": "drums:111",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_019": {
+   "sound": "drums:112",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_020": {
+   "sound": "drums:113",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_021": {
+   "sound": "drums:114",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_022": {
+   "sound": "drums:115",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_023": {
+   "sound": "drums:116",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_024": {
+   "sound": "drums:117",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_025": {
+   "sound": "drums:118",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_026": {
+   "sound": "drums:119",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_027": {
+   "sound": "drums:120",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_028": {
+   "sound": "drums:121",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_029": {
+   "sound": "drums:122",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_030": {
+   "sound": "drums:123",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_031": {
+   "sound": "drums:124",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_032": {
+   "sound": "drums:125",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_033": {
+   "sound": "drums:126",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_034": {
+   "sound": "drums:127",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_035": {
+   "sound": "drums:128",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_036": {
+   "sound": "drums:129",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_037": {
+   "sound": "drums:130",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_038": {
+   "sound": "drums:131",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_039": {
+   "sound": "drums:132",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_040": {
+   "sound": "drums:133",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_041": {
+   "sound": "drums:134",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_042": {
+   "sound": "drums:135",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_043": {
+   "sound": "drums:136",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_044": {
+   "sound": "drums:137",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_045": {
+   "sound": "drums:138",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_046": {
+   "sound": "drums:139",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l2_047": {
+   "sound": "drums:140",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_drums_l4_001": {
+   "sound": "drums:141",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_002": {
+   "sound": "drums:142",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_003": {
+   "sound": "drums:143",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_004": {
+   "sound": "drums:144",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_005": {
+   "sound": "drums:145",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_006": {
+   "sound": "drums:146",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_007": {
+   "sound": "drums:147",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_008": {
+   "sound": "drums:148",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_009": {
+   "sound": "drums:149",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_010": {
+   "sound": "drums:150",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_011": {
+   "sound": "drums:151",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_012": {
+   "sound": "drums:152",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_013": {
+   "sound": "drums:153",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_014": {
+   "sound": "drums:154",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_015": {
+   "sound": "drums:155",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_016": {
+   "sound": "drums:156",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_017": {
+   "sound": "drums:157",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_018": {
+   "sound": "drums:158",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_019": {
+   "sound": "drums:159",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_020": {
+   "sound": "drums:160",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_021": {
+   "sound": "drums:161",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_022": {
+   "sound": "drums:162",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_drums_l4_023": {
+   "sound": "drums:163",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_001": {
+   "sound": "gtr-drone:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_002": {
+   "sound": "gtr-drone:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_003": {
+   "sound": "gtr-drone:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_004": {
+   "sound": "gtr-drone:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_005": {
+   "sound": "gtr-drone:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_006": {
+   "sound": "gtr-drone:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_007": {
+   "sound": "gtr-drone:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_008": {
+   "sound": "gtr-drone:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_009": {
+   "sound": "gtr-drone:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_010": {
+   "sound": "gtr-drone:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_011": {
+   "sound": "gtr-drone:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_012": {
+   "sound": "gtr-drone:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_013": {
+   "sound": "gtr-drone:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_014": {
+   "sound": "gtr-drone:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_015": {
+   "sound": "gtr-drone:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_016": {
+   "sound": "gtr-drone:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_017": {
+   "sound": "gtr-drone:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_018": {
+   "sound": "gtr-drone:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_019": {
+   "sound": "gtr-drone:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_020": {
+   "sound": "gtr-drone:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_021": {
+   "sound": "gtr-drone:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_022": {
+   "sound": "gtr-drone:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_023": {
+   "sound": "gtr-drone:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_024": {
+   "sound": "gtr-drone:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_025": {
+   "sound": "gtr-drone:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_026": {
+   "sound": "gtr-drone:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_027": {
+   "sound": "gtr-drone:26",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_028": {
+   "sound": "gtr-drone:27",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_029": {
+   "sound": "gtr-drone:28",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_030": {
+   "sound": "gtr-drone:29",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_031": {
+   "sound": "gtr-drone:30",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_032": {
+   "sound": "gtr-drone:31",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_033": {
+   "sound": "gtr-drone:32",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_034": {
+   "sound": "gtr-drone:33",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_035": {
+   "sound": "gtr-drone:34",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_036": {
+   "sound": "gtr-drone:35",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_037": {
+   "sound": "gtr-drone:36",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_038": {
+   "sound": "gtr-drone:37",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_039": {
+   "sound": "gtr-drone:38",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_040": {
+   "sound": "gtr-drone:39",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_041": {
+   "sound": "gtr-drone:40",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_042": {
+   "sound": "gtr-drone:41",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_043": {
+   "sound": "gtr-drone:42",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_044": {
+   "sound": "gtr-drone:43",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_045": {
+   "sound": "gtr-drone:44",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_046": {
+   "sound": "gtr-drone:45",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_047": {
+   "sound": "gtr-drone:46",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_048": {
+   "sound": "gtr-drone:47",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_049": {
+   "sound": "gtr-drone:48",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l1_050": {
+   "sound": "gtr-drone:49",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_001": {
+   "sound": "gtr-drone:50",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_002": {
+   "sound": "gtr-drone:51",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_003": {
+   "sound": "gtr-drone:52",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_004": {
+   "sound": "gtr-drone:53",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_005": {
+   "sound": "gtr-drone:54",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_006": {
+   "sound": "gtr-drone:55",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_007": {
+   "sound": "gtr-drone:56",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_008": {
+   "sound": "gtr-drone:57",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_009": {
+   "sound": "gtr-drone:58",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_010": {
+   "sound": "gtr-drone:59",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_011": {
+   "sound": "gtr-drone:60",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_012": {
+   "sound": "gtr-drone:61",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_013": {
+   "sound": "gtr-drone:62",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_014": {
+   "sound": "gtr-drone:63",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_015": {
+   "sound": "gtr-drone:64",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_016": {
+   "sound": "gtr-drone:65",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_017": {
+   "sound": "gtr-drone:66",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_018": {
+   "sound": "gtr-drone:67",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_019": {
+   "sound": "gtr-drone:68",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_020": {
+   "sound": "gtr-drone:69",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_021": {
+   "sound": "gtr-drone:70",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_022": {
+   "sound": "gtr-drone:71",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_023": {
+   "sound": "gtr-drone:72",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_024": {
+   "sound": "gtr-drone:73",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l2_025": {
+   "sound": "gtr-drone:74",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_001": {
+   "sound": "gtr-drone:75",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_002": {
+   "sound": "gtr-drone:76",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_003": {
+   "sound": "gtr-drone:77",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_004": {
+   "sound": "gtr-drone:78",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_005": {
+   "sound": "gtr-drone:79",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_006": {
+   "sound": "gtr-drone:80",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_007": {
+   "sound": "gtr-drone:81",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_008": {
+   "sound": "gtr-drone:82",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_009": {
+   "sound": "gtr-drone:83",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_010": {
+   "sound": "gtr-drone:84",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_011": {
+   "sound": "gtr-drone:85",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_drone_l4_012": {
+   "sound": "gtr-drone:86",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_l1_001": {
+   "sound": "gtr:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_002": {
+   "sound": "gtr:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_003": {
+   "sound": "gtr:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_004": {
+   "sound": "gtr:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_005": {
+   "sound": "gtr:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_006": {
+   "sound": "gtr:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_007": {
+   "sound": "gtr:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_008": {
+   "sound": "gtr:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_009": {
+   "sound": "gtr:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_010": {
+   "sound": "gtr:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_011": {
+   "sound": "gtr:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_012": {
+   "sound": "gtr:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_013": {
+   "sound": "gtr:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_014": {
+   "sound": "gtr:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_015": {
+   "sound": "gtr:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_016": {
+   "sound": "gtr:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_017": {
+   "sound": "gtr:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_018": {
+   "sound": "gtr:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_019": {
+   "sound": "gtr:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_020": {
+   "sound": "gtr:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_021": {
+   "sound": "gtr:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_022": {
+   "sound": "gtr:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_023": {
+   "sound": "gtr:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_024": {
+   "sound": "gtr:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_025": {
+   "sound": "gtr:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l1_026": {
+   "sound": "gtr:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_gtr_l2_001": {
+   "sound": "gtr:26",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_002": {
+   "sound": "gtr:27",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_003": {
+   "sound": "gtr:28",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_004": {
+   "sound": "gtr:29",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_005": {
+   "sound": "gtr:30",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_006": {
+   "sound": "gtr:31",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_007": {
+   "sound": "gtr:32",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_008": {
+   "sound": "gtr:33",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_009": {
+   "sound": "gtr:34",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_010": {
+   "sound": "gtr:35",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_011": {
+   "sound": "gtr:36",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l2_012": {
+   "sound": "gtr:37",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_gtr_l4_001": {
+   "sound": "gtr:38",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_l4_002": {
+   "sound": "gtr:39",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_l4_003": {
+   "sound": "gtr:40",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_gtr_l4_004": {
+   "sound": "gtr:41",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l1_001": {
+   "sound": "keys:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_002": {
+   "sound": "keys:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_003": {
+   "sound": "keys:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_004": {
+   "sound": "keys:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_005": {
+   "sound": "keys:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_006": {
+   "sound": "keys:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_007": {
+   "sound": "keys:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_008": {
+   "sound": "keys:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_009": {
+   "sound": "keys:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_010": {
+   "sound": "keys:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_011": {
+   "sound": "keys:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_012": {
+   "sound": "keys:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_013": {
+   "sound": "keys:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_014": {
+   "sound": "keys:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_015": {
+   "sound": "keys:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_016": {
+   "sound": "keys:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_017": {
+   "sound": "keys:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_018": {
+   "sound": "keys:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_019": {
+   "sound": "keys:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_020": {
+   "sound": "keys:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_021": {
+   "sound": "keys:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_022": {
+   "sound": "keys:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_023": {
+   "sound": "keys:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_024": {
+   "sound": "keys:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_025": {
+   "sound": "keys:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_026": {
+   "sound": "keys:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_027": {
+   "sound": "keys:26",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_028": {
+   "sound": "keys:27",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_029": {
+   "sound": "keys:28",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_030": {
+   "sound": "keys:29",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_031": {
+   "sound": "keys:30",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_032": {
+   "sound": "keys:31",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_033": {
+   "sound": "keys:32",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_034": {
+   "sound": "keys:33",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_035": {
+   "sound": "keys:34",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_036": {
+   "sound": "keys:35",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_037": {
+   "sound": "keys:36",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_038": {
+   "sound": "keys:37",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_039": {
+   "sound": "keys:38",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_040": {
+   "sound": "keys:39",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_041": {
+   "sound": "keys:40",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_042": {
+   "sound": "keys:41",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_043": {
+   "sound": "keys:42",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_044": {
+   "sound": "keys:43",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_045": {
+   "sound": "keys:44",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l1_046": {
+   "sound": "keys:45",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_keys_l2_001": {
+   "sound": "keys:46",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_002": {
+   "sound": "keys:47",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_003": {
+   "sound": "keys:48",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_004": {
+   "sound": "keys:49",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_005": {
+   "sound": "keys:50",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_006": {
+   "sound": "keys:51",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_007": {
+   "sound": "keys:52",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_008": {
+   "sound": "keys:53",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_009": {
+   "sound": "keys:54",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_010": {
+   "sound": "keys:55",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_011": {
+   "sound": "keys:56",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_012": {
+   "sound": "keys:57",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_013": {
+   "sound": "keys:58",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_014": {
+   "sound": "keys:59",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_015": {
+   "sound": "keys:60",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_016": {
+   "sound": "keys:61",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_017": {
+   "sound": "keys:62",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_018": {
+   "sound": "keys:63",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_019": {
+   "sound": "keys:64",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_020": {
+   "sound": "keys:65",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_021": {
+   "sound": "keys:66",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_022": {
+   "sound": "keys:67",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_023": {
+   "sound": "keys:68",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_024": {
+   "sound": "keys:69",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_025": {
+   "sound": "keys:70",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l2_026": {
+   "sound": "keys:71",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_keys_l4_001": {
+   "sound": "keys:72",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_002": {
+   "sound": "keys:73",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_003": {
+   "sound": "keys:74",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_004": {
+   "sound": "keys:75",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_005": {
+   "sound": "keys:76",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_006": {
+   "sound": "keys:77",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_007": {
+   "sound": "keys:78",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_008": {
+   "sound": "keys:79",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_009": {
+   "sound": "keys:80",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_010": {
+   "sound": "keys:81",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_011": {
+   "sound": "keys:82",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_keys_l4_012": {
+   "sound": "keys:83",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_001": {
+   "sound": "weirdgtr:0",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_002": {
+   "sound": "weirdgtr:1",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_003": {
+   "sound": "weirdgtr:2",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_004": {
+   "sound": "weirdgtr:3",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_005": {
+   "sound": "weirdgtr:4",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_006": {
+   "sound": "weirdgtr:5",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_007": {
+   "sound": "weirdgtr:6",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_008": {
+   "sound": "weirdgtr:7",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_009": {
+   "sound": "weirdgtr:8",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_010": {
+   "sound": "weirdgtr:9",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_011": {
+   "sound": "weirdgtr:10",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_012": {
+   "sound": "weirdgtr:11",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_013": {
+   "sound": "weirdgtr:12",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_014": {
+   "sound": "weirdgtr:13",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_015": {
+   "sound": "weirdgtr:14",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_016": {
+   "sound": "weirdgtr:15",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_017": {
+   "sound": "weirdgtr:16",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_018": {
+   "sound": "weirdgtr:17",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_019": {
+   "sound": "weirdgtr:18",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_020": {
+   "sound": "weirdgtr:19",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_021": {
+   "sound": "weirdgtr:20",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_022": {
+   "sound": "weirdgtr:21",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_023": {
+   "sound": "weirdgtr:22",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_024": {
+   "sound": "weirdgtr:23",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_025": {
+   "sound": "weirdgtr:24",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_026": {
+   "sound": "weirdgtr:25",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_027": {
+   "sound": "weirdgtr:26",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_028": {
+   "sound": "weirdgtr:27",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_029": {
+   "sound": "weirdgtr:28",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_030": {
+   "sound": "weirdgtr:29",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_031": {
+   "sound": "weirdgtr:30",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_032": {
+   "sound": "weirdgtr:31",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_033": {
+   "sound": "weirdgtr:32",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_034": {
+   "sound": "weirdgtr:33",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_035": {
+   "sound": "weirdgtr:34",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_036": {
+   "sound": "weirdgtr:35",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_037": {
+   "sound": "weirdgtr:36",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_038": {
+   "sound": "weirdgtr:37",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_039": {
+   "sound": "weirdgtr:38",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_040": {
+   "sound": "weirdgtr:39",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_041": {
+   "sound": "weirdgtr:40",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_042": {
+   "sound": "weirdgtr:41",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_043": {
+   "sound": "weirdgtr:42",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_044": {
+   "sound": "weirdgtr:43",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_045": {
+   "sound": "weirdgtr:44",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_046": {
+   "sound": "weirdgtr:45",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_047": {
+   "sound": "weirdgtr:46",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_048": {
+   "sound": "weirdgtr:47",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_049": {
+   "sound": "weirdgtr:48",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_050": {
+   "sound": "weirdgtr:49",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_051": {
+   "sound": "weirdgtr:50",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_052": {
+   "sound": "weirdgtr:51",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_053": {
+   "sound": "weirdgtr:52",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_054": {
+   "sound": "weirdgtr:53",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_055": {
+   "sound": "weirdgtr:54",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_056": {
+   "sound": "weirdgtr:55",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_057": {
+   "sound": "weirdgtr:56",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_058": {
+   "sound": "weirdgtr:57",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_059": {
+   "sound": "weirdgtr:58",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_060": {
+   "sound": "weirdgtr:59",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l1_061": {
+   "sound": "weirdgtr:60",
+   "bars": 1
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_001": {
+   "sound": "weirdgtr:61",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_002": {
+   "sound": "weirdgtr:62",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_003": {
+   "sound": "weirdgtr:63",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_004": {
+   "sound": "weirdgtr:64",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_005": {
+   "sound": "weirdgtr:65",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_006": {
+   "sound": "weirdgtr:66",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_007": {
+   "sound": "weirdgtr:67",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_008": {
+   "sound": "weirdgtr:68",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_009": {
+   "sound": "weirdgtr:69",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_010": {
+   "sound": "weirdgtr:70",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_011": {
+   "sound": "weirdgtr:71",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_012": {
+   "sound": "weirdgtr:72",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_013": {
+   "sound": "weirdgtr:73",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_014": {
+   "sound": "weirdgtr:74",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_015": {
+   "sound": "weirdgtr:75",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_016": {
+   "sound": "weirdgtr:76",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_017": {
+   "sound": "weirdgtr:77",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_018": {
+   "sound": "weirdgtr:78",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_019": {
+   "sound": "weirdgtr:79",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_020": {
+   "sound": "weirdgtr:80",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_021": {
+   "sound": "weirdgtr:81",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_022": {
+   "sound": "weirdgtr:82",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_023": {
+   "sound": "weirdgtr:83",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_024": {
+   "sound": "weirdgtr:84",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_025": {
+   "sound": "weirdgtr:85",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_026": {
+   "sound": "weirdgtr:86",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_027": {
+   "sound": "weirdgtr:87",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_028": {
+   "sound": "weirdgtr:88",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_029": {
+   "sound": "weirdgtr:89",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l2_030": {
+   "sound": "weirdgtr:90",
+   "bars": 2
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_001": {
+   "sound": "weirdgtr:91",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_002": {
+   "sound": "weirdgtr:92",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_003": {
+   "sound": "weirdgtr:93",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_004": {
+   "sound": "weirdgtr:94",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_005": {
+   "sound": "weirdgtr:95",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_006": {
+   "sound": "weirdgtr:96",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_007": {
+   "sound": "weirdgtr:97",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_008": {
+   "sound": "weirdgtr:98",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_009": {
+   "sound": "weirdgtr:99",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_010": {
+   "sound": "weirdgtr:100",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_011": {
+   "sound": "weirdgtr:101",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_012": {
+   "sound": "weirdgtr:102",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_013": {
+   "sound": "weirdgtr:103",
+   "bars": 4
+  },
+  "the_four_of_us_are_dying_weirdgtr_l4_014": {
+   "sound": "weirdgtr:104",
+   "bars": 4
+  }
+ }
+}

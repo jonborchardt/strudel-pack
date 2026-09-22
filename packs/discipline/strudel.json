@@ -766,7 +766,8 @@
   "bv/bv-ph-020.wav",
   "bv/bv-ph-021.wav",
   "bv/bv-ph-022.wav",
-  "bv/bv-ph-023.wav"
+  "bv/bv-ph-023.wav",
+  "bv/bv-ph-024.wav"
  ],
  "discipline_bv_l1": [
   "bv/bv-l1-001.wav",
@@ -915,7 +916,8 @@
   "bv/bv-ph-020.wav",
   "bv/bv-ph-021.wav",
   "bv/bv-ph-022.wav",
-  "bv/bv-ph-023.wav"
+  "bv/bv-ph-023.wav",
+  "bv/bv-ph-024.wav"
  ],
  "discipline_bv_l1_001": "bv/bv-l1-001.wav",
  "discipline_bv_l1_002": "bv/bv-l1-002.wav",
@@ -1058,6 +1060,7 @@
  "discipline_bv_ph_021": "bv/bv-ph-021.wav",
  "discipline_bv_ph_022": "bv/bv-ph-022.wav",
  "discipline_bv_ph_023": "bv/bv-ph-023.wav",
+ "discipline_bv_ph_024": "bv/bv-ph-024.wav",
  "discipline_drums": [
   "drums/drums-l1-001.wav",
   "drums/drums-l1-002.wav",
@@ -4644,7 +4647,14 @@
   "woo-voc/woo-voc-l2-009.wav",
   "woo-voc/woo-voc-l4-001.wav",
   "woo-voc/woo-voc-l4-002.wav",
-  "woo-voc/woo-voc-l4-003.wav"
+  "woo-voc/woo-voc-l4-003.wav",
+  "woo-voc/woo-voc-hit-001.wav",
+  "woo-voc/woo-voc-hit-002.wav",
+  "woo-voc/woo-voc-hit-003.wav",
+  "woo-voc/woo-voc-hit-004.wav",
+  "woo-voc/woo-voc-hit-005.wav",
+  "woo-voc/woo-voc-hit-006.wav",
+  "woo-voc/woo-voc-hit-007.wav"
  ],
  "discipline_woo_voc_l1": [
   "woo-voc/woo-voc-l1-001.wav",
@@ -4688,6 +4698,15 @@
   "woo-voc/woo-voc-l4-002.wav",
   "woo-voc/woo-voc-l4-003.wav"
  ],
+ "discipline_woo_voc_hit": [
+  "woo-voc/woo-voc-hit-001.wav",
+  "woo-voc/woo-voc-hit-002.wav",
+  "woo-voc/woo-voc-hit-003.wav",
+  "woo-voc/woo-voc-hit-004.wav",
+  "woo-voc/woo-voc-hit-005.wav",
+  "woo-voc/woo-voc-hit-006.wav",
+  "woo-voc/woo-voc-hit-007.wav"
+ ],
  "discipline_woo_voc_l1_001": "woo-voc/woo-voc-l1-001.wav",
  "discipline_woo_voc_l1_002": "woo-voc/woo-voc-l1-002.wav",
  "discipline_woo_voc_l1_003": "woo-voc/woo-voc-l1-003.wav",
@@ -4724,6 +4743,13 @@
  "discipline_woo_voc_l4_001": "woo-voc/woo-voc-l4-001.wav",
  "discipline_woo_voc_l4_002": "woo-voc/woo-voc-l4-002.wav",
  "discipline_woo_voc_l4_003": "woo-voc/woo-voc-l4-003.wav",
+ "discipline_woo_voc_hit_001": "woo-voc/woo-voc-hit-001.wav",
+ "discipline_woo_voc_hit_002": "woo-voc/woo-voc-hit-002.wav",
+ "discipline_woo_voc_hit_003": "woo-voc/woo-voc-hit-003.wav",
+ "discipline_woo_voc_hit_004": "woo-voc/woo-voc-hit-004.wav",
+ "discipline_woo_voc_hit_005": "woo-voc/woo-voc-hit-005.wav",
+ "discipline_woo_voc_hit_006": "woo-voc/woo-voc-hit-006.wav",
+ "discipline_woo_voc_hit_007": "woo-voc/woo-voc-hit-007.wav",
  "discipline_xpander": [
   "xpander/xpander-l1-001.wav",
   "xpander/xpander-l1-002.wav",

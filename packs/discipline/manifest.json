@@ -3,7 +3,7 @@
   "name": "strudle-pack",
   "version": "0.1.0"
  },
- "generatedAt": "2026-09-22T00:10:44+00:00",
+ "generatedAt": "2026-09-22T00:20:17+00:00",
  "song": {
   "id": "discipline",
   "title": "Discipline",
@@ -89,8 +89,8 @@
   "voice": true,
   "whisper_model": "small"
  },
- "bytes": 934694812,
- "clipCount": 1586,
+ "bytes": 943713600,
+ "clipCount": 1594,
  "stems": [
   {
    "name": "bass",
@@ -4658,18 +4658,33 @@
      "kind": "ph",
      "file": "bv/bv-ph-001.wav",
      "startSeconds": 207.28,
-     "endSeconds": 208.42,
-     "seconds": 1.14,
+     "endSeconds": 208.54,
+     "seconds": 1.26,
      "startBar": 106,
-     "bars": 0.579,
+     "bars": 0.64,
      "section": "Music Back",
-     "rmsDb": -21.95,
+     "rmsDb": -22.2,
      "peakDb": -7.78,
-     "transcript": "myself",
+     "transcript": "I cannot stop myself",
      "words": [
       {
        "start": 207.38,
-       "end": 208.32,
+       "end": 208.26,
+       "word": "I"
+      },
+      {
+       "start": 208.26,
+       "end": 208.44,
+       "word": "cannot"
+      },
+      {
+       "start": 208.44,
+       "end": 208.44,
+       "word": "stop"
+      },
+      {
+       "start": 208.44,
+       "end": 208.44,
        "word": "myself"
       }
      ]
@@ -4679,25 +4694,20 @@
      "sound": "discipline_bv_ph_002",
      "kind": "ph",
      "file": "bv/bv-ph-002.wav",
-     "startSeconds": 209.04,
-     "endSeconds": 211.7,
-     "seconds": 2.66,
+     "startSeconds": 209.16,
+     "endSeconds": 210.3,
+     "seconds": 1.14,
      "startBar": 107,
-     "bars": 1.352,
+     "bars": 0.58,
      "section": "Music Back",
-     "rmsDb": -21.71,
+     "rmsDb": -23.16,
      "peakDb": -9.42,
-     "transcript": "do once",
+     "transcript": "do,",
      "words": [
       {
-       "start": 209.14,
+       "start": 209.26,
        "end": 210.2,
-       "word": "do"
-      },
-      {
-       "start": 210.2,
-       "end": 211.6,
-       "word": "once"
+       "word": "do,"
       }
      ]
     },
@@ -4706,45 +4716,55 @@
      "sound": "discipline_bv_ph_003",
      "kind": "ph",
      "file": "bv/bv-ph-003.wav",
-     "startSeconds": 212.67,
-     "endSeconds": 216.39,
-     "seconds": 3.72,
-     "startBar": 109,
-     "bars": 1.891,
+     "startSeconds": 211.75,
+     "endSeconds": 217.23,
+     "seconds": 5.48,
+     "startBar": 108,
+     "bars": 2.786,
      "section": "Music Back",
-     "rmsDb": -22.77,
+     "rmsDb": -23.9,
      "peakDb": -5.56,
-     "transcript": "I start I cannot stop myself",
+     "transcript": "once I start I cannot stop myself and",
      "words": [
       {
-       "start": 212.77,
-       "end": 213.11,
+       "start": 211.85,
+       "end": 212.91,
+       "word": "once"
+      },
+      {
+       "start": 212.91,
+       "end": 213.09,
        "word": "I"
       },
       {
-       "start": 213.11,
+       "start": 213.09,
        "end": 213.37,
        "word": "start"
       },
       {
        "start": 213.37,
-       "end": 213.99,
+       "end": 213.97,
        "word": "I"
       },
       {
-       "start": 213.99,
-       "end": 214.51,
+       "start": 213.97,
+       "end": 214.45,
        "word": "cannot"
       },
       {
-       "start": 214.51,
+       "start": 214.45,
        "end": 215.29,
        "word": "stop"
       },
       {
        "start": 215.29,
-       "end": 216.29,
+       "end": 216.13,
        "word": "myself"
+      },
+      {
+       "start": 216.13,
+       "end": 217.13,
+       "word": "and"
       }
      ]
     },
@@ -4753,65 +4773,60 @@
      "sound": "discipline_bv_ph_004",
      "kind": "ph",
      "file": "bv/bv-ph-004.wav",
-     "startSeconds": 216.91,
-     "endSeconds": 225.09,
-     "seconds": 8.18,
+     "startSeconds": 217.75,
+     "endSeconds": 224.07,
+     "seconds": 6.32,
      "startBar": 111,
-     "bars": 4.158,
+     "bars": 3.213,
      "section": "Music Back",
-     "rmsDb": -21.52,
+     "rmsDb": -20.65,
      "peakDb": -5.13,
-     "transcript": "do no once I start I cannot stop myself do",
+     "transcript": "do know, once I start I cannot stop myself.",
      "words": [
       {
-       "start": 217.01,
-       "end": 218.07,
+       "start": 217.85,
+       "end": 218.17,
        "word": "do"
       },
       {
-       "start": 218.07,
-       "end": 219.53,
-       "word": "no"
+       "start": 218.17,
+       "end": 219.57,
+       "word": "know,"
       },
       {
-       "start": 219.53,
-       "end": 220.81,
+       "start": 219.95,
+       "end": 220.65,
        "word": "once"
       },
       {
-       "start": 220.81,
+       "start": 220.65,
        "end": 220.93,
        "word": "I"
       },
       {
        "start": 220.93,
-       "end": 221.45,
+       "end": 221.31,
        "word": "start"
       },
       {
-       "start": 221.45,
-       "end": 221.85,
+       "start": 221.31,
+       "end": 221.83,
        "word": "I"
       },
       {
-       "start": 221.85,
-       "end": 222.55,
+       "start": 221.83,
+       "end": 222.19,
        "word": "cannot"
       },
       {
-       "start": 222.55,
-       "end": 223.19,
+       "start": 222.19,
+       "end": 223.17,
        "word": "stop"
       },
       {
-       "start": 223.19,
+       "start": 223.17,
        "end": 223.97,
-       "word": "myself"
-      },
-      {
-       "start": 223.97,
-       "end": 224.99,
-       "word": "do"
+       "word": "myself."
       }
      ]
     },
@@ -4820,20 +4835,20 @@
      "sound": "discipline_bv_ph_005",
      "kind": "ph",
      "file": "bv/bv-ph-005.wav",
-     "startSeconds": 225.9,
-     "endSeconds": 227.5,
-     "seconds": 1.6,
-     "startBar": 115,
-     "bars": 0.813,
+     "startSeconds": 223.87,
+     "endSeconds": 225.09,
+     "seconds": 1.22,
+     "startBar": 114,
+     "bars": 0.62,
      "section": "Music Back",
-     "rmsDb": -19.15,
-     "peakDb": -9.59,
-     "transcript": "once",
+     "rmsDb": -26.8,
+     "peakDb": -8.69,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 226.0,
-       "end": 227.4,
-       "word": "once"
+       "start": 223.97,
+       "end": 224.99,
+       "word": "Do,"
       }
      ]
     },
@@ -4842,23 +4857,28 @@
      "sound": "discipline_bv_ph_006",
      "kind": "ph",
      "file": "bv/bv-ph-006.wav",
-     "startSeconds": 228.4,
-     "endSeconds": 232.2,
-     "seconds": 3.8,
-     "startBar": 117,
-     "bars": 1.932,
+     "startSeconds": 227.42,
+     "endSeconds": 231.94,
+     "seconds": 4.52,
+     "startBar": 116,
+     "bars": 2.298,
      "section": "Music Back",
-     "rmsDb": -22.16,
+     "rmsDb": -22.42,
      "peakDb": -5.68,
-     "transcript": "I start I cannot stop myself",
+     "transcript": "once I start I cannot stop myself",
      "words": [
       {
-       "start": 228.5,
-       "end": 228.84,
+       "start": 227.52,
+       "end": 228.52,
+       "word": "once"
+      },
+      {
+       "start": 228.52,
+       "end": 228.82,
        "word": "I"
       },
       {
-       "start": 228.84,
+       "start": 228.82,
        "end": 229.1,
        "word": "start"
       },
@@ -4879,7 +4899,7 @@
       },
       {
        "start": 231.02,
-       "end": 232.1,
+       "end": 231.84,
        "word": "myself"
       }
      ]
@@ -4889,60 +4909,20 @@
      "sound": "discipline_bv_ph_007",
      "kind": "ph",
      "file": "bv/bv-ph-007.wav",
-     "startSeconds": 232.91,
-     "endSeconds": 240.07,
-     "seconds": 7.16,
-     "startBar": 119,
-     "bars": 3.64,
+     "startSeconds": 231.74,
+     "endSeconds": 233.02,
+     "seconds": 1.28,
+     "startBar": 118,
+     "bars": 0.651,
      "section": "Music Back",
-     "rmsDb": -21.06,
-     "peakDb": -5.46,
-     "transcript": "do no once I start I cannot stop myself",
+     "rmsDb": -26.96,
+     "peakDb": -10.84,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 233.01,
-       "end": 233.71,
-       "word": "do"
-      },
-      {
-       "start": 233.71,
-       "end": 235.27,
-       "word": "no"
-      },
-      {
-       "start": 235.27,
-       "end": 236.49,
-       "word": "once"
-      },
-      {
-       "start": 236.49,
-       "end": 236.67,
-       "word": "I"
-      },
-      {
-       "start": 236.67,
-       "end": 237.19,
-       "word": "start"
-      },
-      {
-       "start": 237.19,
-       "end": 237.59,
-       "word": "I"
-      },
-      {
-       "start": 237.59,
-       "end": 238.27,
-       "word": "cannot"
-      },
-      {
-       "start": 238.27,
-       "end": 238.91,
-       "word": "stop"
-      },
-      {
-       "start": 238.91,
-       "end": 239.97,
-       "word": "myself"
+       "start": 231.84,
+       "end": 232.92,
+       "word": "Do,"
       }
      ]
     },
@@ -4951,20 +4931,55 @@
      "sound": "discipline_bv_ph_008",
      "kind": "ph",
      "file": "bv/bv-ph-008.wav",
-     "startSeconds": 240.69,
-     "endSeconds": 241.83,
-     "seconds": 1.14,
-     "startBar": 123,
-     "bars": 0.58,
-     "section": "Fade Start",
-     "rmsDb": -20.34,
-     "peakDb": -7.11,
-     "transcript": "do",
+     "startSeconds": 234.73,
+     "endSeconds": 239.81,
+     "seconds": 5.08,
+     "startBar": 120,
+     "bars": 2.582,
+     "section": "Music Back",
+     "rmsDb": -20.88,
+     "peakDb": -5.46,
+     "transcript": "no, once I start I cannot stop myself",
      "words": [
       {
-       "start": 240.79,
-       "end": 241.73,
-       "word": "do"
+       "start": 234.83,
+       "end": 235.33,
+       "word": "no,"
+      },
+      {
+       "start": 235.79,
+       "end": 236.39,
+       "word": "once"
+      },
+      {
+       "start": 236.39,
+       "end": 236.67,
+       "word": "I"
+      },
+      {
+       "start": 236.67,
+       "end": 237.13,
+       "word": "start"
+      },
+      {
+       "start": 237.13,
+       "end": 237.57,
+       "word": "I"
+      },
+      {
+       "start": 237.57,
+       "end": 238.11,
+       "word": "cannot"
+      },
+      {
+       "start": 238.11,
+       "end": 238.91,
+       "word": "stop"
+      },
+      {
+       "start": 238.91,
+       "end": 239.71,
+       "word": "myself"
       }
      ]
     },
@@ -4973,20 +4988,20 @@
      "sound": "discipline_bv_ph_009",
      "kind": "ph",
      "file": "bv/bv-ph-009.wav",
-     "startSeconds": 241.63,
-     "endSeconds": 243.33,
-     "seconds": 1.7,
+     "startSeconds": 240.43,
+     "endSeconds": 241.87,
+     "seconds": 1.44,
      "startBar": 123,
-     "bars": 0.864,
+     "bars": 0.732,
      "section": "Fade Start",
-     "rmsDb": -18.59,
-     "peakDb": -8.64,
-     "transcript": "once",
+     "rmsDb": -21.02,
+     "peakDb": -7.11,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 241.73,
-       "end": 243.23,
-       "word": "once"
+       "start": 240.53,
+       "end": 241.77,
+       "word": "Do,"
       }
      ]
     },
@@ -4995,16 +5010,21 @@
      "sound": "discipline_bv_ph_010",
      "kind": "ph",
      "file": "bv/bv-ph-010.wav",
-     "startSeconds": 244.17,
-     "endSeconds": 248.51,
-     "seconds": 4.34,
-     "startBar": 125,
-     "bars": 2.206,
+     "startSeconds": 243.63,
+     "endSeconds": 247.71,
+     "seconds": 4.08,
+     "startBar": 124,
+     "bars": 2.074,
      "section": "Fade Start",
-     "rmsDb": -22.34,
+     "rmsDb": -21.82,
      "peakDb": -5.25,
-     "transcript": "I start I cannot stop myself and",
+     "transcript": "once I start I cannot stop myself",
      "words": [
+      {
+       "start": 243.73,
+       "end": 244.27,
+       "word": "once"
+      },
       {
        "start": 244.27,
        "end": 244.57,
@@ -5022,23 +5042,18 @@
       },
       {
        "start": 245.45,
-       "end": 246.01,
+       "end": 245.99,
        "word": "cannot"
       },
       {
-       "start": 246.01,
+       "start": 245.99,
        "end": 246.77,
        "word": "stop"
       },
       {
        "start": 246.77,
-       "end": 247.83,
+       "end": 247.61,
        "word": "myself"
-      },
-      {
-       "start": 247.83,
-       "end": 248.41,
-       "word": "and"
       }
      ]
     },
@@ -5047,60 +5062,25 @@
      "sound": "discipline_bv_ph_011",
      "kind": "ph",
      "file": "bv/bv-ph-011.wav",
-     "startSeconds": 249.19,
-     "endSeconds": 255.87,
-     "seconds": 6.68,
+     "startSeconds": 248.39,
+     "endSeconds": 251.13,
+     "seconds": 2.74,
      "startBar": 127,
-     "bars": 3.396,
+     "bars": 1.393,
      "section": "Fade Start",
-     "rmsDb": -20.13,
-     "peakDb": -4.61,
-     "transcript": "you know, once I start I cannot stop myself",
+     "rmsDb": -20.18,
+     "peakDb": -6.09,
+     "transcript": "Do, no,",
      "words": [
       {
-       "start": 249.29,
-       "end": 249.59,
-       "word": "you"
+       "start": 248.49,
+       "end": 249.73,
+       "word": "Do,"
       },
       {
-       "start": 249.59,
-       "end": 251.07,
-       "word": "know,"
-      },
-      {
-       "start": 251.33,
-       "end": 252.13,
-       "word": "once"
-      },
-      {
-       "start": 252.13,
-       "end": 252.41,
-       "word": "I"
-      },
-      {
-       "start": 252.41,
-       "end": 252.85,
-       "word": "start"
-      },
-      {
-       "start": 252.85,
-       "end": 253.31,
-       "word": "I"
-      },
-      {
-       "start": 253.31,
-       "end": 253.97,
-       "word": "cannot"
-      },
-      {
-       "start": 253.97,
-       "end": 254.67,
-       "word": "stop"
-      },
-      {
-       "start": 254.67,
-       "end": 255.77,
-       "word": "myself"
+       "start": 249.95,
+       "end": 251.03,
+       "word": "no,"
       }
      ]
     },
@@ -5109,30 +5089,50 @@
      "sound": "discipline_bv_ph_012",
      "kind": "ph",
      "file": "bv/bv-ph-012.wav",
-     "startSeconds": 256.8,
-     "endSeconds": 258.32,
-     "seconds": 1.52,
-     "startBar": 131,
-     "bars": 0.773,
+     "startSeconds": 251.49,
+     "endSeconds": 255.57,
+     "seconds": 4.08,
+     "startBar": 128,
+     "bars": 2.074,
      "section": "Fade Start",
-     "rmsDb": -19.35,
-     "peakDb": -8.28,
-     "transcript": "and you know,",
+     "rmsDb": -20.46,
+     "peakDb": -4.61,
+     "transcript": "once I start I cannot stop myself",
      "words": [
       {
-       "start": 256.9,
-       "end": 257.32,
-       "word": "and"
+       "start": 251.59,
+       "end": 252.25,
+       "word": "once"
       },
       {
-       "start": 257.32,
-       "end": 257.54,
-       "word": "you"
+       "start": 252.25,
+       "end": 252.41,
+       "word": "I"
       },
       {
-       "start": 257.54,
-       "end": 258.22,
-       "word": "know,"
+       "start": 252.41,
+       "end": 252.81,
+       "word": "start"
+      },
+      {
+       "start": 252.81,
+       "end": 253.29,
+       "word": "I"
+      },
+      {
+       "start": 253.29,
+       "end": 254.03,
+       "word": "cannot"
+      },
+      {
+       "start": 254.03,
+       "end": 254.65,
+       "word": "stop"
+      },
+      {
+       "start": 254.65,
+       "end": 255.47,
+       "word": "myself"
       }
      ]
     },
@@ -5141,55 +5141,20 @@
      "sound": "discipline_bv_ph_013",
      "kind": "ph",
      "file": "bv/bv-ph-013.wav",
-     "startSeconds": 259.64,
-     "endSeconds": 264.3,
-     "seconds": 4.66,
-     "startBar": 132,
-     "bars": 2.369,
+     "startSeconds": 255.37,
+     "endSeconds": 256.47,
+     "seconds": 1.1,
+     "startBar": 130,
+     "bars": 0.559,
      "section": "Fade Start",
-     "rmsDb": -22.75,
-     "peakDb": -5.86,
-     "transcript": "once I start I cannot stop myself and",
+     "rmsDb": -26.53,
+     "peakDb": -8.46,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 259.74,
-       "end": 260.02,
-       "word": "once"
-      },
-      {
-       "start": 260.02,
-       "end": 260.3,
-       "word": "I"
-      },
-      {
-       "start": 260.3,
-       "end": 260.54,
-       "word": "start"
-      },
-      {
-       "start": 260.54,
-       "end": 261.42,
-       "word": "I"
-      },
-      {
-       "start": 261.42,
-       "end": 261.58,
-       "word": "cannot"
-      },
-      {
-       "start": 261.58,
-       "end": 262.48,
-       "word": "stop"
-      },
-      {
-       "start": 262.48,
-       "end": 263.3,
-       "word": "myself"
-      },
-      {
-       "start": 263.3,
-       "end": 264.2,
-       "word": "and"
+       "start": 255.47,
+       "end": 256.37,
+       "word": "Do,"
       }
      ]
     },
@@ -5198,65 +5163,50 @@
      "sound": "discipline_bv_ph_014",
      "kind": "ph",
      "file": "bv/bv-ph-014.wav",
-     "startSeconds": 264.86,
-     "endSeconds": 271.98,
-     "seconds": 7.12,
-     "startBar": 135,
-     "bars": 3.619,
+     "startSeconds": 259.44,
+     "endSeconds": 263.66,
+     "seconds": 4.22,
+     "startBar": 132,
+     "bars": 2.145,
      "section": "Fade Start",
-     "rmsDb": -20.25,
-     "peakDb": -4.91,
-     "transcript": "you know, once I start I cannot stop myself and",
+     "rmsDb": -22.23,
+     "peakDb": -5.86,
+     "transcript": "once I start I cannot stop myself",
      "words": [
       {
-       "start": 264.96,
-       "end": 265.28,
-       "word": "you"
-      },
-      {
-       "start": 265.28,
-       "end": 266.76,
-       "word": "know,"
-      },
-      {
-       "start": 267.1,
-       "end": 267.82,
+       "start": 259.54,
+       "end": 260.1,
        "word": "once"
       },
       {
-       "start": 267.82,
-       "end": 268.16,
+       "start": 260.1,
+       "end": 260.3,
        "word": "I"
       },
       {
-       "start": 268.16,
-       "end": 268.54,
+       "start": 260.3,
+       "end": 260.64,
        "word": "start"
       },
       {
-       "start": 268.54,
-       "end": 269.02,
+       "start": 260.64,
+       "end": 261.18,
        "word": "I"
       },
       {
-       "start": 269.02,
-       "end": 269.66,
+       "start": 261.18,
+       "end": 261.78,
        "word": "cannot"
       },
       {
-       "start": 269.66,
-       "end": 270.42,
+       "start": 261.78,
+       "end": 262.52,
        "word": "stop"
       },
       {
-       "start": 270.42,
-       "end": 271.48,
+       "start": 262.52,
+       "end": 263.56,
        "word": "myself"
-      },
-      {
-       "start": 271.48,
-       "end": 271.88,
-       "word": "and"
       }
      ]
     },
@@ -5265,25 +5215,20 @@
      "sound": "discipline_bv_ph_015",
      "kind": "ph",
      "file": "bv/bv-ph-015.wav",
-     "startSeconds": 272.94,
-     "endSeconds": 273.84,
-     "seconds": 0.9,
-     "startBar": 139,
-     "bars": 0.457,
+     "startSeconds": 264.22,
+     "endSeconds": 265.38,
+     "seconds": 1.16,
+     "startBar": 135,
+     "bars": 0.59,
      "section": "Fade Start",
-     "rmsDb": -18.99,
-     "peakDb": -8.44,
-     "transcript": "you know,",
+     "rmsDb": -22.19,
+     "peakDb": -6.24,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 273.04,
-       "end": 273.3,
-       "word": "you"
-      },
-      {
-       "start": 273.3,
-       "end": 273.74,
-       "word": "know,"
+       "start": 264.32,
+       "end": 265.28,
+       "word": "Do,"
       }
      ]
     },
@@ -5292,110 +5237,20 @@
      "sound": "discipline_bv_ph_016",
      "kind": "ph",
      "file": "bv/bv-ph-016.wav",
-     "startSeconds": 275.74,
-     "endSeconds": 279.98,
-     "seconds": 4.24,
-     "startBar": 141,
-     "bars": 2.155,
+     "startSeconds": 266.34,
+     "endSeconds": 266.88,
+     "seconds": 0.54,
+     "startBar": 136,
+     "bars": 0.275,
      "section": "Fade Start",
-     "rmsDb": -23.02,
-     "peakDb": -5.98,
-     "transcript": "once I start I cannot stop myself and you know, once I start I cannot stop myself and you",
+     "rmsDb": -18.34,
+     "peakDb": -7.28,
+     "transcript": "no,",
      "words": [
       {
-       "start": 275.84,
-       "end": 275.86,
-       "word": "once"
-      },
-      {
-       "start": 275.86,
-       "end": 276.04,
-       "word": "I"
-      },
-      {
-       "start": 276.04,
-       "end": 276.28,
-       "word": "start"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "I"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "cannot"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "stop"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "myself"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "and"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "you"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "know,"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "once"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "I"
-      },
-      {
-       "start": 276.28,
-       "end": 276.28,
-       "word": "start"
-      },
-      {
-       "start": 276.28,
-       "end": 276.88,
-       "word": "I"
-      },
-      {
-       "start": 276.88,
-       "end": 277.38,
-       "word": "cannot"
-      },
-      {
-       "start": 277.38,
-       "end": 278.24,
-       "word": "stop"
-      },
-      {
-       "start": 278.24,
-       "end": 278.92,
-       "word": "myself"
-      },
-      {
-       "start": 278.92,
-       "end": 279.42,
-       "word": "and"
-      },
-      {
-       "start": 279.42,
-       "end": 279.88,
-       "word": "you"
+       "start": 266.44,
+       "end": 266.78,
+       "word": "no,"
       }
      ]
     },
@@ -5404,735 +5259,50 @@
      "sound": "discipline_bv_ph_017",
      "kind": "ph",
      "file": "bv/bv-ph-017.wav",
-     "startSeconds": 280.54,
-     "endSeconds": 280.74,
-     "seconds": 0.2,
-     "startBar": 143,
-     "bars": 0.102,
+     "startSeconds": 267.22,
+     "endSeconds": 271.08,
+     "seconds": 3.86,
+     "startBar": 136,
+     "bars": 1.962,
      "section": "Fade Start",
-     "rmsDb": -19.68,
-     "peakDb": -10.38,
-     "transcript": "know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start I cannot stop myself and you know, once I start",
+     "rmsDb": -20.52,
+     "peakDb": -4.91,
+     "transcript": "once I start I cannot stop myself",
      "words": [
       {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 267.32,
+       "end": 267.9,
        "word": "once"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 267.9,
+       "end": 268.16,
        "word": "I"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 268.16,
+       "end": 268.52,
        "word": "start"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 268.52,
+       "end": 269.04,
        "word": "I"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 269.04,
+       "end": 269.62,
        "word": "cannot"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 269.62,
+       "end": 270.4,
        "word": "stop"
       },
       {
-       "start": 280.64,
-       "end": 280.64,
+       "start": 270.4,
+       "end": 270.98,
        "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "cannot"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "stop"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "myself"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "and"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "you"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "know,"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "once"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "I"
-      },
-      {
-       "start": 280.64,
-       "end": 280.64,
-       "word": "start"
       }
      ]
     },
@@ -6141,60 +5311,20 @@
      "sound": "discipline_bv_ph_018",
      "kind": "ph",
      "file": "bv/bv-ph-018.wav",
-     "startSeconds": 280.54,
-     "endSeconds": 287.32,
-     "seconds": 6.78,
-     "startBar": 143,
-     "bars": 3.446,
+     "startSeconds": 272.52,
+     "endSeconds": 273.38,
+     "seconds": 0.86,
+     "startBar": 139,
+     "bars": 0.437,
      "section": "Fade Start",
-     "rmsDb": -20.95,
-     "peakDb": -5.18,
-     "transcript": "Do, no, once I start I cannot stop myself.",
+     "rmsDb": -19.82,
+     "peakDb": -8.44,
+     "transcript": "Do,",
      "words": [
       {
-       "start": 280.64,
-       "end": 281.08,
+       "start": 272.62,
+       "end": 273.28,
        "word": "Do,"
-      },
-      {
-       "start": 281.2,
-       "end": 282.54,
-       "word": "no,"
-      },
-      {
-       "start": 283.02,
-       "end": 283.62,
-       "word": "once"
-      },
-      {
-       "start": 283.62,
-       "end": 283.88,
-       "word": "I"
-      },
-      {
-       "start": 283.88,
-       "end": 284.24,
-       "word": "start"
-      },
-      {
-       "start": 284.24,
-       "end": 284.78,
-       "word": "I"
-      },
-      {
-       "start": 284.78,
-       "end": 285.5,
-       "word": "cannot"
-      },
-      {
-       "start": 285.5,
-       "end": 286.14,
-       "word": "stop"
-      },
-      {
-       "start": 286.14,
-       "end": 287.22,
-       "word": "myself."
       }
      ]
     },
@@ -6203,20 +5333,50 @@
      "sound": "discipline_bv_ph_019",
      "kind": "ph",
      "file": "bv/bv-ph-019.wav",
-     "startSeconds": 288.26,
-     "endSeconds": 289.02,
-     "seconds": 0.76,
-     "startBar": 147,
-     "bars": 0.386,
+     "startSeconds": 275.28,
+     "endSeconds": 278.94,
+     "seconds": 3.66,
+     "startBar": 140,
+     "bars": 1.861,
      "section": "Fade Start",
-     "rmsDb": -20.84,
-     "peakDb": -9.35,
-     "transcript": "Do,",
+     "rmsDb": -22.41,
+     "peakDb": -5.98,
+     "transcript": "once I start I cannot stop myself",
      "words": [
       {
-       "start": 288.36,
-       "end": 288.92,
-       "word": "Do,"
+       "start": 275.38,
+       "end": 275.84,
+       "word": "once"
+      },
+      {
+       "start": 275.84,
+       "end": 276.02,
+       "word": "I"
+      },
+      {
+       "start": 276.02,
+       "end": 276.34,
+       "word": "start"
+      },
+      {
+       "start": 276.34,
+       "end": 276.94,
+       "word": "I"
+      },
+      {
+       "start": 276.94,
+       "end": 277.54,
+       "word": "cannot"
+      },
+      {
+       "start": 277.54,
+       "end": 278.26,
+       "word": "stop"
+      },
+      {
+       "start": 278.26,
+       "end": 278.84,
+       "word": "myself"
       }
      ]
     },
@@ -6225,50 +5385,20 @@
      "sound": "discipline_bv_ph_020",
      "kind": "ph",
      "file": "bv/bv-ph-020.wav",
-     "startSeconds": 290.94,
-     "endSeconds": 295.16,
-     "seconds": 4.22,
-     "startBar": 148,
-     "bars": 2.145,
+     "startSeconds": 278.74,
+     "endSeconds": 280.08,
+     "seconds": 1.34,
+     "startBar": 142,
+     "bars": 0.681,
      "section": "Fade Start",
-     "rmsDb": -22.74,
-     "peakDb": -6.01,
-     "transcript": "once I start I cannot stop myself.",
+     "rmsDb": -24.94,
+     "peakDb": -5.98,
+     "transcript": "and",
      "words": [
       {
-       "start": 291.04,
-       "end": 291.58,
-       "word": "once"
-      },
-      {
-       "start": 291.58,
-       "end": 291.78,
-       "word": "I"
-      },
-      {
-       "start": 291.78,
-       "end": 292.12,
-       "word": "start"
-      },
-      {
-       "start": 292.12,
-       "end": 292.68,
-       "word": "I"
-      },
-      {
-       "start": 292.68,
-       "end": 293.24,
-       "word": "cannot"
-      },
-      {
-       "start": 293.24,
-       "end": 294.0,
-       "word": "stop"
-      },
-      {
-       "start": 294.0,
-       "end": 295.06,
-       "word": "myself."
+       "start": 278.84,
+       "end": 279.98,
+       "word": "and"
       }
      ]
     },
@@ -6277,20 +5407,65 @@
      "sound": "discipline_bv_ph_021",
      "kind": "ph",
      "file": "bv/bv-ph-021.wav",
-     "startSeconds": 296.11,
-     "endSeconds": 296.95,
-     "seconds": 0.84,
-     "startBar": 151,
-     "bars": 0.427,
+     "startSeconds": 280.64,
+     "endSeconds": 288.0,
+     "seconds": 7.36,
+     "startBar": 143,
+     "bars": 3.741,
      "section": "Fade Start",
-     "rmsDb": -21.69,
-     "peakDb": -8.13,
-     "transcript": "Do,",
+     "rmsDb": -21.39,
+     "peakDb": -5.18,
+     "transcript": "do no once I start I cannot stop myself and",
      "words": [
       {
-       "start": 296.21,
-       "end": 296.85,
-       "word": "Do,"
+       "start": 280.74,
+       "end": 281.12,
+       "word": "do"
+      },
+      {
+       "start": 281.12,
+       "end": 282.52,
+       "word": "no"
+      },
+      {
+       "start": 282.52,
+       "end": 283.7,
+       "word": "once"
+      },
+      {
+       "start": 283.7,
+       "end": 283.88,
+       "word": "I"
+      },
+      {
+       "start": 283.88,
+       "end": 284.38,
+       "word": "start"
+      },
+      {
+       "start": 284.38,
+       "end": 284.78,
+       "word": "I"
+      },
+      {
+       "start": 284.78,
+       "end": 285.46,
+       "word": "cannot"
+      },
+      {
+       "start": 285.46,
+       "end": 286.14,
+       "word": "stop"
+      },
+      {
+       "start": 286.14,
+       "end": 287.0,
+       "word": "myself"
+      },
+      {
+       "start": 287.0,
+       "end": 287.9,
+       "word": "and"
       }
      ]
     },
@@ -6299,20 +5474,25 @@
      "sound": "discipline_bv_ph_022",
      "kind": "ph",
      "file": "bv/bv-ph-022.wav",
-     "startSeconds": 297.81,
-     "endSeconds": 298.33,
-     "seconds": 0.52,
-     "startBar": 152,
-     "bars": 0.264,
+     "startSeconds": 288.58,
+     "endSeconds": 290.3,
+     "seconds": 1.72,
+     "startBar": 147,
+     "bars": 0.874,
      "section": "Fade Start",
-     "rmsDb": -20.15,
-     "peakDb": -8.49,
-     "transcript": "no,",
+     "rmsDb": -19.98,
+     "peakDb": -9.35,
+     "transcript": "do once",
      "words": [
       {
-       "start": 297.91,
-       "end": 298.23,
-       "word": "no,"
+       "start": 288.68,
+       "end": 289.1,
+       "word": "do"
+      },
+      {
+       "start": 289.1,
+       "end": 290.2,
+       "word": "once"
       }
      ]
     },
@@ -6321,28 +5501,90 @@
      "sound": "discipline_bv_ph_023",
      "kind": "ph",
      "file": "bv/bv-ph-023.wav",
-     "startSeconds": 298.67,
-     "endSeconds": 302.73,
-     "seconds": 4.06,
-     "startBar": 152,
-     "bars": 2.064,
+     "startSeconds": 291.46,
+     "endSeconds": 295.22,
+     "seconds": 3.76,
+     "startBar": 149,
+     "bars": 1.911,
      "section": "Fade Start",
-     "rmsDb": -21.0,
-     "peakDb": -5.21,
-     "transcript": "once I start I cannot stop myself.",
+     "rmsDb": -22.69,
+     "peakDb": -6.01,
+     "transcript": "I start I cannot stop myself",
      "words": [
       {
-       "start": 298.77,
-       "end": 299.33,
-       "word": "once"
-      },
-      {
-       "start": 299.33,
-       "end": 299.63,
+       "start": 291.56,
+       "end": 291.78,
        "word": "I"
       },
       {
-       "start": 299.63,
+       "start": 291.78,
+       "end": 292.1,
+       "word": "start"
+      },
+      {
+       "start": 292.1,
+       "end": 292.7,
+       "word": "I"
+      },
+      {
+       "start": 292.7,
+       "end": 293.26,
+       "word": "cannot"
+      },
+      {
+       "start": 293.26,
+       "end": 294.0,
+       "word": "stop"
+      },
+      {
+       "start": 294.0,
+       "end": 295.12,
+       "word": "myself"
+      }
+     ]
+    },
+    {
+     "id": "bv-ph-024",
+     "sound": "discipline_bv_ph_024",
+     "kind": "ph",
+     "file": "bv/bv-ph-024.wav",
+     "startSeconds": 295.77,
+     "endSeconds": 302.71,
+     "seconds": 6.94,
+     "startBar": 151,
+     "bars": 3.528,
+     "section": "Fade Start",
+     "rmsDb": -21.15,
+     "peakDb": -5.21,
+     "transcript": "and do no once I start I cannot stop myself",
+     "words": [
+      {
+       "start": 295.87,
+       "end": 296.49,
+       "word": "and"
+      },
+      {
+       "start": 296.49,
+       "end": 296.97,
+       "word": "do"
+      },
+      {
+       "start": 296.97,
+       "end": 298.23,
+       "word": "no"
+      },
+      {
+       "start": 298.23,
+       "end": 299.31,
+       "word": "once"
+      },
+      {
+       "start": 299.31,
+       "end": 299.61,
+       "word": "I"
+      },
+      {
+       "start": 299.61,
        "end": 300.13,
        "word": "start"
       },
@@ -6353,18 +5595,18 @@
       },
       {
        "start": 300.51,
-       "end": 301.23,
+       "end": 301.19,
        "word": "cannot"
       },
       {
-       "start": 301.23,
+       "start": 301.19,
        "end": 301.87,
        "word": "stop"
       },
       {
        "start": 301.87,
-       "end": 302.63,
-       "word": "myself."
+       "end": 302.61,
+       "word": "myself"
       }
      ]
     }
@@ -23226,6 +22468,104 @@
      "section": "Fade Start",
      "rmsDb": -27.09,
      "peakDb": -9.22
+    },
+    {
+     "id": "woo-voc-hit-001",
+     "sound": "discipline_woo_voc_hit_001",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-001.wav",
+     "startSeconds": 131.86,
+     "endSeconds": 146.154989,
+     "seconds": 14.294989,
+     "startBar": 68,
+     "bars": 7.267,
+     "section": "piano",
+     "rmsDb": -24.07,
+     "peakDb": -9.93
+    },
+    {
+     "id": "woo-voc-hit-002",
+     "sound": "discipline_woo_voc_hit_002",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-002.wav",
+     "startSeconds": 242.03,
+     "endSeconds": 248.554989,
+     "seconds": 6.524989,
+     "startBar": 124,
+     "bars": 3.317,
+     "section": "Fade Start",
+     "rmsDb": -26.08,
+     "peakDb": -9.58
+    },
+    {
+     "id": "woo-voc-hit-003",
+     "sound": "discipline_woo_voc_hit_003",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-003.wav",
+     "startSeconds": 249.55,
+     "endSeconds": 256.314989,
+     "seconds": 6.764989,
+     "startBar": 127,
+     "bars": 3.439,
+     "section": "Fade Start",
+     "rmsDb": -25.97,
+     "peakDb": -9.17
+    },
+    {
+     "id": "woo-voc-hit-004",
+     "sound": "discipline_woo_voc_hit_004",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-004.wav",
+     "startSeconds": 257.77,
+     "endSeconds": 264.314989,
+     "seconds": 6.544989,
+     "startBar": 132,
+     "bars": 3.327,
+     "section": "Fade Start",
+     "rmsDb": -25.73,
+     "peakDb": -9.87
+    },
+    {
+     "id": "woo-voc-hit-005",
+     "sound": "discipline_woo_voc_hit_005",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-005.wav",
+     "startSeconds": 273.5,
+     "endSeconds": 279.934989,
+     "seconds": 6.434989,
+     "startBar": 140,
+     "bars": 3.271,
+     "section": "Fade Start",
+     "rmsDb": -26.88,
+     "peakDb": -10.24
+    },
+    {
+     "id": "woo-voc-hit-006",
+     "sound": "discipline_woo_voc_hit_006",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-006.wav",
+     "startSeconds": 281.04,
+     "endSeconds": 287.824989,
+     "seconds": 6.784989,
+     "startBar": 143,
+     "bars": 3.449,
+     "section": "Fade Start",
+     "rmsDb": -26.31,
+     "peakDb": -9.22
+    },
+    {
+     "id": "woo-voc-hit-007",
+     "sound": "discipline_woo_voc_hit_007",
+     "kind": "hit",
+     "file": "woo-voc/woo-voc-hit-007.wav",
+     "startSeconds": 289.24,
+     "endSeconds": 295.794989,
+     "seconds": 6.554989,
+     "startBar": 148,
+     "bars": 3.332,
+     "section": "Fade Start",
+     "rmsDb": -26.33,
+     "peakDb": -10.81
     }
    ]
   },

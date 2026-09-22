@@ -1,0 +1,603 @@
+{
+ "deploy": false,
+ "license": "CC-BY-NC-SA-3.0",
+ "source": "Nine Inch Nails - The Slip - 999,999 multitracks, 91 bpm, https://www.nin.com/",
+ "song": {
+  "id": "999-999",
+  "title": "999,999",
+  "bpm": 91.0,
+  "beats_per_bar": 4.0,
+  "markers": [
+   [
+    3,
+    "top"
+   ],
+   [
+    11,
+    "insert 8 bars"
+   ]
+  ]
+ },
+ "samples": {
+  "999_999_andromeda_l1_001": {
+   "sound": "andromeda:0",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_002": {
+   "sound": "andromeda:1",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_003": {
+   "sound": "andromeda:2",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_004": {
+   "sound": "andromeda:3",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_005": {
+   "sound": "andromeda:4",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_006": {
+   "sound": "andromeda:5",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_007": {
+   "sound": "andromeda:6",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_008": {
+   "sound": "andromeda:7",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_009": {
+   "sound": "andromeda:8",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_010": {
+   "sound": "andromeda:9",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_011": {
+   "sound": "andromeda:10",
+   "bars": 1
+  },
+  "999_999_andromeda_l1_012": {
+   "sound": "andromeda:11",
+   "bars": 1
+  },
+  "999_999_bass_l1_001": {
+   "sound": "bass:0",
+   "bars": 1
+  },
+  "999_999_bass_l1_002": {
+   "sound": "bass:1",
+   "bars": 1
+  },
+  "999_999_bass_l1_003": {
+   "sound": "bass:2",
+   "bars": 1
+  },
+  "999_999_bass_l1_004": {
+   "sound": "bass:3",
+   "bars": 1
+  },
+  "999_999_bass_l1_005": {
+   "sound": "bass:4",
+   "bars": 1
+  },
+  "999_999_bass_l1_006": {
+   "sound": "bass:5",
+   "bars": 1
+  },
+  "999_999_bass_l1_007": {
+   "sound": "bass:6",
+   "bars": 1
+  },
+  "999_999_bass_l1_008": {
+   "sound": "bass:7",
+   "bars": 1
+  },
+  "999_999_bass_l1_009": {
+   "sound": "bass:8",
+   "bars": 1
+  },
+  "999_999_bass_l1_010": {
+   "sound": "bass:9",
+   "bars": 1
+  },
+  "999_999_bass_l1_011": {
+   "sound": "bass:10",
+   "bars": 1
+  },
+  "999_999_bass_l1_012": {
+   "sound": "bass:11",
+   "bars": 1
+  },
+  "999_999_bass_l1_013": {
+   "sound": "bass:12",
+   "bars": 1
+  },
+  "999_999_bass_l1_014": {
+   "sound": "bass:13",
+   "bars": 1
+  },
+  "999_999_bass_l1_015": {
+   "sound": "bass:14",
+   "bars": 1
+  },
+  "999_999_bass_l1_016": {
+   "sound": "bass:15",
+   "bars": 1
+  },
+  "999_999_bass_l1_017": {
+   "sound": "bass:16",
+   "bars": 1
+  },
+  "999_999_bass_l1_018": {
+   "sound": "bass:17",
+   "bars": 1
+  },
+  "999_999_bass_l1_019": {
+   "sound": "bass:18",
+   "bars": 1
+  },
+  "999_999_bass_l1_020": {
+   "sound": "bass:19",
+   "bars": 1
+  },
+  "999_999_bass_l1_021": {
+   "sound": "bass:20",
+   "bars": 1
+  },
+  "999_999_bass_l1_022": {
+   "sound": "bass:21",
+   "bars": 1
+  },
+  "999_999_bass_l1_023": {
+   "sound": "bass:22",
+   "bars": 1
+  },
+  "999_999_bass_l1_024": {
+   "sound": "bass:23",
+   "bars": 1
+  },
+  "999_999_bass_l1_025": {
+   "sound": "bass:24",
+   "bars": 1
+  },
+  "999_999_bass_l1_026": {
+   "sound": "bass:25",
+   "bars": 1
+  },
+  "999_999_bass_l1_027": {
+   "sound": "bass:26",
+   "bars": 1
+  },
+  "999_999_bass_l1_028": {
+   "sound": "bass:27",
+   "bars": 1
+  },
+  "999_999_bass_l1_029": {
+   "sound": "bass:28",
+   "bars": 1
+  },
+  "999_999_bass_l1_030": {
+   "sound": "bass:29",
+   "bars": 1
+  },
+  "999_999_bass_l2_001": {
+   "sound": "bass:30",
+   "bars": 2
+  },
+  "999_999_bass_l2_002": {
+   "sound": "bass:31",
+   "bars": 2
+  },
+  "999_999_bass_l2_003": {
+   "sound": "bass:32",
+   "bars": 2
+  },
+  "999_999_bass_l2_004": {
+   "sound": "bass:33",
+   "bars": 2
+  },
+  "999_999_bass_l2_005": {
+   "sound": "bass:34",
+   "bars": 2
+  },
+  "999_999_bass_l2_006": {
+   "sound": "bass:35",
+   "bars": 2
+  },
+  "999_999_bass_l2_007": {
+   "sound": "bass:36",
+   "bars": 2
+  },
+  "999_999_bass_l2_008": {
+   "sound": "bass:37",
+   "bars": 2
+  },
+  "999_999_bass_l2_009": {
+   "sound": "bass:38",
+   "bars": 2
+  },
+  "999_999_bass_l2_010": {
+   "sound": "bass:39",
+   "bars": 2
+  },
+  "999_999_bass_l2_011": {
+   "sound": "bass:40",
+   "bars": 2
+  },
+  "999_999_bass_l2_012": {
+   "sound": "bass:41",
+   "bars": 2
+  },
+  "999_999_bass_l2_013": {
+   "sound": "bass:42",
+   "bars": 2
+  },
+  "999_999_bass_l2_014": {
+   "sound": "bass:43",
+   "bars": 2
+  },
+  "999_999_bass_l2_015": {
+   "sound": "bass:44",
+   "bars": 2
+  },
+  "999_999_bass_l4_001": {
+   "sound": "bass:45",
+   "bars": 4
+  },
+  "999_999_bass_l4_002": {
+   "sound": "bass:46",
+   "bars": 4
+  },
+  "999_999_bass_l4_003": {
+   "sound": "bass:47",
+   "bars": 4
+  },
+  "999_999_bass_l4_004": {
+   "sound": "bass:48",
+   "bars": 4
+  },
+  "999_999_bass_l4_005": {
+   "sound": "bass:49",
+   "bars": 4
+  },
+  "999_999_bass_l4_006": {
+   "sound": "bass:50",
+   "bars": 4
+  },
+  "999_999_bass_l4_007": {
+   "sound": "bass:51",
+   "bars": 4
+  },
+  "999_999_drone_l1_001": {
+   "sound": "drone:0",
+   "bars": 1
+  },
+  "999_999_drone_l1_002": {
+   "sound": "drone:1",
+   "bars": 1
+  },
+  "999_999_drone_l1_003": {
+   "sound": "drone:2",
+   "bars": 1
+  },
+  "999_999_drone_l1_004": {
+   "sound": "drone:3",
+   "bars": 1
+  },
+  "999_999_drone_l1_005": {
+   "sound": "drone:4",
+   "bars": 1
+  },
+  "999_999_drone_l1_006": {
+   "sound": "drone:5",
+   "bars": 1
+  },
+  "999_999_drone_l1_007": {
+   "sound": "drone:6",
+   "bars": 1
+  },
+  "999_999_drone_l1_008": {
+   "sound": "drone:7",
+   "bars": 1
+  },
+  "999_999_drone_l1_009": {
+   "sound": "drone:8",
+   "bars": 1
+  },
+  "999_999_drone_l1_010": {
+   "sound": "drone:9",
+   "bars": 1
+  },
+  "999_999_drone_l1_011": {
+   "sound": "drone:10",
+   "bars": 1
+  },
+  "999_999_drone_l1_012": {
+   "sound": "drone:11",
+   "bars": 1
+  },
+  "999_999_drone_l1_013": {
+   "sound": "drone:12",
+   "bars": 1
+  },
+  "999_999_drone_l1_014": {
+   "sound": "drone:13",
+   "bars": 1
+  },
+  "999_999_drone_l1_015": {
+   "sound": "drone:14",
+   "bars": 1
+  },
+  "999_999_drone_l1_016": {
+   "sound": "drone:15",
+   "bars": 1
+  },
+  "999_999_drone_l1_017": {
+   "sound": "drone:16",
+   "bars": 1
+  },
+  "999_999_drone_l1_018": {
+   "sound": "drone:17",
+   "bars": 1
+  },
+  "999_999_drone_l1_019": {
+   "sound": "drone:18",
+   "bars": 1
+  },
+  "999_999_drone_l1_020": {
+   "sound": "drone:19",
+   "bars": 1
+  },
+  "999_999_drone_l1_021": {
+   "sound": "drone:20",
+   "bars": 1
+  },
+  "999_999_drone_l1_022": {
+   "sound": "drone:21",
+   "bars": 1
+  },
+  "999_999_drone_l1_023": {
+   "sound": "drone:22",
+   "bars": 1
+  },
+  "999_999_drone_l1_024": {
+   "sound": "drone:23",
+   "bars": 1
+  },
+  "999_999_drone_l1_025": {
+   "sound": "drone:24",
+   "bars": 1
+  },
+  "999_999_drone_l1_026": {
+   "sound": "drone:25",
+   "bars": 1
+  },
+  "999_999_drone_l1_027": {
+   "sound": "drone:26",
+   "bars": 1
+  },
+  "999_999_drone_l1_028": {
+   "sound": "drone:27",
+   "bars": 1
+  },
+  "999_999_drone_l1_029": {
+   "sound": "drone:28",
+   "bars": 1
+  },
+  "999_999_drone_l1_030": {
+   "sound": "drone:29",
+   "bars": 1
+  },
+  "999_999_drone_l1_031": {
+   "sound": "drone:30",
+   "bars": 1
+  },
+  "999_999_drone_l1_032": {
+   "sound": "drone:31",
+   "bars": 1
+  },
+  "999_999_drone_l2_001": {
+   "sound": "drone:32",
+   "bars": 2
+  },
+  "999_999_drone_l2_002": {
+   "sound": "drone:33",
+   "bars": 2
+  },
+  "999_999_drone_l2_003": {
+   "sound": "drone:34",
+   "bars": 2
+  },
+  "999_999_drone_l2_004": {
+   "sound": "drone:35",
+   "bars": 2
+  },
+  "999_999_drone_l2_005": {
+   "sound": "drone:36",
+   "bars": 2
+  },
+  "999_999_drone_l2_006": {
+   "sound": "drone:37",
+   "bars": 2
+  },
+  "999_999_drone_l2_007": {
+   "sound": "drone:38",
+   "bars": 2
+  },
+  "999_999_drone_l2_008": {
+   "sound": "drone:39",
+   "bars": 2
+  },
+  "999_999_drone_l2_009": {
+   "sound": "drone:40",
+   "bars": 2
+  },
+  "999_999_drone_l2_010": {
+   "sound": "drone:41",
+   "bars": 2
+  },
+  "999_999_drone_l2_011": {
+   "sound": "drone:42",
+   "bars": 2
+  },
+  "999_999_drone_l2_012": {
+   "sound": "drone:43",
+   "bars": 2
+  },
+  "999_999_drone_l2_013": {
+   "sound": "drone:44",
+   "bars": 2
+  },
+  "999_999_drone_l2_014": {
+   "sound": "drone:45",
+   "bars": 2
+  },
+  "999_999_drone_l2_015": {
+   "sound": "drone:46",
+   "bars": 2
+  },
+  "999_999_drone_l2_016": {
+   "sound": "drone:47",
+   "bars": 2
+  },
+  "999_999_drone_l4_001": {
+   "sound": "drone:48",
+   "bars": 4
+  },
+  "999_999_drone_l4_002": {
+   "sound": "drone:49",
+   "bars": 4
+  },
+  "999_999_drone_l4_003": {
+   "sound": "drone:50",
+   "bars": 4
+  },
+  "999_999_drone_l4_004": {
+   "sound": "drone:51",
+   "bars": 4
+  },
+  "999_999_drone_l4_005": {
+   "sound": "drone:52",
+   "bars": 4
+  },
+  "999_999_drone_l4_006": {
+   "sound": "drone:53",
+   "bars": 4
+  },
+  "999_999_drone_l4_007": {
+   "sound": "drone:54",
+   "bars": 4
+  },
+  "999_999_slip_l1_001": {
+   "sound": "slip:0",
+   "bars": 1
+  },
+  "999_999_slip_l1_002": {
+   "sound": "slip:1",
+   "bars": 1
+  },
+  "999_999_slip_l1_003": {
+   "sound": "slip:2",
+   "bars": 1
+  },
+  "999_999_slip_l1_004": {
+   "sound": "slip:3",
+   "bars": 1
+  },
+  "999_999_slip_l1_005": {
+   "sound": "slip:4",
+   "bars": 1
+  },
+  "999_999_slip_l1_006": {
+   "sound": "slip:5",
+   "bars": 1
+  },
+  "999_999_slip_l1_007": {
+   "sound": "slip:6",
+   "bars": 1
+  },
+  "999_999_slip_l1_008": {
+   "sound": "slip:7",
+   "bars": 1
+  },
+  "999_999_slip_l1_009": {
+   "sound": "slip:8",
+   "bars": 1
+  },
+  "999_999_slip_l1_010": {
+   "sound": "slip:9",
+   "bars": 1
+  },
+  "999_999_slip_l1_011": {
+   "sound": "slip:10",
+   "bars": 1
+  },
+  "999_999_slip_l1_012": {
+   "sound": "slip:11",
+   "bars": 1
+  },
+  "999_999_slip_l1_013": {
+   "sound": "slip:12",
+   "bars": 1
+  },
+  "999_999_slip_l1_014": {
+   "sound": "slip:13",
+   "bars": 1
+  },
+  "999_999_slip_l1_015": {
+   "sound": "slip:14",
+   "bars": 1
+  },
+  "999_999_slip_l2_001": {
+   "sound": "slip:15",
+   "bars": 2
+  },
+  "999_999_slip_l2_002": {
+   "sound": "slip:16",
+   "bars": 2
+  },
+  "999_999_slip_l2_003": {
+   "sound": "slip:17",
+   "bars": 2
+  },
+  "999_999_slip_l2_004": {
+   "sound": "slip:18",
+   "bars": 2
+  },
+  "999_999_slip_l2_005": {
+   "sound": "slip:19",
+   "bars": 2
+  },
+  "999_999_slip_l2_006": {
+   "sound": "slip:20",
+   "bars": 2
+  },
+  "999_999_slip_l2_007": {
+   "sound": "slip:21",
+   "bars": 2
+  },
+  "999_999_slip_l4_001": {
+   "sound": "slip:22",
+   "bars": 4
+  },
+  "999_999_slip_l4_002": {
+   "sound": "slip:23",
+   "bars": 4
+  },
+  "999_999_slip_l4_003": {
+   "sound": "slip:24",
+   "bars": 4
+  },
+  "999_999_slip_hit_001": {
+   "sound": "slip:25",
+   "bars": 15.885
+  }
+ }
+}

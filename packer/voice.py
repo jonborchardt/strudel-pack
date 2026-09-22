@@ -27,18 +27,24 @@ def available() -> bool:
         return False
 
 
-def transcribe(audio: np.ndarray, sample_rate: int, model_size: str = "small") -> list[dict[str, Any]]:
+def transcribe(audio: np.ndarray, sample_rate: int, model_size: str = "small", language: str = "en") -> list[dict[str, Any]]:
     """[{start, end, text, words: [{start, end, word}]}] with times in seconds of the source stem."""
     from faster_whisper import WhisperModel
 
     model = _models.get(model_size)
     if model is None:
         model = _models[model_size] = WhisperModel(model_size, device="cpu", compute_type="int8")
+    # Sung, processed vocals score high on whisper's no-speech check and confuse its 30 s language guess, so the
+    # defaults dropped whole stems (Letting You LV came back empty once, 23 segments the next run). Forcing the
+    # language, loosening no_speech and not conditioning on the previous text roughly doubled the words found.
     segments, _info = model.transcribe(
         to_mono16k(audio, sample_rate),
+        language=language,
         word_timestamps=True,
         vad_filter=True,
         vad_parameters={"min_silence_duration_ms": 500, "speech_pad_ms": 200},
+        no_speech_threshold=0.9,
+        condition_on_previous_text=False,
     )
     out = []
     for seg in segments:
