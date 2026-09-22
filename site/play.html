@@ -68,7 +68,8 @@ stack(
   }
   function show(i) { $('examples').value = i; $('code').value = examples[i].code; }
   $('examples').onchange = () => show(+$('examples').value);
-  $('next').onclick = () => show((+$('examples').value + 1) % examples.length);
+  // next: stop what is playing, show the next example, play it
+  $('next').onclick = () => { stopAll(); show((+$('examples').value + 1) % examples.length); play(); };
   window.addEventListener('hashchange', () => { if (index) buildExamples(); });
 
   // samples already triggered keep sounding after the scheduler stops (a 4-bar loop for up to 8 s), so the master gain
@@ -88,7 +89,8 @@ stack(
   $('play').onclick = play;
   // strudel.hush, not the bare hush: after the first evaluate the repl installs its own global `hush` (the one that
   // clears `$:` patterns and returns silence) over @strudel/web's, so the bare name stops nothing.
-  $('stop').onclick = () => { strudel.hush(); master()?.setTargetAtTime(0, getAudioContext().currentTime, 0.02); status('stopped'); };
+  const stopAll = () => { strudel.hush(); master()?.setTargetAtTime(0, getAudioContext().currentTime, 0.02); status('stopped'); };
+  $('stop').onclick = stopAll;
   $('code').addEventListener('keydown', (e) => { if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); play(); } });
   // strudel logs a hap that fails to sound ("sound x not found") as a plain line, not an error: match the text too
   document.addEventListener('strudel.log', (e) => { if (e.detail.type === 'error' || /^\[(getTrigger|cyclist)\] error/.test(e.detail.message)) status(`error: ${e.detail.message}`); });
