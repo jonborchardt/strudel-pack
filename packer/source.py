@@ -6,18 +6,23 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
-ROLES = ("vocal", "drums", "perc", "bass", "guitar", "keys", "drone", "synth", "other")
-# first match wins; two-letter abbreviations must be whole words
+ROLES = ("vocal", "drums", "perc", "bass", "guitar", "keys", "strings", "winds", "drone", "synth", "other")
+# first match wins; two-letter abbreviations must be whole words. Tuned on The Slip and Ghosts I-IV stem names.
 _ROLE_KEYWORDS = [
-    ("vocal", (r"\bvoc", r"\bvox", r"\bvx\b", r"\blv\b", r"\bbv\d?\b", r"\bwoo\b")),
-    ("drums", (r"drum",)),
-    ("perc", (r"perc", r"tamb", r"clap", r"shaker")),
-    ("bass", (r"bass",)),
-    ("guitar", (r"gtr", r"guitar", r"riff", r"strum")),
-    ("keys", (r"piano", r"keys", r"marimba", r"organ", r"rhodes")),
-    ("drone", (r"drone", r"\bamb", r"noise")),
-    ("synth", (r"synth", r"xpander", r"rozz", r"andromeda", r"vostok", r"pluck", r"expand", r"stab",
-               r"crank", r"sweep", r"warped", r"tone", r"strings")),
+    ("vocal", (r"\bvoc", r"\bvox", r"\bvx\b", r"\blv\b", r"\bbv\d?\b", r"\bwoo\b", r"voice", r"throat", r"chant", r"\btalk",
+               r"groan", r"scream", r"breath\b", r"gutt?[eu]ral", r"humming", r"\blead\b")),  # "Discipline Lead" is the lead vocal
+    ("drums", (r"drum", r"kick", r"\bkk\b", r"snare", r"\bsnr\b", r"\bhat", r"\bhh\b", r"\btoms?\b", r"\bbeat", r"909", r"808")),
+    ("perc", (r"perc", r"tamb", r"clap", r"shaker", r"kong", r"conga", r"bongo", r"tabla", r"timpani", r"\bhitz?\b", r"coins")),
+    ("bass", (r"bass", r"\bsub\b")),
+    ("guitar", (r"gtr", r"guitar", r"riff", r"strum", r"banjo", r"mando")),
+    ("keys", (r"piano", r"keys", r"marimba", r"marim", r"organ", r"rhodes", r"vibes", r"glocken", r"kalim", r"dulcimer",
+              r"m[- ]?tron", r"celest")),
+    ("strings", (r"cello", r"viola", r"violin", r"contra\b", r"classical", r"strings")),
+    ("winds", (r"flute", r"horn", r"melodica", r"harmonica", r"digeridoo", r"didgeridoo")),
+    ("drone", (r"drone", r"\bamb", r"nois", r"noiz", r"atmos", r"suspense", r"saarang")),
+    ("synth", (r"synth", r"xpander", r"rozz", r"andromeda", r"vostok", r"pluck", r"pluky", r"expand", r"stab", r"crank",
+               r"sweep", r"warped", r"tone", r"modular", r"\bmod\b", r"buch", r"poly", r"pulse", r"puls", r"c64", r"8bit",
+               r"\barp", r"sonar", r"space[- ]?echo", r"robo")),
 ]
 
 
@@ -37,6 +42,7 @@ class Song:
     beats_per_bar: float  # quarter notes per bar (3.0 for 6/8), so bar seconds = 60 / bpm * beats_per_bar
     markers: list[tuple[int, str]]  # (start bar, 1-based; label)
     stems: list[Stem]
+    album: str = "The Slip"
 
 
 def slug(text: str) -> str:
@@ -52,7 +58,8 @@ def role_of(stem_name: str) -> str:
 
 
 def stem_names(filenames: list[str]) -> list[str]:
-    """Slugs with the word prefix shared by more than half the stems removed ("LITS Flute" -> "flute")."""
+    """Slugs with the word prefix shared by more than half the stems removed ("LITS Flute" -> "flute"), and likewise a
+    shared last word ("Drone 37" -> "drone")."""
     words = [f.split() for f in filenames]
     counts: Counter[tuple[str, ...]] = Counter()
     for w in words:
@@ -60,9 +67,13 @@ def stem_names(filenames: list[str]) -> list[str]:
             counts[tuple(w[:n])] += 1
     shared = [p for p, c in counts.items() if c > len(filenames) / 2]
     prefix = max(shared, key=len) if shared else ()
+    last = Counter(w[-1] for w in words if len(w) > 1)
+    suffix = next((s for s, c in last.items() if c > len(filenames) / 2), None)
     out = []
     for w in words:
         rest = w[len(prefix):] if tuple(w[: len(prefix)]) == prefix and len(w) > len(prefix) else w
+        if suffix and len(rest) > 1 and rest[-1] == suffix:
+            rest = rest[:-1]
         out.append(slug(" ".join(rest)))
     return out
 
@@ -124,17 +135,24 @@ def section_at(song: Song, bar: int) -> str:
     return label
 
 
+def song_title(folder_name: str) -> tuple[str, str, str]:
+    """(album, track number, title) from "Official - <Album> <NN> <Title> (...)"; the folder name itself when it is not."""
+    m = re.match(r"(?:Official - )?(.+?) (\d\d) (.+?) \(", folder_name)
+    return (m.group(1), m.group(2), m.group(3)) if m else ("", "", folder_name)
+
+
 def find_songs(root: Path) -> list[Song]:
+    folders = [p for p in sorted(root.iterdir()) if p.is_dir() and any(p.rglob("*.wav"))]
+    parsed = [song_title(p.name) for p in folders]
+    titles = Counter(t for _, _, t in parsed)
     songs = []
-    for folder in sorted(p for p in root.iterdir() if p.is_dir()):
+    for folder, (album, number, title) in zip(folders, parsed):
+        if titles[title] > 1:  # Ghosts I-IV names nine tracks "Ghosts I": the track number makes the official title
+            title = f"{int(number)} {title}"
         wavs = sorted(folder.rglob("*.wav"), key=lambda p: p.name.lower())
-        if not wavs:
-            continue
         mids = sorted(folder.rglob("*.mid"))
         bpm, bpb, markers = read_midi(mids[0]) if mids else (120.0, 4.0, [])
-        m = re.search(r"\d\d (.+?) \(", folder.name)
-        title = m.group(1) if m else folder.name
         names = stem_names([p.stem for p in wavs])
         stems = [Stem(p, n, role_of(p.stem)) for p, n in zip(wavs, names)]
-        songs.append(Song(slug(title), title, folder, bpm, bpb, markers, stems))
+        songs.append(Song(slug(title), title, folder, bpm, bpb, markers, stems, album or "The Slip"))
     return songs

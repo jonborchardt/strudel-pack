@@ -6,15 +6,18 @@
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a><a href="../packs/INDEX.md">INDEX.md</a></nav>
 <h1>Packs</h1>
 <p class="muted" id="summary">loading packs/index.json…</p>
-<p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff.</p>
+<p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff. <b>feel</b> and <b>moods</b> are strudle-bench vocabulary words (dark, punchy, sparse, ominous…) spelled from the axis columns, each 0..1 as a percentile of the whole store: <code>brightness &lt;.3</code> is the darkest third.</p>
 <div class="topscroll" id="topscroll"><div></div></div>
 <div class="tablewrap" id="wrap"><table id="t"><thead></thead><tbody></tbody></table></div>
 <p class="muted" id="more"></p>
 <script>
   const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   const $ = (id) => document.getElementById(id);
-  const COLS = ['sound', 'pack', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'section', 'rmsDb', 'peakDb', 'transcript', 'file'];
-  const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'rmsDb', 'peakDb']);
+  // the strudle-bench axes ride along as 0..1 percentiles of the store; feel and moods are the words they spell
+  const AXES = ['density', 'brightness', 'weight', 'space', 'articulation', 'aggression', 'groove', 'variation', 'organicness', 'width', 'register'];
+  const COLS = ['sound', 'pack', 'album', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'section', 'rmsDb', 'feel', 'moods', ...AXES, 'pitchHz', 'transcript', 'file'];
+  const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'rmsDb', 'pitchHz', ...AXES]);
+  const show = (v) => (Array.isArray(v) ? v.join(', ') : v);
   const LIMIT = 300;
   let clips = [], sortCol = null, sortDir = 1;
   const filters = {};
@@ -25,7 +28,7 @@
   const match = (c, col, f) => {
     const v = c[col];
     if (NUMERIC.has(col) && /^[<>]/.test(f)) { const n = parseFloat(f.slice(1)); return f[0] === '>' ? v > n : v < n; }
-    return String(v ?? '').toLowerCase().includes(f);
+    return String(show(v) ?? '').toLowerCase().includes(f);
   };
   function rows() {
     let out = clips.filter((c) => COLS.every((col) => !filters[col] || match(c, col, filters[col])));
@@ -38,7 +41,7 @@
   function render() {
     const all = rows(), shown = all.slice(0, LIMIT);
     $('t').tBodies[0].innerHTML = shown.map((c) => `<tr><td><a class="btn riff" href="play.html#${esc(c.sound)}">▶ riff</a></td>
-      ${COLS.map((col) => `<td>${col === 'sound' ? `<code title="click to copy">${esc(c[col])}</code>` : esc(c[col])}</td>`).join('')}
+      ${COLS.map((col) => `<td>${col === 'sound' ? `<code title="click to copy">${esc(c[col])}</code>` : esc(show(c[col]))}</td>`).join('')}
       <td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td></tr>`).join('');
     $('more').textContent = all.length > LIMIT ? `showing ${LIMIT} of ${all.length} matching clips: narrow the filter to see the rest` : `${all.length} matching clips`;
     for (const th of $('t').tHead.rows[0].cells) th.className = th.dataset.col === sortCol ? (sortDir > 0 ? 'asc' : 'desc') : '';

@@ -19,5 +19,8 @@ packer = "packer.cli:main"
 [tool.setuptools.packages.find]
 include = ["packer*"]
 
+[tool.setuptools.package-data]
+packer = ["vocab/*.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]

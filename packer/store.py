@@ -13,9 +13,10 @@ from typing import Any
 
 from . import __version__
 from .licensing import LICENSE
+from .vocab import AXES
 
-NUMERIC = ("bpm", "bars", "seconds", "startBar", "rmsDb", "peakDb")
-COLUMNS = ("sound", "pack", "stem", "role", "kind", "bars", "seconds", "section", "rmsDb", "transcript")
+NUMERIC = ("bpm", "bars", "seconds", "startBar", "rmsDb", "peakDb", "pitchHz", "pitchRange", "wordsPerSec", *AXES)
+COLUMNS = ("sound", "pack", "stem", "role", "kind", "bars", "section", "rmsDb", "feel", "moods", "transcript")
 
 
 def load_index(packs_dir: Path) -> dict[str, Any]:
@@ -32,7 +33,7 @@ def find(index: dict[str, Any], filters: dict[str, str], sort: str | None = None
             if want[:1] in "<>":
                 return v < float(want[1:]) if want[0] == "<" else v > float(want[1:])
             return float(v) == float(want)
-        return want.lower() in str(v or "").lower()
+        return want.lower() in (", ".join(v) if isinstance(v, list) else str(v or "")).lower()
 
     out = [c for c in index["clips"] if all(ok(c, k, v) for k, v in filters.items())]
     if sort:
@@ -41,7 +42,8 @@ def find(index: dict[str, Any], filters: dict[str, str], sort: str | None = None
 
 
 def table(clips: list[dict[str, Any]], columns: tuple[str, ...] = COLUMNS) -> str:
-    rows = [columns] + [tuple("" if c.get(k) is None else str(c[k]) for k in columns) for c in clips]
+    cell = lambda v: "" if v is None else ", ".join(v) if isinstance(v, list) else str(v)  # noqa: E731
+    rows = [columns] + [tuple(cell(c.get(k)) for k in columns) for c in clips]
     widths = [min(max(len(r[i]) for r in rows), 60) for i in range(len(columns))]
     return "\n".join("  ".join(v[:60].ljust(w) for v, w in zip(r, widths)).rstrip() for r in rows)
 
@@ -59,10 +61,11 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
         shutil.copyfile(packs_dir / c["file"], dest / name)
         out_clips.append({**c, "file": name})
     titles = ", ".join(p["title"] for p in packs)
+    albums = ", ".join(sorted({p.get("album", LICENSE["album"]) for p in packs}))
     pack = {
         "deploy": deploy,
         "license": LICENSE["license"],
-        "source": f"{LICENSE['attribution']} - {LICENSE['album']} multitracks ({titles}), {LICENSE['source_url']}; cut by strudle-pack",
+        "source": f"{LICENSE['attribution']} - {albums} multitracks ({titles}), {LICENSE['source_url']}; cut by strudle-pack",
         "samples": {c["sound"]: {"bars": c["bars"]} for c in clips},
     }
     manifest = {
@@ -70,16 +73,16 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "license": LICENSE, "packs": packs, "clips": out_clips,
     }
-    (dest / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8")
-    (dest / "strudel.json").write_text(json.dumps({c["sound"]: c["file"] for c in out_clips}, indent=1) + "\n", encoding="utf-8")
-    (dest / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    (dest / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (dest / "strudel.json").write_text(json.dumps({c["sound"]: c["file"] for c in out_clips}, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (dest / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8", newline="\n")
     (dest / "LICENSE-ASSETS.md").write_text(f"""# Asset license
 
 This file covers the audio clips in this folder.
 
 - Songs: {titles}
 - Artist: {LICENSE['attribution']}
-- Album: {LICENSE['album']}
+- Album: {albums}
 - Source: {LICENSE['source_url']}
 - License: {LICENSE['license']} ({LICENSE['license_url']})
 - Attribution required: {LICENSE['attribution']}
@@ -88,5 +91,5 @@ The clips are derivatives of the original multitrack release, cut on the bar gri
 unprocessed. The source license is ShareAlike and NonCommercial: anything built from these clips carries the same terms
 and may not be used commercially. Attribute the artist. Provenance per clip (song, stem, bar, section, transcript) is in
 manifest.json.
-""", encoding="utf-8")
+""", encoding="utf-8", newline="\n")
     return manifest

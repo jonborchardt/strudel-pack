@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from packer.source import Song, read_midi, role_of, section_at, slug, stem_names
+from packer.source import Song, find_songs, read_midi, role_of, section_at, slug, song_title, stem_names
 
 
 def _vlq(n):
@@ -45,11 +45,31 @@ def test_roles():
     assert role_of("Gtr Riff") == "guitar" and role_of("Piano") == "keys" and role_of("Drone") == "drone"
     assert role_of("Xpander") == "synth" and role_of("Breakdown") == "other" and role_of("Lo Tone") == "synth"
     assert role_of("weirdGtr") == "guitar"
+    # Ghosts I-IV names
+    assert role_of("Mox Kick") == "drums" and role_of("Beat FX") == "drums" and role_of("Konga") == "perc"
+    assert role_of("Banjo B Hi") == "guitar" and role_of("Mando Chops") == "guitar" and role_of("Vibes Dly") == "keys"
+    assert role_of("Violin Rhythms") == "strings" and role_of("French Horns") == "winds" and role_of("Scary Atmos") == "drone"
+    assert role_of("Buchla Sub") == "bass" and role_of("Modular Solo") == "synth" and role_of("Oct Voice") == "vocal"
+    assert role_of("Saarang Plucks") == "drone" and role_of("Elephant") == "other"
+    assert role_of("Discipline Lead") == "vocal" and role_of("M Tron 6") == "keys" and role_of("Space Echo Hi") == "synth"
 
 
 def test_stem_names_strip_shared_prefix():
     assert stem_names(["LITS Flute", "LITS Piano", "LITS Voc", "Lights Amb"]) == ["flute", "piano", "voc", "lights-amb"]
     assert stem_names(["Corona Radiata Drone", "Corona Radiata Gtr"]) == ["drone", "gtr"]
+    assert stem_names(["Drone 37", "Ali Beeps 37", "Saarang Plucks", "Elephant 37"]) == ["drone", "ali-beeps", "saarang-plucks", "elephant"]
+
+
+def test_song_title_and_collisions(tmp_path):
+    assert song_title("Official - Ghosts I-IV 03 Ghosts I (original full length wav)") == ("Ghosts I-IV", "03", "Ghosts I")
+    assert song_title("Official - The Slip 04 Discipline (original full-length wav)") == ("The Slip", "04", "Discipline")
+    assert song_title("loose folder") == ("", "", "loose folder")
+    for name in ("Official - Ghosts I-IV 01 Ghosts I (x)", "Official - Ghosts I-IV 02 Ghosts I (x)", "Official - The Slip 04 Discipline (x)"):
+        (tmp_path / name).mkdir()
+        (tmp_path / name / "a.wav").write_bytes(b"")
+    songs = find_songs(tmp_path)
+    assert [(s.id, s.title, s.album) for s in songs] == [
+        ("1-ghosts-i", "1 Ghosts I", "Ghosts I-IV"), ("2-ghosts-i", "2 Ghosts I", "Ghosts I-IV"), ("discipline", "Discipline", "The Slip")]
     assert slug("999,999 Bass") == "999-999-bass"
 
 

@@ -20,11 +20,11 @@ This file covers the audio clips in this folder. It does not license the packer 
 
 - Song: {song.title}
 - Artist: {license['attribution']}
-- Album: {license['album']}
+- Album: {song.album}
 - Source: {license['source_url']}
 - License: {license['license']} ({license['license_url']})
 - Attribution required: {license['attribution']}
 
 The clips are derivatives of the original multitrack release, cut on the bar grid or on detected activity, otherwise unprocessed. The source license is ShareAlike and NonCommercial: anything built from these clips carries the same terms and may not be used commercially. Attribute the artist.
 """
-    (pack_dir / "LICENSE-ASSETS.md").write_text(text, encoding="utf-8")
+    (pack_dir / "LICENSE-ASSETS.md").write_text(text, encoding="utf-8", newline="\n")

@@ -1,17 +1,19 @@
 # strudle-pack
 
-A sound store: multitrack stems in, one Strudel sample pack per song out, plus a catalog other repos shop from. Nine Inch Nails *The Slip* (CC BY-NC-SA 3.0) is the stock. README.md has the human walkthrough; this file is what an agent working in this repo needs.
+A sound store: multitrack stems in, one Strudel sample pack per song out, plus a catalog other repos shop from. Nine Inch Nails *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0, are the stock. README.md has the human walkthrough; this file is what an agent working in this repo needs.
 
 ## What is and is not in git
 
 - Committed: `packer/`, `site/`, `tests/`, and the catalog: `packs/index.json`, `packs/INDEX.md`, every `packs/<song>/{pack,strudel,manifest}.json` and `LICENSE-ASSETS.md`.
 - Ignored: `packs/**/*.wav` (5.3 GB when built) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
 - After any `packer build`, the catalog JSON changes (timestamps, whisper phrases). Commit it only when the build was intentional.
+- `build` keeps a pack when its stems (sha256), their roles and the config match its manifest, so editing the role keywords in source.py rebuilds exactly the packs whose stems change role on the next `build`. No `--force` needed.
 
 ## Commands
 
 ```
 python -m packer build <source-dir> [--only id,id] [--no-voice] [--force]   # cut packs + rebuild catalog; unchanged songs are kept unless --force
+python -m packer analyze [--only id,id]                         # measure clips on disk into manifests (metrics), then reindex
 python -m packer index                                          # catalog only, from the manifests on disk
 python -m packer find key=value ... [--sort col] [--desc] [--limit n] [--json]
 python -m packer export DEST sound... key=value... [--dry-run] [--deploy]
@@ -26,14 +28,17 @@ Use the venv: `.venv\Scripts\python -m packer ...`.
 - `packer/source.py` finds songs (folder per song, `*.wav` stems, first `*.mid` for bpm / meter / markers), names stems, assigns roles.
 - `packer/loops.py`, `segmentation.py`, `analysis.py`, `audio.py`: bar-grid loops, activity hits, RMS, WAV I/O.
 - `packer/voice.py`: faster-whisper phrases with word times (optional dependency).
-- `packer/pack.py`: writes one pack folder. `packer/index.py`: folds manifests into the catalog.
+- `packer/pack.py`: writes one pack folder. `packer/features.py`: numpy port of strudle's `lib/analyze.mjs` plus pitch; `analyze_pack` writes `metrics` on each manifest clip. `packer/index.py`: folds manifests into the catalog and turns metrics into the 0..1 axes (percentile over the store), `feel` and `moods`.
+- `packer/vocab/`: strudle's `descriptors.json` and `overlays.json`, copied, plus `describe` (their `describeAxes` rule) and `moods`. `AXES` there maps axis → metric. Refresh by copying the JSON again; do not edit the words here.
 - `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all.
 - `site/`: static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
 - `.claude/skills/sound-store/`: the skill a *different* repo's agent uses to shop here. Keep it in step with `find` / `export` flags.
 
 ## Conventions
 
-- Sound name = `<pack>_<stem>_<kind>_<nnn>` with `-` → `_`; pack id = song title slug. Kinds: `l1` `l2` `l4` loops (bar-exact), `hit`, `ph` (phrase with transcript).
+- Sound name = `<pack>_<stem>_<kind>_<nnn>` with `-` → `_`; pack id = song title slug, with the track number prepended when titles collide within the source (`1-ghosts-i`). Album comes from the folder name (`song_title` in source.py) and rides in `song.album` everywhere a license is written. Kinds: `l1` `l2` `l4` loops (bar-exact), `hit`, `ph` (phrase with transcript).
+- Catalog columns beyond the basics: eleven axes (`density brightness weight space articulation aggression groove variation organicness width register`, 0..1, None when unmeasured), `feel` and `moods` (lists of strudle words), `pitchHz`, `pitchRange`, `wordsPerSec`. Adding a metric: compute it in `features.analyze`, map it in `vocab.AXES` if it is an axis, add it to `METRIC_KEYS` in index.py if it deserves a raw column, then to `NUMERIC` in store.py and `COLS` in site/index.html. Raw `metrics` never reach index.json.
+- Axes are percentiles over the whole store, not per role. A build or `analyze` of one pack shifts every clip's percentile a little; that is expected.
 - Exported packs follow strudle-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudle's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
 - Reuse what is here before writing a helper (audio/segmentation come from the multitrack-compiler-mvp). Clips are never normalized or resampled.
 - Every module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.

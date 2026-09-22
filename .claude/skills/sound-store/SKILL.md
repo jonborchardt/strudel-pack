@@ -14,7 +14,7 @@ cd /d E:\github2\strudle-pack
 
 ## What it sells
 
-Ten songs from Nine Inch Nails *The Slip* (CC BY-NC-SA 3.0, attribution required, no commercial use, ShareAlike). Each song is a pack; each stem of the song (drums, bass, guitars, synths, keys, vocals, perc) is cut into:
+Two Nine Inch Nails multitrack releases (CC BY-NC-SA 3.0, attribution required, no commercial use, ShareAlike): *The Slip*, ten songs with vocals, and *Ghosts I-IV*, thirty-eight instrumentals (drones, pianos, marimbas, banjos, modular synths, found sounds, beats) at tempos from 54 to 158 bpm. Each song is a pack; each stem of the song is cut into:
 
 | kind | what | how to play |
 |---|---|---|
@@ -22,9 +22,13 @@ Ten songs from Nine Inch Nails *The Slip* (CC BY-NC-SA 3.0, attribution required
 | `hit` | a detected burst (perc, one-shots, wordless vocals) with a short tail | `s("~ <sound>")` |
 | `ph` | a sung phrase with its transcript | `s("<sound>")` |
 
-Sound names look like `discipline_drums_l2_015`: `<song>_<stem>_<kind>_<nnn>`. Every clip record has: `sound pack title bpm stem role kind bars seconds startBar section rmsDb peakDb transcript file`. `section` is the song's own marker label at that bar (`Chorus 1`, `a2`, `Drm break`), `rmsDb` is loudness (higher is louder), `role` is one of `vocal drums perc bass guitar keys drone synth other`.
+Sound names look like `discipline_drums_l2_015`: `<song>_<stem>_<kind>_<nnn>`. Every clip record has: `sound pack title album bpm stem role kind bars seconds startBar section rmsDb peakDb transcript file`. `section` is the song's own marker label at that bar (`Chorus 1`, `a2`, `Drm break`), `rmsDb` is loudness (higher is louder), `role` is one of `vocal drums perc bass guitar keys strings winds drone synth other` (guitar includes banjo and mandolin; keys includes vibes, kalimba, dulcimer, mellotron; drone includes the Ghosts saarang and atmosphere stems).
 
-Songs and tempos: 999-999 (91), 1-000-000 (136), letting-you (91), discipline (122), echoplex (124), head-down (122), lights-in-the-sky (55), corona-radiata (55), the-four-of-us-are-dying (83), demon-seed (132). Loops only fit a project at (or at a clean ratio of) the song's bpm, so filter by `pack` or `bpm` first.
+**Feel columns, in strudle-bench's own vocabulary.** Each clip also carries the strudle axes as 0..1 percentiles of the whole store (0.5 is the middle clip): `density brightness weight space articulation aggression groove variation organicness width register` (register only on tonal stems). They are measured with a port of strudle's `lib/analyze.mjs`, so a request like "darker, punchier" maps straight onto them: `brightness="<.3"`, `articulation=">.7"`. Two list columns spell them as words, using strudle's descriptors and overlays: `feel` (dark, bright, punchy, smooth, sparse, busy, heavy, light, spacious, dry, wide, narrow, swung, straight, human, mechanical, aggressive; *very* when far out) and `moods` (sad, happy, ominous, euphoric, hypnotic, chaotic, playful, cinematic). Vocal phrases add `pitchHz`, `pitchRange` (semitones spanned; under 3 is a held note, over 7 a melodic line) and `wordsPerSec` (over 3 is spoken or rapped, under 1.5 is sung slowly).
+
+When the user's brief is in that vocabulary ("something ominous and sparse", "a punchy dark drum loop"), filter on `feel=` / `moods=` first, then tighten with an axis number. When the brief is about content ("a chorus bass line", "the line about falling"), start from `role`, `section`, `transcript`.
+
+The Slip packs and tempos: 999-999 (91), 1-000-000 (136), letting-you (91), discipline (122), echoplex (124), head-down (122), lights-in-the-sky (55), corona-radiata (55), the-four-of-us-are-dying (83), demon-seed (132). Ghosts packs are `1-ghosts-i` … `36-ghosts-iv`, `37-ghosts`, `38-ghosts`; `packs/INDEX.md` lists each with its tempo, stems and sections. Loops only fit a project at (or at a clean ratio of) the song's bpm, so filter by `pack` or `bpm` first, or `album=ghosts` / `album=slip` to stay in one release.
 
 ## Search
 
@@ -32,6 +36,9 @@ Songs and tempos: 999-999 (91), 1-000-000 (136), letting-you (91), discipline (1
 .venv\Scripts\python -m packer find role=drums kind=l2 pack=discipline section=chorus --sort rmsDb --desc --limit 10
 .venv\Scripts\python -m packer find transcript=feel                        # sung lines containing a word
 .venv\Scripts\python -m packer find bpm=122 role=bass bars=2 --json        # any column; --json gives full records
+.venv\Scripts\python -m packer find feel=punchy feel=dark role=drums kind=l2 --sort rmsDb --desc
+.venv\Scripts\python -m packer find moods=ominous role=synth density="<.3" space=">.6"
+.venv\Scripts\python -m packer find role=vocal kind=ph pitchRange=">7" wordsPerSec="<1.5" --sort seconds --desc
 ```
 
 Filters are `key=value`, all must hold. Text is a case-insensitive substring; numbers take `=`, `>x`, `<x` (quote them on Windows: `rmsDb=">-20"`). Sort with `--sort <col>` and `--desc`. The catalog is in git, so `find` works even before the audio is built; `export` needs the audio. If `export` says clips are not on disk, tell the user to build the packs (README, "Fabricate the packs") and stop.

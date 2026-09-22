@@ -6,11 +6,13 @@ import sys
 import time
 from pathlib import Path
 
+from .features import analyze_pack
 from .index import build_index
 from .pack import BuildConfig, build_pack, unchanged
 from .server import serve
 from .source import find_songs
 from .store import COLUMNS, export_pack, find, load_index, table
+from .vocab import AXES
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -29,11 +31,15 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--whisper-model", default="small")
     i = sub.add_parser("index", help="rebuild packs/index.json and INDEX.md from the pack manifests")
     i.add_argument("--out", type=Path, default=REPO / "packs")
+    z = sub.add_parser("analyze", help="measure every clip on disk (strudle's metrics, pitch) into the manifests, then reindex")
+    z.add_argument("--out", type=Path, default=REPO / "packs")
+    z.add_argument("--only", help="comma-separated pack ids")
     s = sub.add_parser("serve", help="serve the repo so site/play.html can load the packs")
     s.add_argument("--port", type=int, default=8765)
     q = sub.add_parser("find", help="search the catalog: packer find role=drums kind=l2 section=chorus --sort rmsDb --desc")
     q.add_argument("filters", nargs="*", metavar="key=value",
-                   help=f"{', '.join(COLUMNS)}, startBar, peakDb; text is a substring, numbers take =, >x, <x")
+                   help=f"{', '.join(COLUMNS)}, startBar, peakDb, pitchHz, pitchRange, wordsPerSec, and the axes "
+                        f"{' '.join(AXES)} (0..1); text is a substring, numbers take =, >x, <x")
     q.add_argument("--sort", help="column to sort by")
     q.add_argument("--desc", action="store_true", help="sort descending (loudest first: --sort rmsDb --desc)")
     q.add_argument("--limit", type=int, default=50)
@@ -67,7 +73,8 @@ def main(argv: list[str] | None = None) -> int:
             m = None if a.force else unchanged(song, a.out, cfg)
             if m is None:
                 print(f"{song.id}: {song.title}, {song.bpm:g} bpm, {len(song.stems)} stems", file=sys.stderr)
-                m = build_pack(song, a.out, cfg)
+                build_pack(song, a.out, cfg)
+                m = analyze_pack(a.out / song.id)
                 built += 1
                 print(f"{song.id}: {m['clipCount']} clips, {m['bytes'] / 1e6:.0f} MB, {time.time() - t0:.0f}s", file=sys.stderr)
             else:
@@ -79,6 +86,15 @@ def main(argv: list[str] | None = None) -> int:
     elif a.cmd == "index":
         index = build_index(a.out)
         print(f"{len(index['packs'])} packs, {len(index['clips'])} clips -> {a.out / 'index.json'}")
+    elif a.cmd == "analyze":
+        for path in sorted(a.out.glob("*/manifest.json")):
+            if a.only and path.parent.name not in a.only.split(","):
+                continue
+            t0 = time.time()
+            m = analyze_pack(path.parent)
+            print(f"{path.parent.name}: {m['clipCount']} clips measured, {time.time() - t0:.0f}s", file=sys.stderr)
+        index = build_index(a.out)
+        print(f"{len(index['packs'])} packs, {len(index['clips'])} clips -> {a.out / 'index.json'}", file=sys.stderr)
     elif a.cmd == "serve":
         serve(REPO, port=a.port)
     elif a.cmd == "find":

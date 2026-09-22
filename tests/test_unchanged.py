@@ -13,6 +13,9 @@ def test_unchanged_skips_until_a_stem_or_the_config_changes(nin_root, tmp_path):
     m = build_pack(song, packs, cfg)
     assert unchanged(song, packs, cfg)["clipCount"] == m["clipCount"]  # same stems, same config: kept
     assert unchanged(song, packs, BuildConfig(voice=False, sizes=(2,))) is None  # different config: rebuild
+    song.stems[1].role = "drums"  # the keyword map moved a stem: rebuild
+    assert unchanged(song, packs, cfg) is None
+    song.stems[1].role = "perc"
     drums = song.stems[0].path
     audio, sr = sf.read(drums, always_2d=True)
     sf.write(drums, audio * 0.5, SR, subtype="PCM_16")  # a stem changed on disk

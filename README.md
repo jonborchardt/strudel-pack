@@ -1,11 +1,11 @@
 # strudle-pack
 
-A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack stems into sample packs, one per song, and keeps a catalog an AI agent (or you) can search by role, section, bar length or lyric. Built for the Nine Inch Nails *The Slip* multitracks (CC BY-NC-SA 3.0).
+A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack stems into sample packs, one per song, and keeps a catalog an AI agent (or you) can search by role, section, bar length, lyric or feel. Built for the Nine Inch Nails multitrack releases: *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0.
 
 **What is in git:** the code, the catalog (`packs/index.json`, `packs/INDEX.md`, each pack's `pack.json` / `strudel.json` / `manifest.json`). **What is not:** the source stems and the cut audio. Clone the repo and you can browse and search everything; to hear or export anything, fabricate the packs once (below).
 
 ```
-packer/     the code            python -m packer build | index | find | export | serve
+packer/     the code            python -m packer build | analyze | index | find | export | serve
 packs/      the packs           one folder per song; the audio is gitignored, the JSON is not
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
 tests/      one small test per module
@@ -21,24 +21,26 @@ python -m venv .venv
 
 ## Fabricate the packs
 
-The catalog in git was built from the official *The Slip* multitrack release: ten zips, one per song, each holding a `<Song> Multi-Tracks` folder with `Audio Files/*.wav` (stereo 16-bit 44.1 kHz stems, all the same length, starting at bar 1) and a `<Song> Markers and Tempo.mid`. nin.com's remix site is gone; the same zips are mirrored on archive.org (search "nine inch nails the slip multitracks").
+The catalog in git was built from the official multitrack releases of *The Slip* and *Ghosts I-IV*: one zip per song, each holding a song folder with `Audio Files/*.wav` (stereo 16-bit 44.1 kHz stems, all the same length, starting at bar 1) and one `.mid` with tempo, meter and section markers. nin.com's remix site is gone; the same zips are mirrored on archive.org (search "nine inch nails the slip multitracks", "ghosts i-iv multitracks").
 
 1. Unzip each one into a folder named after the zip, all under one directory:
 
    ```
    C:\Users\Jon\Downloads\nin\
+     Official - Ghosts I-IV 01 Ghosts I (original full length wav)\
+     ...
+     Official - Ghosts I-IV 38 Ghosts (original full length wav)\
      Official - The Slip 01 999,999 (original full-length wav)\
-     Official - The Slip 02 1,000,000 (original full-length wav)\
      ...
      Official - The Slip 10 Demon Seed (original full-length wav)\
    ```
 
-   The pack id comes from the title between `NN ` and ` (` in the folder name (`discipline`, `1-000-000`), so keep those names or the ids in the catalog will not match yours.
+   The folder name gives the album, track number and title (`Official - <Album> <NN> <Title> (`). The pack id is the title's slug (`discipline`, `1-000-000`); when several songs share a title, as the Ghosts tracks do, the track number is prepended, which is how the album names them anyway (`1 Ghosts I` → `1-ghosts-i`, `37 Ghosts` → `37-ghosts`). Keep the folder names or the ids in the catalog will not match yours.
 
 2. Build:
 
    ```
-   python -m packer build C:\Users\Jon\Downloads\nin                 # all ten, ~5.3 GB, whisper takes a while
+   python -m packer build C:\Users\Jon\Downloads\nin                 # every song; whisper takes a while on the Slip vocals
    python -m packer build C:\Users\Jon\Downloads\nin --only discipline --no-voice
    ```
 
@@ -48,7 +50,7 @@ The catalog in git was built from the official *The Slip* multitrack release: te
 
 ## How stems become clips
 
-Stem names lose the prefix they share (`Discipline Drums` → `drums`) and get a role from keywords (`vocal`, `drums`, `perc`, `bass`, `guitar`, `keys`, `drone`, `synth`, `other`). Each stem becomes:
+Stem names lose the prefix they share (`Discipline Drums` → `drums`) and a shared last word (`Drone 37` → `drone`), and get a role from keywords (`vocal`, `drums`, `perc`, `bass`, `guitar`, `keys`, `strings`, `winds`, `drone`, `synth`, `other`; the map is in `source.py` and a change to it rebuilds the packs it touches on the next `build`). Each stem becomes:
 
 - **loops** `l1` `l2` `l4`: 1, 2 and 4 bar windows on the song's bar grid where the stem is playing at least 75% of the time. They start and end exactly on the bar, so `bars` makes them fit the tempo.
 - **hits** (perc, other, and vocal without whisper): bursts found by RMS activity, with a short tail.
@@ -83,10 +85,17 @@ s("discipline_drums:0")               // every drum clip, loops then hits
 `packs/index.json` is the machine view: `packs[]` (id, title, bpm, markers, stems with clip counts, bytes) and `clips[]`, one record per clip:
 
 ```
-sound  pack  title  bpm  stem  role  kind  bars  seconds  startBar  section  rmsDb  peakDb  transcript  file
+sound  pack  title  album  bpm  stem  role  kind  bars  seconds  startBar  section  rmsDb  peakDb  transcript  file
 ```
 
-`packs/INDEX.md` is the human view: per-pack tables and every phrase's transcript.
+plus, per clip, the **feel**: strudle-bench's axes and the words they spell.
+
+```
+density brightness weight space articulation aggression groove variation organicness width register   0..1 each
+feel    ["dark", "punchy", "very sparse"]        moods  ["ominous"]        pitchHz  pitchRange  wordsPerSec
+```
+
+`packs/INDEX.md` is the human view: per-pack tables and every phrase's transcript with its feel.
 
 Search it from the command line (works with the JSON alone, no audio needed):
 
@@ -94,9 +103,34 @@ Search it from the command line (works with the JSON alone, no audio needed):
 python -m packer find role=drums kind=l2 pack=discipline section=chorus --sort rmsDb --desc --limit 10
 python -m packer find transcript=feel                       # sung lines containing "feel"
 python -m packer find role=bass bars=4 rmsDb=">-20" --json  # full records
+python -m packer find feel=dark role=guitar kind=l2         # by vocabulary word
+python -m packer find moods=ominous density="<.3"           # by mood and axis
+python -m packer find role=vocal kind=ph pitchRange=">7" wordsPerSec="<1.5"   # a long melodic line, not a shout
 ```
 
-Filters are `key=value` over any clip column. Text matches as a case-insensitive substring; numbers take `=`, `>x` or `<x`. Every filter must hold.
+Filters are `key=value` over any clip column. Text matches as a case-insensitive substring (a list column like `feel` matches any of its words); numbers take `=`, `>x` or `<x`. Every filter must hold.
+
+## Feel: the strudle-bench vocabulary, measured
+
+[strudle-bench](../strudle) describes music with twelve axes in 0..1 (0.5 is baseline) and words that move them: *dark* is brightness −0.3, *punchy* is articulation +0.4, *sparse* is density −0.35, *ominous* is a mood over several. Ten of the axes have a measurement in its `lib/analyze.mjs`, the code its Verify card runs on renders. `packer/features.py` is a numpy port of that file, metric for metric, so a clip's numbers are the ones strudle would measure back:
+
+| axis | metric | what it reads |
+|---|---|---|
+| density | onsetsPerSec | how many hits |
+| brightness | centroidHz | spectral centre |
+| weight | lowRatio | energy under 150 Hz |
+| space | tail | energy at the end of a bar vs its start |
+| articulation | crest | peak over rms: punchy vs sustained |
+| aggression | flatness | noise-like vs tonal spectrum |
+| groove | swing | lateness of off-beat eighths |
+| variation | novelty | how unlike consecutive half-bars are |
+| organicness | jitter | spread around the sixteenth grid |
+| width | width | side/mid energy |
+| register | pitchHz | autocorrelation pitch, tonal stems only |
+
+`drive` has no honest measurement in strudle either, so it is left out. Each axis is the clip's **percentile within the whole store** (so brightness 0.9 is brighter than 90% of every clip here, and 0.5 is the middle), computed at index time. `feel` applies strudle's own `describeAxes` rule with a vendored copy of its `descriptors.json` (`packer/vocab/`): every axis at least 0.15 from the middle names its strongest word, *very* at 0.35. `moods` are the overlays (`overlays.json`) whose direction the clip's axes agree with. Vocal phrases add `pitchHz`, `pitchRange` (semitones between the 10th and 90th percentile) and `wordsPerSec`.
+
+The raw metrics live on each clip in `manifest.json` under `metrics`; `build` measures a pack as it cuts it, and `python -m packer analyze [--only id]` re-measures the packs already on disk and rebuilds the catalog. The vocabulary is copied, not linked: when strudle's words change, copy the two JSON files again.
 
 ## Shopping: take a subset into another repo
 
@@ -130,7 +164,7 @@ stop.cmd                        # stops it
 python -m packer serve          # the same server in the foreground
 ```
 
-`index.html` is the catalog as a sortable, filterable table with a player per clip and a riff button. `play.html` loads `@strudel/web` from a CDN and plays what you type (Ctrl+Enter). No node, no build. The pages are for people; agents use `find` and `export`.
+`index.html` is the catalog as a sortable, filterable table with a player per clip, a riff button, and the feel, moods and axis columns (`<.3` in the brightness box is the darkest third). `play.html` loads `@strudel/web` from a CDN and plays what you type (Ctrl+Enter). No node, no build. The pages are for people; agents use `find` and `export`.
 
 ## Tests
 

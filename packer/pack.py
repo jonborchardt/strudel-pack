@@ -51,10 +51,12 @@ def unchanged(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any] |
     manifest = json.loads(path.read_text(encoding="utf-8"))
     if manifest.get("config") != json.loads(json.dumps(asdict(cfg))):
         return None
-    built = {s["name"]: s["sha256"] for s in manifest.get("stems", [])}
+    built = {s["name"]: (s["role"], s["sha256"]) for s in manifest.get("stems", [])}
     if set(built) != {s.name for s in song.stems}:
         return None
-    if any(built[s.name] != sha256(s.path) for s in song.stems):
+    if any(built[s.name][0] != s.role for s in song.stems):  # a role decides hits vs phrases, so a keyword change is a rebuild
+        return None
+    if any(built[s.name][1] != sha256(s.path) for s in song.stems):
         return None
     return manifest
 
@@ -130,7 +132,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
         kinds = ", ".join(f"{k} {v}" for k, v in counters.items())
         _log(f"  {song.id}/{stem.name} ({stem.role}): {len(clips)} clips [{kinds}] {time.time() - t0:.0f}s")
 
-    song_info = {"id": song.id, "title": song.title, "bpm": song.bpm, "beats_per_bar": song.beats_per_bar, "markers": song.markers}
+    song_info = {"id": song.id, "title": song.title, "album": song.album, "bpm": song.bpm, "beats_per_bar": song.beats_per_bar, "markers": song.markers}
     manifest = {
         "packer": {"name": "strudle-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -142,12 +144,12 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
     pack = {
         "deploy": False,
         "license": LICENSE["license"],
-        "source": f"{LICENSE['attribution']} - {LICENSE['album']} - {song.title} multitracks, {song.bpm:g} bpm, {LICENSE['source_url']}",
+        "source": f"{LICENSE['attribution']} - {song.album} - {song.title} multitracks, {song.bpm:g} bpm, {LICENSE['source_url']}",
         "song": song_info,
         "samples": defs,
     }
-    (pack_dir / "strudel.json").write_text(json.dumps(sample_map, indent=1) + "\n", encoding="utf-8")
-    (pack_dir / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8")
-    (pack_dir / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    (pack_dir / "strudel.json").write_text(json.dumps(sample_map, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (pack_dir / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (pack_dir / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8", newline="\n")
     write_asset_license(pack_dir, song)
     return manifest
