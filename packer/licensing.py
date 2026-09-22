@@ -1,0 +1,30 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+from .source import Song
+
+LICENSE = {
+    "license": "CC-BY-NC-SA-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Nine Inch Nails",
+    "album": "The Slip",
+    "source_url": "https://www.nin.com/",
+}
+
+
+def write_asset_license(pack_dir: Path, song: Song, license: dict[str, str] = LICENSE) -> None:
+    text = f"""# Asset license
+
+This file covers the audio clips in this folder. It does not license the packer software.
+
+- Song: {song.title}
+- Artist: {license['attribution']}
+- Album: {license['album']}
+- Source: {license['source_url']}
+- License: {license['license']} ({license['license_url']})
+- Attribution required: {license['attribution']}
+
+The clips are derivatives of the original multitrack release, cut on the bar grid or on detected activity, otherwise unprocessed. The source license is ShareAlike and NonCommercial: anything built from these clips carries the same terms and may not be used commercially. Attribute the artist.
+"""
+    (pack_dir / "LICENSE-ASSETS.md").write_text(text, encoding="utf-8")
