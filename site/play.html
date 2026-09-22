@@ -5,22 +5,34 @@
 <link rel="stylesheet" href="site.css">
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a></nav>
 <h1>Play</h1>
-<p class="muted">Tick packs, type Strudel, press Play (or Ctrl+Enter). Sound names are in <a href="index.html">Packs</a>.</p>
+<p class="muted">Tick packs, type Strudel, press Play (or Ctrl+Enter). Sound names are in <a href="index.html">Packs</a>. Strudel's own dirt-samples are loaded too, so <code>s("bd sd")</code> works as a sound check.</p>
 <div class="packs" id="packs">loading packs/index.json…</div>
-<textarea id="code" spellcheck="false">s("discipline_drums_l2:0").fit()</textarea>
+<textarea id="code" spellcheck="false">// Discipline chorus at 122 bpm: one cycle is two bars, and every l2 loop is exactly two bars
+setcps(122/60/8)
+stack(
+  s("discipline_drums_l2:14").fit(),
+  s("discipline_bass_l2:6").fit(),
+  s("<discipline_riff_l2:12 discipline_riff_l2:13>").fit(),
+  s("~ discipline_bv_ph:3").gain(.8)
+)</textarea>
 <p><button id="play">▶ Play</button> <button id="stop">■ Stop</button></p>
-<div class="status" id="status"></div>
+<div class="status" id="status">booting strudel…</div>
 <script src="https://unpkg.com/@strudel/web@1.3.0/dist/index.js"></script>
 <script>
   const $ = (id) => document.getElementById(id);
   const status = (t) => ($('status').textContent = t);
-  let ready = null, loaded = new Set();
+  const loaded = new Set();
+  // initStrudel must run before the first click: it arms audio on the page's next mousedown, so calling it inside the
+  // Play handler (after that mousedown) left the audio context suspended and the page silent.
+  const ready = initStrudel({
+    prebake: () => samples('github:tidalcycles/dirt-samples').catch((e) => status(`dirt-samples not loaded (${e.message}); packs still work`)),
+  }).then(() => status('ready · tick packs, type, press Play'));
   fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
-    $('packs').innerHTML = idx.packs.map((p, i) => `<label><input type="checkbox" value="${p.id}" ${i === 0 ? 'checked' : ''}> ${p.id} <span class="muted">${p.bpm} bpm</span></label>`).join('');
+    $('packs').innerHTML = idx.packs.map((p) => `<label><input type="checkbox" value="${p.id}"> ${p.id} <span class="muted">${p.bpm} bpm</span></label>`).join('');
   }).catch((e) => ($('packs').textContent = `could not load packs/index.json: ${e.message}`));
-  async function boot() {
-    if (!ready) ready = initStrudel({ prebake: () => {} }); // only our packs, nothing from the strudel CDN
-    await ready;
+  async function loadPacks(code) {
+    // any pack the code names is loaded and ticked, so a pattern never plays silent because a box was not ticked
+    for (const box of document.querySelectorAll('#packs input')) if (code.includes(box.value.replaceAll('-', '_') + '_')) box.checked = true;
     const ticked = [...document.querySelectorAll('#packs input:checked')].map((x) => x.value);
     for (const id of ticked) if (!loaded.has(id)) {
       const base = new URL(`../packs/${id}/`, location.href).href; // explicit, so files resolve next to the JSON, not the page
@@ -33,13 +45,17 @@
   async function play() {
     try {
       status('loading…');
-      const ticked = await boot();
+      await ready;
+      const ac = getAudioContext();
+      if (ac.state !== 'running') await ac.resume();
+      const ticked = await loadPacks($('code').value);
       await evaluate($('code').value);
-      status(`playing · packs: ${ticked.join(', ') || 'none'}`);
+      status(`playing · audio ${ac.state} · packs: ${ticked.join(', ') || 'none'}`);
     } catch (e) { status(`error: ${e.message}`); }
   }
   $('play').onclick = play;
   $('stop').onclick = () => { hush(); status('stopped'); };
   $('code').addEventListener('keydown', (e) => { if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); play(); } });
-  document.addEventListener('strudel.log', (e) => { if (e.detail.type === 'error') status(`error: ${e.detail.message}`); });
+  // strudel logs a hap that fails to sound ("sound x not found") as a plain line, not an error: match the text too
+  document.addEventListener('strudel.log', (e) => { if (e.detail.type === 'error' || /^\[(getTrigger|cyclist)\] error/.test(e.detail.message)) status(`error: ${e.detail.message}`); });
 </script>
