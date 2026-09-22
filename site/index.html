@@ -1,0 +1,37 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>strudle-pack · packs</title>
+<link rel="stylesheet" href="site.css">
+<nav><a href="index.html">Packs</a><a href="play.html">Play</a><a href="../packs/INDEX.md">INDEX.md</a></nav>
+<h1>Packs</h1>
+<p class="muted" id="summary">loading packs/index.json…</p>
+<input type="text" id="filter" placeholder="filter clips: sound, role, section, transcript… (e.g. vocal ch1, drums l2)">
+<div id="packs"></div>
+<script>
+  const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+  const $ = (id) => document.getElementById(id);
+  let index;
+  function render() {
+    const q = $('filter').value.toLowerCase().split(/\s+/).filter(Boolean);
+    const hit = (c) => q.every((w) => `${c.sound} ${c.role} ${c.section} ${c.kind} ${c.transcript ?? ''}`.toLowerCase().includes(w));
+    $('packs').innerHTML = index.packs.map((p) => {
+      const clips = index.clips.filter((c) => c.pack === p.id && hit(c));
+      const rows = clips.map((c) => `<tr><td><code title="click to copy">${esc(c.sound)}</code></td><td>${esc(c.role)}</td><td>${esc(c.kind)}</td>
+        <td>${c.bars}</td><td>${c.section ? esc(c.section) : ''}</td><td>${c.seconds.toFixed(2)}s · ${c.rmsDb} dB</td>
+        <td>${esc(c.transcript ?? '')}</td><td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td></tr>`).join('');
+      const markers = p.markers.map(([bar, name]) => `${esc(name)} @${bar}`).join(', ');
+      return `<details ${q.length ? 'open' : ''}><summary>${esc(p.title)} <span class="muted">· ${p.bpm} bpm · ${p.clipCount} clips · ${(p.bytes / 1e6).toFixed(0)} MB · ${esc(p.license)} · ${clips.length} shown</span></summary>
+        <p class="muted">load: <code>samples('${location.origin}/packs/${esc(p.id)}/strudel.json')</code> · sections: ${markers}</p>
+        <table><tr><th>sound</th><th>role</th><th>kind</th><th>bars</th><th>section</th><th>level</th><th>transcript</th><th></th></tr>${rows}</table></details>`;
+    }).join('');
+  }
+  fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
+    index = idx;
+    const mb = idx.packs.reduce((n, p) => n + p.bytes, 0) / 1e6;
+    $('summary').textContent = `${idx.packs.length} packs · ${idx.clips.length} clips · ${mb.toFixed(0)} MB · built ${idx.generatedAt}`;
+    render();
+  }).catch((e) => ($('summary').textContent = `could not load packs/index.json: ${e.message} (run: python -m packer build …, then python -m packer serve)`));
+  $('filter').addEventListener('input', render);
+  document.addEventListener('click', (e) => { if (e.target.tagName === 'CODE') navigator.clipboard?.writeText(e.target.textContent); });
+</script>

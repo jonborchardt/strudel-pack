@@ -1,0 +1,40 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>strudle-pack · play</title>
+<link rel="stylesheet" href="site.css">
+<nav><a href="index.html">Packs</a><a href="play.html">Play</a></nav>
+<h1>Play</h1>
+<p class="muted">Tick packs, type Strudel, press Play (or Ctrl+Enter). Sound names are in <a href="index.html">Packs</a>.</p>
+<div class="packs" id="packs">loading packs/index.json…</div>
+<textarea id="code" spellcheck="false">s("discipline_drums_l2:0").fit()</textarea>
+<p><button id="play">▶ Play</button> <button id="stop">■ Stop</button></p>
+<div class="status" id="status"></div>
+<script src="https://unpkg.com/@strudel/web@1.3.0/dist/index.js"></script>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const status = (t) => ($('status').textContent = t);
+  let ready = null, loaded = new Set();
+  fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
+    $('packs').innerHTML = idx.packs.map((p, i) => `<label><input type="checkbox" value="${p.id}" ${i === 0 ? 'checked' : ''}> ${p.id} <span class="muted">${p.bpm} bpm</span></label>`).join('');
+  }).catch((e) => ($('packs').textContent = `could not load packs/index.json: ${e.message}`));
+  async function boot() {
+    if (!ready) ready = initStrudel({ prebake: () => {} }); // only our packs, nothing from the strudel CDN
+    await ready;
+    const ticked = [...document.querySelectorAll('#packs input:checked')].map((x) => x.value);
+    for (const id of ticked) if (!loaded.has(id)) { await samples(`../packs/${id}/strudel.json`); loaded.add(id); }
+    return ticked;
+  }
+  async function play() {
+    try {
+      status('loading…');
+      const ticked = await boot();
+      await evaluate($('code').value);
+      status(`playing · packs: ${ticked.join(', ') || 'none'}`);
+    } catch (e) { status(`error: ${e.message}`); }
+  }
+  $('play').onclick = play;
+  $('stop').onclick = () => { hush(); status('stopped'); };
+  $('code').addEventListener('keydown', (e) => { if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); play(); } });
+  document.addEventListener('strudel.log', (e) => { if (e.detail.type === 'error') status(`error: ${e.detail.message}`); });
+</script>
