@@ -69,7 +69,9 @@ sound  pack  title  bpm  stem  role  kind  bars  seconds  startBar  section  rms
 ## Listen
 
 ```
-python -m packer serve          # http://127.0.0.1:8765/site/play.html
+start.cmd                       # serves the repo in the background and opens http://127.0.0.1:8765/site/play.html
+stop.cmd                        # stops it
+python -m packer serve          # the same server in the foreground
 ```
 
 `play.html` loads `@strudel/web` from a CDN, ticks packs on and off, and plays what you type (Ctrl+Enter). `index.html` lists every clip with a player, a filter box and the sound name to copy. No node, no build.
