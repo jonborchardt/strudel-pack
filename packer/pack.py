@@ -93,7 +93,8 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
             for region in kept:
                 r = pad_region(region, frames, round(sr * cfg.pre_roll_ms / 1000), round(sr * cfg.post_roll_ms / 1000))
                 start_s, end_s = r.start_frame / sr, r.end_frame / sr
-                add("hit", start_s, end_s, round((end_s - start_s) / bar, 3), int(region.start_frame / sr // bar) + 1)
+                # the first active window only touches the onset, so the bar is read at that window's end
+                add("hit", start_s, end_s, round((end_s - start_s) / bar, 3), int((region.start_frame + window_frames) / sr // bar) + 1)
 
         # strudel.json: one bank per stem, one per stem+kind, and every clip by its own name
         sample_map[f"{prefix}_{stem_key}"] = [c["file"] for c in clips]
