@@ -71,7 +71,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -29.73,
-     "peakDb": -17.61
+     "peakDb": -17.61,
+     "metrics": {
+      "rms": 0.0325,
+      "peak": 0.121,
+      "clipped": 0.0,
+      "crest": 3.71,
+      "onsetsPerSec": 11.75,
+      "centroidHz": 400,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.009,
+      "meanPan": 0.408,
+      "panStd": 0.002,
+      "tail": 0.996,
+      "activeFrames": 108,
+      "swing": 0.063,
+      "jitter": 50.7,
+      "novelty": 0.0,
+      "flatness": 0.0155,
+      "pitchHz": 326.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-002",
@@ -85,7 +106,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -32.67,
-     "peakDb": -20.81
+     "peakDb": -20.81,
+     "metrics": {
+      "rms": 0.0232,
+      "peak": 0.085,
+      "clipped": 0.0,
+      "crest": 3.65,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 442,
+      "highRatio": 0.0,
+      "lowRatio": 0.037,
+      "width": 0.006,
+      "meanPan": 0.424,
+      "panStd": 0.002,
+      "tail": 0.996,
+      "activeFrames": 108,
+      "swing": 0.076,
+      "jitter": 47.3,
+      "novelty": 0.0,
+      "flatness": 0.0204,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-003",
@@ -99,7 +141,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -31.68,
-     "peakDb": -19.66
+     "peakDb": -19.66,
+     "metrics": {
+      "rms": 0.0259,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.67,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 404,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.009,
+      "meanPan": 0.407,
+      "panStd": 0.002,
+      "tail": 0.995,
+      "activeFrames": 109,
+      "swing": 0.0,
+      "jitter": 50.3,
+      "novelty": 0.0,
+      "flatness": 0.0181,
+      "pitchHz": 326.7,
+      "pitchRange": 0.1
+     }
     },
     {
      "id": "andromeda-l1-004",
@@ -113,7 +176,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -34.39,
-     "peakDb": -22.61
+     "peakDb": -22.61,
+     "metrics": {
+      "rms": 0.019,
+      "peak": 0.069,
+      "clipped": 0.0,
+      "crest": 3.63,
+      "onsetsPerSec": 10.24,
+      "centroidHz": 442,
+      "highRatio": 0.0,
+      "lowRatio": 0.037,
+      "width": 0.006,
+      "meanPan": 0.423,
+      "panStd": 0.002,
+      "tail": 0.997,
+      "activeFrames": 108,
+      "swing": 0.012,
+      "jitter": 47.8,
+      "novelty": 0.0,
+      "flatness": 0.0233,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-005",
@@ -127,7 +211,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -37.76,
-     "peakDb": -25.59
+     "peakDb": -25.59,
+     "metrics": {
+      "rms": 0.0129,
+      "peak": 0.048,
+      "clipped": 0.0,
+      "crest": 3.72,
+      "onsetsPerSec": 10.24,
+      "centroidHz": 406,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.01,
+      "meanPan": 0.402,
+      "panStd": 0.003,
+      "tail": 0.997,
+      "activeFrames": 108,
+      "swing": 0.003,
+      "jitter": 50.0,
+      "novelty": 0.0,
+      "flatness": 0.0311,
+      "pitchHz": 326.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "andromeda-l1-006",
@@ -141,7 +246,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -44.81,
-     "peakDb": -32.81
+     "peakDb": -32.81,
+     "metrics": {
+      "rms": 0.0057,
+      "peak": 0.021,
+      "clipped": 0.0,
+      "crest": 3.68,
+      "onsetsPerSec": 10.62,
+      "centroidHz": 441,
+      "highRatio": 0.0,
+      "lowRatio": 0.036,
+      "width": 0.007,
+      "meanPan": 0.418,
+      "panStd": 0.005,
+      "tail": 1.0,
+      "activeFrames": 103,
+      "swing": 0.0,
+      "jitter": 46.0,
+      "novelty": 0.0,
+      "flatness": 0.0556,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-007",
@@ -155,7 +281,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -33.5,
-     "peakDb": -21.18
+     "peakDb": -21.18,
+     "metrics": {
+      "rms": 0.021,
+      "peak": 0.08,
+      "clipped": 0.0,
+      "crest": 3.79,
+      "onsetsPerSec": 5.69,
+      "centroidHz": 398,
+      "highRatio": 0.0,
+      "lowRatio": 0.034,
+      "width": 0.009,
+      "meanPan": 0.405,
+      "panStd": 0.003,
+      "tail": 0.996,
+      "activeFrames": 108,
+      "swing": 0.132,
+      "jitter": 49.7,
+      "novelty": 0.0,
+      "flatness": 0.0214,
+      "pitchHz": 326.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-008",
@@ -169,7 +316,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -29.66,
-     "peakDb": -17.53
+     "peakDb": -17.53,
+     "metrics": {
+      "rms": 0.0328,
+      "peak": 0.124,
+      "clipped": 0.0,
+      "crest": 3.78,
+      "onsetsPerSec": 7.2,
+      "centroidHz": 434,
+      "highRatio": 0.0,
+      "lowRatio": 0.041,
+      "width": 0.006,
+      "meanPan": 0.426,
+      "panStd": 0.003,
+      "tail": 0.992,
+      "activeFrames": 110,
+      "swing": 0.057,
+      "jitter": 47.9,
+      "novelty": 0.0,
+      "flatness": 0.0168,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-009",
@@ -183,7 +351,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -29.73,
-     "peakDb": -17.61
+     "peakDb": -17.61,
+     "metrics": {
+      "rms": 0.0325,
+      "peak": 0.121,
+      "clipped": 0.0,
+      "crest": 3.71,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 400,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.009,
+      "meanPan": 0.408,
+      "panStd": 0.002,
+      "tail": 0.996,
+      "activeFrames": 108,
+      "swing": 0.088,
+      "jitter": 50.3,
+      "novelty": 0.0,
+      "flatness": 0.0154,
+      "pitchHz": 326.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-010",
@@ -197,7 +386,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -32.67,
-     "peakDb": -20.81
+     "peakDb": -20.81,
+     "metrics": {
+      "rms": 0.0232,
+      "peak": 0.085,
+      "clipped": 0.0,
+      "crest": 3.65,
+      "onsetsPerSec": 7.58,
+      "centroidHz": 442,
+      "highRatio": 0.0,
+      "lowRatio": 0.037,
+      "width": 0.006,
+      "meanPan": 0.424,
+      "panStd": 0.002,
+      "tail": 0.996,
+      "activeFrames": 108,
+      "swing": 0.105,
+      "jitter": 43.7,
+      "novelty": 0.0,
+      "flatness": 0.0204,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "andromeda-l1-011",
@@ -211,7 +421,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -31.68,
-     "peakDb": -19.66
+     "peakDb": -19.66,
+     "metrics": {
+      "rms": 0.0259,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.67,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 404,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.009,
+      "meanPan": 0.407,
+      "panStd": 0.002,
+      "tail": 0.995,
+      "activeFrames": 109,
+      "swing": 0.0,
+      "jitter": 50.3,
+      "novelty": 0.0,
+      "flatness": 0.0181,
+      "pitchHz": 326.7,
+      "pitchRange": 0.1
+     }
     },
     {
      "id": "andromeda-l1-012",
@@ -225,7 +456,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -34.39,
-     "peakDb": -22.6
+     "peakDb": -22.6,
+     "metrics": {
+      "rms": 0.019,
+      "peak": 0.069,
+      "clipped": 0.0,
+      "crest": 3.63,
+      "onsetsPerSec": 9.86,
+      "centroidHz": 442,
+      "highRatio": 0.0,
+      "lowRatio": 0.037,
+      "width": 0.006,
+      "meanPan": 0.423,
+      "panStd": 0.002,
+      "tail": 0.997,
+      "activeFrames": 108,
+      "swing": 0.012,
+      "jitter": 48.6,
+      "novelty": 0.0,
+      "flatness": 0.0233,
+      "pitchHz": 367.5,
+      "pitchRange": 0.3
+     }
     }
    ]
   },
@@ -252,7 +504,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -35.97,
-     "peakDb": -24.31
+     "peakDb": -24.31,
+     "metrics": {
+      "rms": 0.0157,
+      "peak": 0.053,
+      "clipped": 0.0,
+      "crest": 3.38,
+      "onsetsPerSec": 4.17,
+      "centroidHz": 103,
+      "highRatio": 0.0,
+      "lowRatio": 0.873,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.001,
+      "tail": 0.897,
+      "activeFrames": 112,
+      "swing": 0.119,
+      "jitter": 43.8,
+      "novelty": 0.0,
+      "flatness": 0.0119,
+      "pitchHz": 130.9,
+      "pitchRange": 13.1
+     }
     },
     {
      "id": "bass-l1-002",
@@ -266,7 +539,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -33.29,
-     "peakDb": -21.26
+     "peakDb": -21.26,
+     "metrics": {
+      "rms": 0.0214,
+      "peak": 0.075,
+      "clipped": 0.0,
+      "crest": 3.52,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 98,
+      "highRatio": 0.0,
+      "lowRatio": 0.888,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.607,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.1,
+      "novelty": 0.0,
+      "flatness": 0.0071,
+      "pitchHz": 130.9,
+      "pitchRange": 12.9
+     }
     },
     {
      "id": "bass-l1-003",
@@ -280,7 +574,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -32.12,
-     "peakDb": -21.87
+     "peakDb": -21.87,
+     "metrics": {
+      "rms": 0.0245,
+      "peak": 0.07,
+      "clipped": 0.0,
+      "crest": 2.87,
+      "onsetsPerSec": 5.69,
+      "centroidHz": 101,
+      "highRatio": 0.0,
+      "lowRatio": 0.882,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.532,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 48.4,
+      "novelty": 0.0,
+      "flatness": 0.0062,
+      "pitchHz": 98.1,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "bass-l1-004",
@@ -294,7 +609,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -30.7,
-     "peakDb": -20.39
+     "peakDb": -20.39,
+     "metrics": {
+      "rms": 0.0289,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 2.89,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 112,
+      "highRatio": 0.0,
+      "lowRatio": 0.851,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.477,
+      "activeFrames": 112,
+      "swing": 0.092,
+      "jitter": 46.1,
+      "novelty": 0.0,
+      "flatness": 0.0052,
+      "pitchHz": 130.9,
+      "pitchRange": 14.0
+     }
     },
     {
      "id": "bass-l1-005",
@@ -308,7 +644,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -29.54,
-     "peakDb": -20.0
+     "peakDb": -20.0,
+     "metrics": {
+      "rms": 0.033,
+      "peak": 0.087,
+      "clipped": 0.0,
+      "crest": 2.65,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 110,
+      "highRatio": 0.0,
+      "lowRatio": 0.856,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.573,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 50.8,
+      "novelty": 0.0,
+      "flatness": 0.0046,
+      "pitchHz": 130.9,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "bass-l1-006",
@@ -322,7 +679,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -29.18,
-     "peakDb": -19.52
+     "peakDb": -19.52,
+     "metrics": {
+      "rms": 0.0344,
+      "peak": 0.092,
+      "clipped": 0.0,
+      "crest": 2.68,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 119,
+      "highRatio": 0.0,
+      "lowRatio": 0.835,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.546,
+      "activeFrames": 102,
+      "swing": 0.0,
+      "jitter": 50.0,
+      "novelty": 0.0,
+      "flatness": 0.0114,
+      "pitchHz": 130.5,
+      "pitchRange": 12.7
+     }
     },
     {
      "id": "bass-l1-007",
@@ -336,7 +714,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -27.69,
-     "peakDb": -19.23
+     "peakDb": -19.23,
+     "metrics": {
+      "rms": 0.0408,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 2.34,
+      "onsetsPerSec": 7.58,
+      "centroidHz": 115,
+      "highRatio": 0.0,
+      "lowRatio": 0.84,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.56,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.2,
+      "novelty": 0.0,
+      "flatness": 0.0038,
+      "pitchHz": 130.9,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "bass-l1-008",
@@ -350,7 +749,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -27.55,
-     "peakDb": -18.6
+     "peakDb": -18.6,
+     "metrics": {
+      "rms": 0.0415,
+      "peak": 0.103,
+      "clipped": 0.0,
+      "crest": 2.47,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 121,
+      "highRatio": 0.0,
+      "lowRatio": 0.827,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.517,
+      "activeFrames": 102,
+      "swing": 0.0,
+      "jitter": 34.3,
+      "novelty": 0.0,
+      "flatness": 0.0096,
+      "pitchHz": 130.5,
+      "pitchRange": 12.8
+     }
     },
     {
      "id": "bass-l1-009",
@@ -364,7 +784,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -26.18,
-     "peakDb": -17.46
+     "peakDb": -17.46,
+     "metrics": {
+      "rms": 0.0486,
+      "peak": 0.117,
+      "clipped": 0.0,
+      "crest": 2.41,
+      "onsetsPerSec": 6.82,
+      "centroidHz": 117,
+      "highRatio": 0.0,
+      "lowRatio": 0.834,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.484,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 46.9,
+      "novelty": 0.0,
+      "flatness": 0.0032,
+      "pitchHz": 130.9,
+      "pitchRange": 13.4
+     }
     },
     {
      "id": "bass-l1-010",
@@ -378,7 +819,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -26.4,
-     "peakDb": -18.48
+     "peakDb": -18.48,
+     "metrics": {
+      "rms": 0.0474,
+      "peak": 0.104,
+      "clipped": 0.0,
+      "crest": 2.2,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 123,
+      "highRatio": 0.0,
+      "lowRatio": 0.82,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.527,
+      "activeFrames": 102,
+      "swing": 0.0,
+      "jitter": 46.7,
+      "novelty": 0.0,
+      "flatness": 0.0085,
+      "pitchHz": 130.5,
+      "pitchRange": 12.6
+     }
     },
     {
      "id": "bass-l1-011",
@@ -392,7 +854,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -25.24,
-     "peakDb": -18.29
+     "peakDb": -18.29,
+     "metrics": {
+      "rms": 0.0542,
+      "peak": 0.106,
+      "clipped": 0.0,
+      "crest": 1.96,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 120,
+      "highRatio": 0.0,
+      "lowRatio": 0.824,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.516,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.8,
+      "novelty": 0.0,
+      "flatness": 0.0028,
+      "pitchHz": 130.9,
+      "pitchRange": 13.3
+     }
     },
     {
      "id": "bass-l1-012",
@@ -406,7 +889,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -25.58,
-     "peakDb": -17.84
+     "peakDb": -17.84,
+     "metrics": {
+      "rms": 0.0521,
+      "peak": 0.112,
+      "clipped": 0.0,
+      "crest": 2.15,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 124,
+      "highRatio": 0.0,
+      "lowRatio": 0.814,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.508,
+      "activeFrames": 103,
+      "swing": 0.0,
+      "jitter": 51.5,
+      "novelty": 0.0,
+      "flatness": 0.0082,
+      "pitchHz": 130.5,
+      "pitchRange": 12.6
+     }
     },
     {
      "id": "bass-l1-013",
@@ -420,7 +924,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -24.55,
-     "peakDb": -17.64
+     "peakDb": -17.64,
+     "metrics": {
+      "rms": 0.0586,
+      "peak": 0.115,
+      "clipped": 0.0,
+      "crest": 1.95,
+      "onsetsPerSec": 9.86,
+      "centroidHz": 121,
+      "highRatio": 0.0,
+      "lowRatio": 0.816,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.507,
+      "activeFrames": 112,
+      "swing": 0.035,
+      "jitter": 49.5,
+      "novelty": 0.0,
+      "flatness": 0.0026,
+      "pitchHz": 130.9,
+      "pitchRange": 13.4
+     }
     },
     {
      "id": "bass-l1-014",
@@ -434,7 +959,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -25.09,
-     "peakDb": -17.55
+     "peakDb": -17.55,
+     "metrics": {
+      "rms": 0.0551,
+      "peak": 0.116,
+      "clipped": 0.0,
+      "crest": 2.1,
+      "onsetsPerSec": 3.79,
+      "centroidHz": 125,
+      "highRatio": 0.0,
+      "lowRatio": 0.807,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.489,
+      "activeFrames": 103,
+      "swing": 0.0,
+      "jitter": 51.4,
+      "novelty": 0.0,
+      "flatness": 0.0074,
+      "pitchHz": 130.5,
+      "pitchRange": 12.6
+     }
     },
     {
      "id": "bass-l1-015",
@@ -448,7 +994,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.99,
-     "peakDb": -17.58
+     "peakDb": -17.58,
+     "metrics": {
+      "rms": 0.0625,
+      "peak": 0.115,
+      "clipped": 0.0,
+      "crest": 1.84,
+      "onsetsPerSec": 7.58,
+      "centroidHz": 122,
+      "highRatio": 0.0,
+      "lowRatio": 0.809,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.599,
+      "activeFrames": 112,
+      "swing": 0.072,
+      "jitter": 48.1,
+      "novelty": 0.0,
+      "flatness": 0.0024,
+      "pitchHz": 129.7,
+      "pitchRange": 14.2
+     }
     },
     {
      "id": "bass-l1-016",
@@ -462,7 +1029,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.51,
-     "peakDb": -17.02
+     "peakDb": -17.02,
+     "metrics": {
+      "rms": 0.066,
+      "peak": 0.123,
+      "clipped": 0.0,
+      "crest": 1.86,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 124,
+      "highRatio": 0.0,
+      "lowRatio": 0.789,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.552,
+      "activeFrames": 112,
+      "swing": 0.077,
+      "jitter": 49.8,
+      "novelty": 0.0,
+      "flatness": 0.0024,
+      "pitchHz": 130.9,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "bass-l1-017",
@@ -476,7 +1064,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.47,
-     "peakDb": -16.6
+     "peakDb": -16.6,
+     "metrics": {
+      "rms": 0.0663,
+      "peak": 0.129,
+      "clipped": 0.0,
+      "crest": 1.95,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 125,
+      "highRatio": 0.0,
+      "lowRatio": 0.766,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.515,
+      "activeFrames": 112,
+      "swing": 0.009,
+      "jitter": 45.6,
+      "novelty": 0.0,
+      "flatness": 0.0023,
+      "pitchHz": 130.5,
+      "pitchRange": 13.9
+     }
     },
     {
      "id": "bass-l1-018",
@@ -490,7 +1099,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -24.41,
-     "peakDb": -16.55
+     "peakDb": -16.55,
+     "metrics": {
+      "rms": 0.0595,
+      "peak": 0.13,
+      "clipped": 0.0,
+      "crest": 2.18,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 128,
+      "highRatio": 0.0,
+      "lowRatio": 0.772,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.525,
+      "activeFrames": 101,
+      "swing": 0.0,
+      "jitter": 50.2,
+      "novelty": 0.0,
+      "flatness": 0.0084,
+      "pitchHz": 130.7,
+      "pitchRange": 13.7
+     }
     },
     {
      "id": "bass-l1-019",
@@ -504,7 +1134,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.02,
-     "peakDb": -16.36
+     "peakDb": -16.36,
+     "metrics": {
+      "rms": 0.0699,
+      "peak": 0.133,
+      "clipped": 0.0,
+      "crest": 1.9,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 131,
+      "highRatio": 0.0,
+      "lowRatio": 0.735,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.471,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 44.9,
+      "novelty": 0.0,
+      "flatness": 0.0025,
+      "pitchHz": 130.9,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "bass-l1-020",
@@ -518,7 +1169,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.04,
-     "peakDb": -15.75
+     "peakDb": -15.75,
+     "metrics": {
+      "rms": 0.0697,
+      "peak": 0.142,
+      "clipped": 0.0,
+      "crest": 2.04,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 134,
+      "highRatio": 0.0,
+      "lowRatio": 0.747,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.482,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 48.0,
+      "novelty": 0.0,
+      "flatness": 0.0026,
+      "pitchHz": 96.8,
+      "pitchRange": 14.2
+     }
     },
     {
      "id": "bass-l1-021",
@@ -532,7 +1204,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.95,
-     "peakDb": -15.85
+     "peakDb": -15.85,
+     "metrics": {
+      "rms": 0.0705,
+      "peak": 0.141,
+      "clipped": 0.0,
+      "crest": 2.0,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 142,
+      "highRatio": 0.0,
+      "lowRatio": 0.716,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.48,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 45.4,
+      "novelty": 0.0,
+      "flatness": 0.0027,
+      "pitchHz": 130.1,
+      "pitchRange": 14.1
+     }
     },
     {
      "id": "bass-l1-022",
@@ -546,7 +1239,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.83,
-     "peakDb": -15.54
+     "peakDb": -15.54,
+     "metrics": {
+      "rms": 0.0714,
+      "peak": 0.146,
+      "clipped": 0.0,
+      "crest": 2.04,
+      "onsetsPerSec": 5.69,
+      "centroidHz": 148,
+      "highRatio": 0.0,
+      "lowRatio": 0.718,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.459,
+      "activeFrames": 112,
+      "swing": 0.023,
+      "jitter": 50.3,
+      "novelty": 0.0,
+      "flatness": 0.0029,
+      "pitchHz": 130.9,
+      "pitchRange": 13.3
+     }
     },
     {
      "id": "bass-l1-023",
@@ -560,7 +1274,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.89,
-     "peakDb": -15.66
+     "peakDb": -15.66,
+     "metrics": {
+      "rms": 0.0709,
+      "peak": 0.144,
+      "clipped": 0.0,
+      "crest": 2.03,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 160,
+      "highRatio": 0.0,
+      "lowRatio": 0.688,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.473,
+      "activeFrames": 112,
+      "swing": 0.037,
+      "jitter": 45.7,
+      "novelty": 0.0,
+      "flatness": 0.0029,
+      "pitchHz": 130.5,
+      "pitchRange": 13.7
+     }
     },
     {
      "id": "bass-l1-024",
@@ -574,7 +1309,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.76,
-     "peakDb": -15.85
+     "peakDb": -15.85,
+     "metrics": {
+      "rms": 0.0721,
+      "peak": 0.141,
+      "clipped": 0.0,
+      "crest": 1.95,
+      "onsetsPerSec": 3.41,
+      "centroidHz": 176,
+      "highRatio": 0.0,
+      "lowRatio": 0.707,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.441,
+      "activeFrames": 112,
+      "swing": 0.132,
+      "jitter": 44.7,
+      "novelty": 0.0,
+      "flatness": 0.0033,
+      "pitchHz": 130.9,
+      "pitchRange": 14.0
+     }
     },
     {
      "id": "bass-l1-025",
@@ -588,7 +1344,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.66,
-     "peakDb": -15.92
+     "peakDb": -15.92,
+     "metrics": {
+      "rms": 0.0728,
+      "peak": 0.14,
+      "clipped": 0.0,
+      "crest": 1.92,
+      "onsetsPerSec": 4.17,
+      "centroidHz": 187,
+      "highRatio": 0.0,
+      "lowRatio": 0.678,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.464,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 39.9,
+      "novelty": 0.0,
+      "flatness": 0.0033,
+      "pitchHz": 130.9,
+      "pitchRange": 13.1
+     }
     },
     {
      "id": "bass-l1-026",
@@ -602,7 +1379,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.67,
-     "peakDb": -15.14
+     "peakDb": -15.14,
+     "metrics": {
+      "rms": 0.0728,
+      "peak": 0.153,
+      "clipped": 0.0,
+      "crest": 2.1,
+      "onsetsPerSec": 3.03,
+      "centroidHz": 209,
+      "highRatio": 0.0,
+      "lowRatio": 0.681,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.46,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 44.5,
+      "novelty": 0.0,
+      "flatness": 0.0035,
+      "pitchHz": 129.3,
+      "pitchRange": 13.6
+     }
     },
     {
      "id": "bass-l1-027",
@@ -616,7 +1414,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.59,
-     "peakDb": -15.34
+     "peakDb": -15.34,
+     "metrics": {
+      "rms": 0.0735,
+      "peak": 0.149,
+      "clipped": 0.0,
+      "crest": 2.03,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 229,
+      "highRatio": 0.0,
+      "lowRatio": 0.651,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.469,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 44.3,
+      "novelty": 0.0,
+      "flatness": 0.0039,
+      "pitchHz": 130.1,
+      "pitchRange": 14.0
+     }
     },
     {
      "id": "bass-l1-028",
@@ -630,7 +1449,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.5,
-     "peakDb": -15.13
+     "peakDb": -15.13,
+     "metrics": {
+      "rms": 0.0742,
+      "peak": 0.153,
+      "clipped": 0.0,
+      "crest": 2.06,
+      "onsetsPerSec": 2.27,
+      "centroidHz": 236,
+      "highRatio": 0.0,
+      "lowRatio": 0.657,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.462,
+      "activeFrames": 112,
+      "swing": 0.126,
+      "jitter": 60.7,
+      "novelty": 0.0,
+      "flatness": 0.0043,
+      "pitchHz": 130.9,
+      "pitchRange": 13.2
+     }
     },
     {
      "id": "bass-l1-029",
@@ -644,7 +1484,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.47,
-     "peakDb": -15.09
+     "peakDb": -15.09,
+     "metrics": {
+      "rms": 0.0745,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 2.06,
+      "onsetsPerSec": 2.65,
+      "centroidHz": 278,
+      "highRatio": 0.0,
+      "lowRatio": 0.612,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.479,
+      "activeFrames": 112,
+      "swing": 0.125,
+      "jitter": 50.5,
+      "novelty": 0.0,
+      "flatness": 0.0054,
+      "pitchHz": 130.5,
+      "pitchRange": 13.8
+     }
     },
     {
      "id": "bass-l1-030",
@@ -658,7 +1519,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.37,
-     "peakDb": -15.73
+     "peakDb": -15.73,
+     "metrics": {
+      "rms": 0.0753,
+      "peak": 0.143,
+      "clipped": 0.0,
+      "crest": 1.89,
+      "onsetsPerSec": 1.9,
+      "centroidHz": 305,
+      "highRatio": 0.0,
+      "lowRatio": 0.631,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.465,
+      "activeFrames": 112,
+      "swing": 0.197,
+      "jitter": 33.4,
+      "novelty": 0.0,
+      "flatness": 0.0073,
+      "pitchHz": 130.9,
+      "pitchRange": 13.3
+     }
     },
     {
      "id": "bass-l2-001",
@@ -672,7 +1554,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -34.43,
-     "peakDb": -21.26
+     "peakDb": -21.26,
+     "metrics": {
+      "rms": 0.0188,
+      "peak": 0.075,
+      "clipped": 0.0,
+      "crest": 4.02,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 99,
+      "highRatio": 0.0,
+      "lowRatio": 0.885,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.897,
+      "activeFrames": 226,
+      "swing": 0.02,
+      "jitter": 48.6,
+      "novelty": 0.896,
+      "flatness": 0.0095,
+      "pitchHz": 130.7,
+      "pitchRange": 13.4
+     }
     },
     {
      "id": "bass-l2-002",
@@ -686,7 +1589,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -31.35,
-     "peakDb": -20.39
+     "peakDb": -20.39,
+     "metrics": {
+      "rms": 0.0268,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 3.11,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 107,
+      "highRatio": 0.0,
+      "lowRatio": 0.863,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.501,
+      "activeFrames": 226,
+      "swing": 0.009,
+      "jitter": 47.8,
+      "novelty": 1.314,
+      "flatness": 0.0058,
+      "pitchHz": 130.7,
+      "pitchRange": 13.6
+     }
     },
     {
      "id": "bass-l2-003",
@@ -700,7 +1624,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -29.36,
-     "peakDb": -19.52
+     "peakDb": -19.52,
+     "metrics": {
+      "rms": 0.0337,
+      "peak": 0.092,
+      "clipped": 0.0,
+      "crest": 2.74,
+      "onsetsPerSec": 4.36,
+      "centroidHz": 115,
+      "highRatio": 0.0,
+      "lowRatio": 0.845,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.573,
+      "activeFrames": 217,
+      "swing": 0.0,
+      "jitter": 50.3,
+      "novelty": 1.519,
+      "flatness": 0.0086,
+      "pitchHz": 130.5,
+      "pitchRange": 13.2
+     }
     },
     {
      "id": "bass-l2-004",
@@ -714,7 +1659,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -27.62,
-     "peakDb": -18.6
+     "peakDb": -18.6,
+     "metrics": {
+      "rms": 0.0412,
+      "peak": 0.103,
+      "clipped": 0.0,
+      "crest": 2.49,
+      "onsetsPerSec": 6.64,
+      "centroidHz": 118,
+      "highRatio": 0.0,
+      "lowRatio": 0.833,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.56,
+      "activeFrames": 217,
+      "swing": 0.0,
+      "jitter": 49.5,
+      "novelty": 1.561,
+      "flatness": 0.0073,
+      "pitchHz": 130.9,
+      "pitchRange": 13.4
+     }
     },
     {
      "id": "bass-l2-005",
@@ -728,7 +1694,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -26.29,
-     "peakDb": -17.46
+     "peakDb": -17.46,
+     "metrics": {
+      "rms": 0.048,
+      "peak": 0.117,
+      "clipped": 0.0,
+      "crest": 2.44,
+      "onsetsPerSec": 5.69,
+      "centroidHz": 120,
+      "highRatio": 0.0,
+      "lowRatio": 0.827,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.506,
+      "activeFrames": 217,
+      "swing": 0.0,
+      "jitter": 49.3,
+      "novelty": 1.604,
+      "flatness": 0.0064,
+      "pitchHz": 130.5,
+      "pitchRange": 13.1
+     }
     },
     {
      "id": "bass-l2-006",
@@ -742,7 +1729,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -25.4,
-     "peakDb": -17.84
+     "peakDb": -17.84,
+     "metrics": {
+      "rms": 0.0531,
+      "peak": 0.112,
+      "clipped": 0.0,
+      "crest": 2.11,
+      "onsetsPerSec": 7.2,
+      "centroidHz": 122,
+      "highRatio": 0.0,
+      "lowRatio": 0.818,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.516,
+      "activeFrames": 217,
+      "swing": 0.0,
+      "jitter": 49.3,
+      "novelty": 1.612,
+      "flatness": 0.0056,
+      "pitchHz": 130.5,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "bass-l2-007",
@@ -756,7 +1764,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -24.81,
-     "peakDb": -17.55
+     "peakDb": -17.55,
+     "metrics": {
+      "rms": 0.0569,
+      "peak": 0.116,
+      "clipped": 0.0,
+      "crest": 2.04,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 123,
+      "highRatio": 0.0,
+      "lowRatio": 0.809,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.507,
+      "activeFrames": 216,
+      "swing": 0.0,
+      "jitter": 49.6,
+      "novelty": 1.583,
+      "flatness": 0.0043,
+      "pitchHz": 130.7,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "bass-l2-008",
@@ -770,7 +1799,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -23.74,
-     "peakDb": -17.02
+     "peakDb": -17.02,
+     "metrics": {
+      "rms": 0.0643,
+      "peak": 0.123,
+      "clipped": 0.0,
+      "crest": 1.91,
+      "onsetsPerSec": 7.77,
+      "centroidHz": 124,
+      "highRatio": 0.0,
+      "lowRatio": 0.792,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.574,
+      "activeFrames": 226,
+      "swing": 0.023,
+      "jitter": 49.8,
+      "novelty": 1.462,
+      "flatness": 0.0024,
+      "pitchHz": 130.1,
+      "pitchRange": 14.0
+     }
     },
     {
      "id": "bass-l2-009",
@@ -784,7 +1834,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -23.92,
-     "peakDb": -16.55
+     "peakDb": -16.55,
+     "metrics": {
+      "rms": 0.063,
+      "peak": 0.13,
+      "clipped": 0.0,
+      "crest": 2.06,
+      "onsetsPerSec": 6.83,
+      "centroidHz": 127,
+      "highRatio": 0.0,
+      "lowRatio": 0.765,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.515,
+      "activeFrames": 216,
+      "swing": 0.026,
+      "jitter": 46.8,
+      "novelty": 1.402,
+      "flatness": 0.0064,
+      "pitchHz": 130.5,
+      "pitchRange": 13.8
+     }
     },
     {
      "id": "bass-l2-010",
@@ -798,7 +1869,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -23.03,
-     "peakDb": -15.75
+     "peakDb": -15.75,
+     "metrics": {
+      "rms": 0.0698,
+      "peak": 0.142,
+      "clipped": 0.0,
+      "crest": 2.04,
+      "onsetsPerSec": 7.39,
+      "centroidHz": 133,
+      "highRatio": 0.0,
+      "lowRatio": 0.738,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.476,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 48.7,
+      "novelty": 1.077,
+      "flatness": 0.0025,
+      "pitchHz": 130.5,
+      "pitchRange": 13.8
+     }
     },
     {
      "id": "bass-l2-011",
@@ -812,7 +1904,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.89,
-     "peakDb": -15.54
+     "peakDb": -15.54,
+     "metrics": {
+      "rms": 0.071,
+      "peak": 0.146,
+      "clipped": 0.0,
+      "crest": 2.05,
+      "onsetsPerSec": 4.74,
+      "centroidHz": 146,
+      "highRatio": 0.0,
+      "lowRatio": 0.71,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.48,
+      "activeFrames": 226,
+      "swing": 0.01,
+      "jitter": 47.5,
+      "novelty": 1.108,
+      "flatness": 0.0028,
+      "pitchHz": 130.1,
+      "pitchRange": 13.8
+     }
     },
     {
      "id": "bass-l2-012",
@@ -826,7 +1939,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.82,
-     "peakDb": -15.66
+     "peakDb": -15.66,
+     "metrics": {
+      "rms": 0.0715,
+      "peak": 0.144,
+      "clipped": 0.0,
+      "crest": 2.01,
+      "onsetsPerSec": 5.88,
+      "centroidHz": 168,
+      "highRatio": 0.0,
+      "lowRatio": 0.699,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.473,
+      "activeFrames": 226,
+      "swing": 0.105,
+      "jitter": 45.3,
+      "novelty": 1.11,
+      "flatness": 0.0031,
+      "pitchHz": 130.9,
+      "pitchRange": 13.9
+     }
     },
     {
      "id": "bass-l2-013",
@@ -840,7 +1974,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.66,
-     "peakDb": -15.14
+     "peakDb": -15.14,
+     "metrics": {
+      "rms": 0.0728,
+      "peak": 0.153,
+      "clipped": 0.0,
+      "crest": 2.1,
+      "onsetsPerSec": 3.6,
+      "centroidHz": 199,
+      "highRatio": 0.0,
+      "lowRatio": 0.675,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.462,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 41.7,
+      "novelty": 0.947,
+      "flatness": 0.0034,
+      "pitchHz": 130.5,
+      "pitchRange": 13.7
+     }
     },
     {
      "id": "bass-l2-014",
@@ -854,7 +2009,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.55,
-     "peakDb": -15.13
+     "peakDb": -15.13,
+     "metrics": {
+      "rms": 0.0738,
+      "peak": 0.153,
+      "clipped": 0.0,
+      "crest": 2.07,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 235,
+      "highRatio": 0.0,
+      "lowRatio": 0.646,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.469,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 46.1,
+      "novelty": 1.047,
+      "flatness": 0.0041,
+      "pitchHz": 130.1,
+      "pitchRange": 13.6
+     }
     },
     {
      "id": "bass-l2-015",
@@ -868,7 +2044,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.42,
-     "peakDb": -15.09
+     "peakDb": -15.09,
+     "metrics": {
+      "rms": 0.0749,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 2.05,
+      "onsetsPerSec": 2.65,
+      "centroidHz": 291,
+      "highRatio": 0.0,
+      "lowRatio": 0.623,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.472,
+      "activeFrames": 226,
+      "swing": 0.155,
+      "jitter": 46.1,
+      "novelty": 0.999,
+      "flatness": 0.0063,
+      "pitchHz": 130.9,
+      "pitchRange": 13.7
+     }
     },
     {
      "id": "bass-l4-001",
@@ -882,7 +2079,28 @@
      "bars": 4,
      "section": "top",
      "rmsDb": -32.62,
-     "peakDb": -20.39
+     "peakDb": -20.39,
+     "metrics": {
+      "rms": 0.0231,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 3.61,
+      "onsetsPerSec": 6.26,
+      "centroidHz": 105,
+      "highRatio": 0.0,
+      "lowRatio": 0.871,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.642,
+      "activeFrames": 453,
+      "swing": 0.05,
+      "jitter": 45.4,
+      "novelty": 1.079,
+      "flatness": 0.0076,
+      "pitchHz": 130.9,
+      "pitchRange": 13.6
+     }
     },
     {
      "id": "bass-l4-002",
@@ -896,7 +2114,28 @@
      "bars": 4,
      "section": "top",
      "rmsDb": -28.4,
-     "peakDb": -18.6
+     "peakDb": -18.6,
+     "metrics": {
+      "rms": 0.0376,
+      "peak": 0.103,
+      "clipped": 0.0,
+      "crest": 2.73,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 117,
+      "highRatio": 0.0,
+      "lowRatio": 0.838,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.559,
+      "activeFrames": 435,
+      "swing": 0.0,
+      "jitter": 50.3,
+      "novelty": 1.536,
+      "flatness": 0.0079,
+      "pitchHz": 130.5,
+      "pitchRange": 13.3
+     }
     },
     {
      "id": "bass-l4-003",
@@ -910,7 +2149,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -25.82,
-     "peakDb": -17.46
+     "peakDb": -17.46,
+     "metrics": {
+      "rms": 0.0506,
+      "peak": 0.117,
+      "clipped": 0.0,
+      "crest": 2.31,
+      "onsetsPerSec": 5.4,
+      "centroidHz": 121,
+      "highRatio": 0.0,
+      "lowRatio": 0.822,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.51,
+      "activeFrames": 435,
+      "swing": 0.0,
+      "jitter": 50.2,
+      "novelty": 1.61,
+      "flatness": 0.006,
+      "pitchHz": 130.5,
+      "pitchRange": 13.2
+     }
     },
     {
      "id": "bass-l4-004",
@@ -924,7 +2184,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -24.24,
-     "peakDb": -17.02
+     "peakDb": -17.02,
+     "metrics": {
+      "rms": 0.0607,
+      "peak": 0.123,
+      "clipped": 0.0,
+      "crest": 2.03,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 123,
+      "highRatio": 0.0,
+      "lowRatio": 0.8,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.536,
+      "activeFrames": 443,
+      "swing": 0.0,
+      "jitter": 51.1,
+      "novelty": 1.542,
+      "flatness": 0.0033,
+      "pitchHz": 130.5,
+      "pitchRange": 13.7
+     }
     },
     {
      "id": "bass-l4-005",
@@ -938,7 +2219,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -23.45,
-     "peakDb": -15.75
+     "peakDb": -15.75,
+     "metrics": {
+      "rms": 0.0665,
+      "peak": 0.142,
+      "clipped": 0.0,
+      "crest": 2.14,
+      "onsetsPerSec": 6.92,
+      "centroidHz": 130,
+      "highRatio": 0.0,
+      "lowRatio": 0.75,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.501,
+      "activeFrames": 441,
+      "swing": 0.0,
+      "jitter": 47.4,
+      "novelty": 1.283,
+      "flatness": 0.0036,
+      "pitchHz": 130.5,
+      "pitchRange": 13.8
+     }
     },
     {
      "id": "bass-l4-006",
@@ -952,7 +2254,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -22.85,
-     "peakDb": -15.54
+     "peakDb": -15.54,
+     "metrics": {
+      "rms": 0.0712,
+      "peak": 0.146,
+      "clipped": 0.0,
+      "crest": 2.05,
+      "onsetsPerSec": 4.36,
+      "centroidHz": 157,
+      "highRatio": 0.0,
+      "lowRatio": 0.703,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.471,
+      "activeFrames": 453,
+      "swing": 0.054,
+      "jitter": 46.6,
+      "novelty": 1.129,
+      "flatness": 0.0029,
+      "pitchHz": 130.5,
+      "pitchRange": 14.0
+     }
     },
     {
      "id": "bass-l4-007",
@@ -966,7 +2289,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -22.6,
-     "peakDb": -15.13
+     "peakDb": -15.13,
+     "metrics": {
+      "rms": 0.0733,
+      "peak": 0.153,
+      "clipped": 0.0,
+      "crest": 2.09,
+      "onsetsPerSec": 3.22,
+      "centroidHz": 218,
+      "highRatio": 0.0,
+      "lowRatio": 0.66,
+      "width": 0.021,
+      "meanPan": 0.357,
+      "panStd": 0.0,
+      "tail": 0.464,
+      "activeFrames": 453,
+      "swing": 0.021,
+      "jitter": 48.1,
+      "novelty": 1.0,
+      "flatness": 0.0038,
+      "pitchHz": 130.5,
+      "pitchRange": 13.6
+     }
     }
    ]
   },
@@ -993,7 +2337,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -39.83,
-     "peakDb": -26.2
+     "peakDb": -26.2,
+     "metrics": {
+      "rms": 0.0077,
+      "peak": 0.034,
+      "clipped": 0.0,
+      "crest": 4.4,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 121,
+      "highRatio": 0.0,
+      "lowRatio": 0.698,
+      "width": 0.423,
+      "meanPan": 0.116,
+      "panStd": 0.111,
+      "tail": 1.0,
+      "activeFrames": 102,
+      "swing": 0.165,
+      "jitter": 52.0,
+      "novelty": 0.0,
+      "flatness": 0.0393,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-002",
@@ -1007,7 +2372,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -30.68,
-     "peakDb": -18.77
+     "peakDb": -18.77,
+     "metrics": {
+      "rms": 0.0209,
+      "peak": 0.066,
+      "clipped": 0.0,
+      "crest": 3.16,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 126,
+      "highRatio": 0.0,
+      "lowRatio": 0.705,
+      "width": 0.49,
+      "meanPan": 0.081,
+      "panStd": 0.082,
+      "tail": 0.785,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 46.8,
+      "novelty": 0.0,
+      "flatness": 0.0121,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-003",
@@ -1021,7 +2407,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -27.15,
-     "peakDb": -16.82
+     "peakDb": -16.82,
+     "metrics": {
+      "rms": 0.0269,
+      "peak": 0.075,
+      "clipped": 0.0,
+      "crest": 2.81,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 177,
+      "highRatio": 0.0,
+      "lowRatio": 0.571,
+      "width": 0.626,
+      "meanPan": 0.121,
+      "panStd": 0.086,
+      "tail": 0.426,
+      "activeFrames": 112,
+      "swing": 0.019,
+      "jitter": 49.1,
+      "novelty": 0.0,
+      "flatness": 0.0096,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-004",
@@ -1035,7 +2442,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -25.84,
-     "peakDb": -15.34
+     "peakDb": -15.34,
+     "metrics": {
+      "rms": 0.0265,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.6,
+      "onsetsPerSec": 12.89,
+      "centroidHz": 262,
+      "highRatio": 0.0,
+      "lowRatio": 0.357,
+      "width": 0.731,
+      "meanPan": 0.275,
+      "panStd": 0.152,
+      "tail": 0.496,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 47.5,
+      "novelty": 0.0,
+      "flatness": 0.0095,
+      "pitchHz": 260.9,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "drone-l1-005",
@@ -1049,7 +2477,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -24.99,
-     "peakDb": -14.94
+     "peakDb": -14.94,
+     "metrics": {
+      "rms": 0.0277,
+      "peak": 0.089,
+      "clipped": 0.0,
+      "crest": 3.23,
+      "onsetsPerSec": 14.41,
+      "centroidHz": 252,
+      "highRatio": 0.0,
+      "lowRatio": 0.394,
+      "width": 0.759,
+      "meanPan": 0.283,
+      "panStd": 0.139,
+      "tail": 0.492,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 45.0,
+      "novelty": 0.0,
+      "flatness": 0.01,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-006",
@@ -1063,7 +2512,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -24.49,
-     "peakDb": -14.58
+     "peakDb": -14.58,
+     "metrics": {
+      "rms": 0.0234,
+      "peak": 0.087,
+      "clipped": 0.0,
+      "crest": 3.72,
+      "onsetsPerSec": 5.69,
+      "centroidHz": 321,
+      "highRatio": 0.0,
+      "lowRatio": 0.263,
+      "width": 0.846,
+      "meanPan": 0.333,
+      "panStd": 0.117,
+      "tail": 0.445,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 50.8,
+      "novelty": 0.0,
+      "flatness": 0.0129,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-007",
@@ -1077,7 +2547,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -24.07,
-     "peakDb": -14.14
+     "peakDb": -14.14,
+     "metrics": {
+      "rms": 0.0271,
+      "peak": 0.11,
+      "clipped": 0.0,
+      "crest": 4.05,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 341,
+      "highRatio": 0.0,
+      "lowRatio": 0.238,
+      "width": 0.812,
+      "meanPan": 0.365,
+      "panStd": 0.15,
+      "tail": 0.619,
+      "activeFrames": 112,
+      "swing": 0.109,
+      "jitter": 41.4,
+      "novelty": 0.0,
+      "flatness": 0.0142,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-008",
@@ -1091,7 +2582,28 @@
      "bars": 1,
      "section": "top",
      "rmsDb": -25.65,
-     "peakDb": -14.56
+     "peakDb": -14.56,
+     "metrics": {
+      "rms": 0.0309,
+      "peak": 0.108,
+      "clipped": 0.0,
+      "crest": 3.51,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 332,
+      "highRatio": 0.0,
+      "lowRatio": 0.255,
+      "width": 0.649,
+      "meanPan": 0.398,
+      "panStd": 0.165,
+      "tail": 0.515,
+      "activeFrames": 112,
+      "swing": 0.026,
+      "jitter": 48.3,
+      "novelty": 0.0,
+      "flatness": 0.015,
+      "pitchHz": 265.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l1-009",
@@ -1105,7 +2617,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.52,
-     "peakDb": -13.01
+     "peakDb": -13.01,
+     "metrics": {
+      "rms": 0.0371,
+      "peak": 0.138,
+      "clipped": 0.0,
+      "crest": 3.71,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 265,
+      "highRatio": 0.0,
+      "lowRatio": 0.386,
+      "width": 0.755,
+      "meanPan": 0.379,
+      "panStd": 0.2,
+      "tail": 0.505,
+      "activeFrames": 112,
+      "swing": 0.068,
+      "jitter": 47.4,
+      "novelty": 0.0,
+      "flatness": 0.015,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-010",
@@ -1119,7 +2652,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.21,
-     "peakDb": -13.24
+     "peakDb": -13.24,
+     "metrics": {
+      "rms": 0.0365,
+      "peak": 0.123,
+      "clipped": 0.0,
+      "crest": 3.36,
+      "onsetsPerSec": 10.62,
+      "centroidHz": 276,
+      "highRatio": 0.0,
+      "lowRatio": 0.392,
+      "width": 0.778,
+      "meanPan": 0.374,
+      "panStd": 0.192,
+      "tail": 0.555,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.8,
+      "novelty": 0.0,
+      "flatness": 0.0157,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-011",
@@ -1133,7 +2687,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.2,
-     "peakDb": -12.77
+     "peakDb": -12.77,
+     "metrics": {
+      "rms": 0.0377,
+      "peak": 0.122,
+      "clipped": 0.0,
+      "crest": 3.24,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 278,
+      "highRatio": 0.0,
+      "lowRatio": 0.374,
+      "width": 0.764,
+      "meanPan": 0.373,
+      "panStd": 0.198,
+      "tail": 0.474,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 48.8,
+      "novelty": 0.0,
+      "flatness": 0.0152,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-012",
@@ -1147,7 +2722,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.38,
-     "peakDb": -13.3
+     "peakDb": -13.3,
+     "metrics": {
+      "rms": 0.0361,
+      "peak": 0.133,
+      "clipped": 0.0,
+      "crest": 3.68,
+      "onsetsPerSec": 13.65,
+      "centroidHz": 291,
+      "highRatio": 0.0,
+      "lowRatio": 0.336,
+      "width": 0.717,
+      "meanPan": 0.369,
+      "panStd": 0.19,
+      "tail": 0.533,
+      "activeFrames": 112,
+      "swing": 0.03,
+      "jitter": 48.3,
+      "novelty": 0.0,
+      "flatness": 0.0151,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-013",
@@ -1161,7 +2757,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.8,
-     "peakDb": -13.67
+     "peakDb": -13.67,
+     "metrics": {
+      "rms": 0.0369,
+      "peak": 0.135,
+      "clipped": 0.0,
+      "crest": 3.65,
+      "onsetsPerSec": 14.03,
+      "centroidHz": 262,
+      "highRatio": 0.0,
+      "lowRatio": 0.394,
+      "width": 0.741,
+      "meanPan": 0.366,
+      "panStd": 0.223,
+      "tail": 0.535,
+      "activeFrames": 112,
+      "swing": 0.016,
+      "jitter": 50.4,
+      "novelty": 0.0,
+      "flatness": 0.0156,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-014",
@@ -1175,7 +2792,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.91,
-     "peakDb": -13.45
+     "peakDb": -13.45,
+     "metrics": {
+      "rms": 0.0362,
+      "peak": 0.127,
+      "clipped": 0.0,
+      "crest": 3.51,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 251,
+      "highRatio": 0.0,
+      "lowRatio": 0.426,
+      "width": 0.745,
+      "meanPan": 0.367,
+      "panStd": 0.232,
+      "tail": 0.518,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 51.0,
+      "novelty": 0.0,
+      "flatness": 0.016,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-015",
@@ -1189,7 +2827,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -23.29,
-     "peakDb": -13.34
+     "peakDb": -13.34,
+     "metrics": {
+      "rms": 0.0353,
+      "peak": 0.126,
+      "clipped": 0.0,
+      "crest": 3.55,
+      "onsetsPerSec": 6.82,
+      "centroidHz": 283,
+      "highRatio": 0.0,
+      "lowRatio": 0.354,
+      "width": 0.733,
+      "meanPan": 0.358,
+      "panStd": 0.194,
+      "tail": 0.554,
+      "activeFrames": 112,
+      "swing": 0.07,
+      "jitter": 51.3,
+      "novelty": 0.0,
+      "flatness": 0.0158,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-016",
@@ -1203,7 +2862,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -25.36,
-     "peakDb": -14.33
+     "peakDb": -14.33,
+     "metrics": {
+      "rms": 0.0334,
+      "peak": 0.116,
+      "clipped": 0.0,
+      "crest": 3.48,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 310,
+      "highRatio": 0.0,
+      "lowRatio": 0.288,
+      "width": 0.617,
+      "meanPan": 0.412,
+      "panStd": 0.171,
+      "tail": 0.461,
+      "activeFrames": 112,
+      "swing": 0.067,
+      "jitter": 45.2,
+      "novelty": 0.0,
+      "flatness": 0.0155,
+      "pitchHz": 264.1,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l1-017",
@@ -1217,7 +2897,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.5,
-     "peakDb": -12.92
+     "peakDb": -12.92,
+     "metrics": {
+      "rms": 0.0352,
+      "peak": 0.125,
+      "clipped": 0.0,
+      "crest": 3.55,
+      "onsetsPerSec": 14.41,
+      "centroidHz": 299,
+      "highRatio": 0.0,
+      "lowRatio": 0.323,
+      "width": 0.78,
+      "meanPan": 0.442,
+      "panStd": 0.19,
+      "tail": 0.588,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 50.1,
+      "novelty": 0.0,
+      "flatness": 0.0158,
+      "pitchHz": 264.1,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "drone-l1-018",
@@ -1231,7 +2932,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.36,
-     "peakDb": -12.48
+     "peakDb": -12.48,
+     "metrics": {
+      "rms": 0.0383,
+      "peak": 0.134,
+      "clipped": 0.0,
+      "crest": 3.52,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 315,
+      "highRatio": 0.0,
+      "lowRatio": 0.281,
+      "width": 0.748,
+      "meanPan": 0.455,
+      "panStd": 0.197,
+      "tail": 0.5,
+      "activeFrames": 112,
+      "swing": 0.117,
+      "jitter": 45.5,
+      "novelty": 0.0,
+      "flatness": 0.0158,
+      "pitchHz": 265.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l1-019",
@@ -1245,7 +2967,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -22.18,
-     "peakDb": -12.49
+     "peakDb": -12.49,
+     "metrics": {
+      "rms": 0.0442,
+      "peak": 0.148,
+      "clipped": 0.0,
+      "crest": 3.35,
+      "onsetsPerSec": 10.62,
+      "centroidHz": 269,
+      "highRatio": 0.0,
+      "lowRatio": 0.364,
+      "width": 0.677,
+      "meanPan": 0.398,
+      "panStd": 0.208,
+      "tail": 0.655,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 48.7,
+      "novelty": 0.0,
+      "flatness": 0.0157,
+      "pitchHz": 265.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l1-020",
@@ -1259,7 +3002,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.45,
-     "peakDb": -12.53
+     "peakDb": -12.53,
+     "metrics": {
+      "rms": 0.0498,
+      "peak": 0.141,
+      "clipped": 0.0,
+      "crest": 2.82,
+      "onsetsPerSec": 14.03,
+      "centroidHz": 240,
+      "highRatio": 0.0,
+      "lowRatio": 0.427,
+      "width": 0.654,
+      "meanPan": 0.365,
+      "panStd": 0.225,
+      "tail": 0.527,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 47.3,
+      "novelty": 0.0,
+      "flatness": 0.0199,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-021",
@@ -1273,7 +3037,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.3,
-     "peakDb": -11.95
+     "peakDb": -11.95,
+     "metrics": {
+      "rms": 0.0572,
+      "peak": 0.163,
+      "clipped": 0.0,
+      "crest": 2.85,
+      "onsetsPerSec": 7.58,
+      "centroidHz": 205,
+      "highRatio": 0.0,
+      "lowRatio": 0.498,
+      "width": 0.65,
+      "meanPan": 0.408,
+      "panStd": 0.247,
+      "tail": 0.511,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 43.3,
+      "novelty": 0.0,
+      "flatness": 0.0163,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-022",
@@ -1287,7 +3072,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.74,
-     "peakDb": -11.89
+     "peakDb": -11.89,
+     "metrics": {
+      "rms": 0.0567,
+      "peak": 0.174,
+      "clipped": 0.0,
+      "crest": 3.07,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 219,
+      "highRatio": 0.0,
+      "lowRatio": 0.452,
+      "width": 0.618,
+      "meanPan": 0.403,
+      "panStd": 0.231,
+      "tail": 0.536,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 38.6,
+      "novelty": 0.0,
+      "flatness": 0.0164,
+      "pitchHz": 262.5,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "drone-l1-023",
@@ -1301,7 +3107,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.15,
-     "peakDb": -12.05
+     "peakDb": -12.05,
+     "metrics": {
+      "rms": 0.068,
+      "peak": 0.198,
+      "clipped": 0.0,
+      "crest": 2.92,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 180,
+      "highRatio": 0.0,
+      "lowRatio": 0.537,
+      "width": 0.398,
+      "meanPan": 0.312,
+      "panStd": 0.208,
+      "tail": 0.591,
+      "activeFrames": 112,
+      "swing": 0.09,
+      "jitter": 45.7,
+      "novelty": 0.0,
+      "flatness": 0.0162,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-024",
@@ -1315,7 +3142,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.45,
-     "peakDb": -10.93
+     "peakDb": -10.93,
+     "metrics": {
+      "rms": 0.0797,
+      "peak": 0.216,
+      "clipped": 0.0,
+      "crest": 2.71,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 157,
+      "highRatio": 0.0,
+      "lowRatio": 0.605,
+      "width": 0.296,
+      "meanPan": 0.327,
+      "panStd": 0.225,
+      "tail": 0.493,
+      "activeFrames": 112,
+      "swing": 0.001,
+      "jitter": 49.3,
+      "novelty": 0.0,
+      "flatness": 0.0158,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-025",
@@ -1329,7 +3177,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.44,
-     "peakDb": -11.13
+     "peakDb": -11.13,
+     "metrics": {
+      "rms": 0.0732,
+      "peak": 0.219,
+      "clipped": 0.0,
+      "crest": 3.0,
+      "onsetsPerSec": 6.82,
+      "centroidHz": 197,
+      "highRatio": 0.0,
+      "lowRatio": 0.516,
+      "width": 0.255,
+      "meanPan": 0.666,
+      "panStd": 0.165,
+      "tail": 0.434,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 46.0,
+      "novelty": 0.0,
+      "flatness": 0.0152,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l1-026",
@@ -1343,7 +3212,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.98,
-     "peakDb": -11.31
+     "peakDb": -11.31,
+     "metrics": {
+      "rms": 0.0627,
+      "peak": 0.196,
+      "clipped": 0.0,
+      "crest": 3.13,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 246,
+      "highRatio": 0.0,
+      "lowRatio": 0.393,
+      "width": 0.38,
+      "meanPan": 0.579,
+      "panStd": 0.161,
+      "tail": 0.384,
+      "activeFrames": 112,
+      "swing": 0.055,
+      "jitter": 42.8,
+      "novelty": 0.0,
+      "flatness": 0.0157,
+      "pitchHz": 264.9,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l1-027",
@@ -1357,7 +3247,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.69,
-     "peakDb": -11.61
+     "peakDb": -11.61,
+     "metrics": {
+      "rms": 0.0569,
+      "peak": 0.182,
+      "clipped": 0.0,
+      "crest": 3.19,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 259,
+      "highRatio": 0.0,
+      "lowRatio": 0.323,
+      "width": 0.521,
+      "meanPan": 0.559,
+      "panStd": 0.204,
+      "tail": 0.535,
+      "activeFrames": 112,
+      "swing": 0.066,
+      "jitter": 47.1,
+      "novelty": 0.0,
+      "flatness": 0.0161,
+      "pitchHz": 265.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l1-028",
@@ -1371,7 +3282,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.23,
-     "peakDb": -10.75
+     "peakDb": -10.75,
+     "metrics": {
+      "rms": 0.0612,
+      "peak": 0.21,
+      "clipped": 0.0,
+      "crest": 3.43,
+      "onsetsPerSec": 8.72,
+      "centroidHz": 250,
+      "highRatio": 0.0,
+      "lowRatio": 0.357,
+      "width": 0.503,
+      "meanPan": 0.582,
+      "panStd": 0.219,
+      "tail": 0.516,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 47.8,
+      "novelty": 0.0,
+      "flatness": 0.016,
+      "pitchHz": 265.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l1-029",
@@ -1385,7 +3317,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -21.59,
-     "peakDb": -11.43
+     "peakDb": -11.43,
+     "metrics": {
+      "rms": 0.0602,
+      "peak": 0.199,
+      "clipped": 0.0,
+      "crest": 3.32,
+      "onsetsPerSec": 12.89,
+      "centroidHz": 245,
+      "highRatio": 0.0,
+      "lowRatio": 0.356,
+      "width": 0.478,
+      "meanPan": 0.586,
+      "panStd": 0.206,
+      "tail": 0.495,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.3,
+      "novelty": 0.0,
+      "flatness": 0.0164,
+      "pitchHz": 262.5,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "drone-l1-030",
@@ -1399,7 +3352,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.18,
-     "peakDb": -10.77
+     "peakDb": -10.77,
+     "metrics": {
+      "rms": 0.0718,
+      "peak": 0.223,
+      "clipped": 0.0,
+      "crest": 3.11,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 205,
+      "highRatio": 0.0,
+      "lowRatio": 0.469,
+      "width": 0.462,
+      "meanPan": 0.372,
+      "panStd": 0.222,
+      "tail": 0.526,
+      "activeFrames": 112,
+      "swing": 0.093,
+      "jitter": 44.9,
+      "novelty": 0.0,
+      "flatness": 0.0156,
+      "pitchHz": 262.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l1-031",
@@ -1413,7 +3387,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.14,
-     "peakDb": -11.05
+     "peakDb": -11.05,
+     "metrics": {
+      "rms": 0.0717,
+      "peak": 0.217,
+      "clipped": 0.0,
+      "crest": 3.03,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 195,
+      "highRatio": 0.0,
+      "lowRatio": 0.507,
+      "width": 0.469,
+      "meanPan": 0.39,
+      "panStd": 0.252,
+      "tail": 0.533,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.1,
+      "novelty": 0.0,
+      "flatness": 0.0158,
+      "pitchHz": 262.5,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "drone-l1-032",
@@ -1427,7 +3422,28 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -20.18,
-     "peakDb": -11.12
+     "peakDb": -11.12,
+     "metrics": {
+      "rms": 0.072,
+      "peak": 0.218,
+      "clipped": 0.0,
+      "crest": 3.03,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 204,
+      "highRatio": 0.0,
+      "lowRatio": 0.493,
+      "width": 0.459,
+      "meanPan": 0.375,
+      "panStd": 0.237,
+      "tail": 0.434,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 56.3,
+      "novelty": 0.0,
+      "flatness": 0.016,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-001",
@@ -1441,7 +3457,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -33.19,
-     "peakDb": -18.77
+     "peakDb": -18.77,
+     "metrics": {
+      "rms": 0.0158,
+      "peak": 0.066,
+      "clipped": 0.0,
+      "crest": 4.19,
+      "onsetsPerSec": 7.01,
+      "centroidHz": 125,
+      "highRatio": 0.0,
+      "lowRatio": 0.706,
+      "width": 0.482,
+      "meanPan": 0.085,
+      "panStd": 0.085,
+      "tail": 0.818,
+      "activeFrames": 212,
+      "swing": 0.07,
+      "jitter": 46.5,
+      "novelty": 0.602,
+      "flatness": 0.0225,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-002",
@@ -1455,7 +3492,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -26.45,
-     "peakDb": -15.34
+     "peakDb": -15.34,
+     "metrics": {
+      "rms": 0.0267,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.58,
+      "onsetsPerSec": 13.27,
+      "centroidHz": 227,
+      "highRatio": 0.0,
+      "lowRatio": 0.445,
+      "width": 0.686,
+      "meanPan": 0.21,
+      "panStd": 0.149,
+      "tail": 0.426,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 47.9,
+      "novelty": 0.842,
+      "flatness": 0.0095,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-003",
@@ -1469,7 +3527,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -24.73,
-     "peakDb": -14.58
+     "peakDb": -14.58,
+     "metrics": {
+      "rms": 0.0256,
+      "peak": 0.089,
+      "clipped": 0.0,
+      "crest": 3.49,
+      "onsetsPerSec": 12.89,
+      "centroidHz": 282,
+      "highRatio": 0.0,
+      "lowRatio": 0.337,
+      "width": 0.805,
+      "meanPan": 0.309,
+      "panStd": 0.13,
+      "tail": 0.47,
+      "activeFrames": 226,
+      "swing": 0.013,
+      "jitter": 45.3,
+      "novelty": 1.123,
+      "flatness": 0.0115,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-004",
@@ -1483,7 +3562,28 @@
      "bars": 2,
      "section": "top",
      "rmsDb": -24.79,
-     "peakDb": -14.14
+     "peakDb": -14.14,
+     "metrics": {
+      "rms": 0.0291,
+      "peak": 0.11,
+      "clipped": 0.0,
+      "crest": 3.78,
+      "onsetsPerSec": 9.29,
+      "centroidHz": 335,
+      "highRatio": 0.0,
+      "lowRatio": 0.25,
+      "width": 0.745,
+      "meanPan": 0.378,
+      "panStd": 0.158,
+      "tail": 0.619,
+      "activeFrames": 226,
+      "swing": 0.107,
+      "jitter": 45.6,
+      "novelty": 0.975,
+      "flatness": 0.0146,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-005",
@@ -1497,7 +3597,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.36,
-     "peakDb": -13.01
+     "peakDb": -13.01,
+     "metrics": {
+      "rms": 0.0368,
+      "peak": 0.138,
+      "clipped": 0.0,
+      "crest": 3.74,
+      "onsetsPerSec": 9.29,
+      "centroidHz": 271,
+      "highRatio": 0.0,
+      "lowRatio": 0.389,
+      "width": 0.767,
+      "meanPan": 0.377,
+      "panStd": 0.196,
+      "tail": 0.505,
+      "activeFrames": 226,
+      "swing": 0.01,
+      "jitter": 44.8,
+      "novelty": 0.914,
+      "flatness": 0.0154,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-006",
@@ -1511,7 +3632,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.75,
-     "peakDb": -12.77
+     "peakDb": -12.77,
+     "metrics": {
+      "rms": 0.0369,
+      "peak": 0.133,
+      "clipped": 0.0,
+      "crest": 3.59,
+      "onsetsPerSec": 5.88,
+      "centroidHz": 284,
+      "highRatio": 0.0,
+      "lowRatio": 0.354,
+      "width": 0.743,
+      "meanPan": 0.371,
+      "panStd": 0.194,
+      "tail": 0.5,
+      "activeFrames": 226,
+      "swing": 0.01,
+      "jitter": 45.2,
+      "novelty": 1.007,
+      "flatness": 0.0152,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-007",
@@ -1525,7 +3667,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.85,
-     "peakDb": -13.45
+     "peakDb": -13.45,
+     "metrics": {
+      "rms": 0.0365,
+      "peak": 0.135,
+      "clipped": 0.0,
+      "crest": 3.69,
+      "onsetsPerSec": 13.65,
+      "centroidHz": 257,
+      "highRatio": 0.0,
+      "lowRatio": 0.409,
+      "width": 0.743,
+      "meanPan": 0.367,
+      "panStd": 0.227,
+      "tail": 0.535,
+      "activeFrames": 226,
+      "swing": 0.001,
+      "jitter": 49.8,
+      "novelty": 1.097,
+      "flatness": 0.0158,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-008",
@@ -1539,7 +3702,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -24.2,
-     "peakDb": -13.34
+     "peakDb": -13.34,
+     "metrics": {
+      "rms": 0.0344,
+      "peak": 0.126,
+      "clipped": 0.0,
+      "crest": 3.65,
+      "onsetsPerSec": 7.01,
+      "centroidHz": 296,
+      "highRatio": 0.0,
+      "lowRatio": 0.322,
+      "width": 0.689,
+      "meanPan": 0.378,
+      "panStd": 0.188,
+      "tail": 0.554,
+      "activeFrames": 226,
+      "swing": 0.07,
+      "jitter": 49.2,
+      "novelty": 0.98,
+      "flatness": 0.0156,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-009",
@@ -1553,7 +3737,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -22.43,
-     "peakDb": -12.48
+     "peakDb": -12.48,
+     "metrics": {
+      "rms": 0.0367,
+      "peak": 0.134,
+      "clipped": 0.0,
+      "crest": 3.66,
+      "onsetsPerSec": 14.79,
+      "centroidHz": 307,
+      "highRatio": 0.0,
+      "lowRatio": 0.301,
+      "width": 0.764,
+      "meanPan": 0.449,
+      "panStd": 0.194,
+      "tail": 0.539,
+      "activeFrames": 226,
+      "swing": 0.002,
+      "jitter": 48.3,
+      "novelty": 1.004,
+      "flatness": 0.0158,
+      "pitchHz": 265.7,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l2-010",
@@ -1567,7 +3772,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -21.8,
-     "peakDb": -12.49
+     "peakDb": -12.49,
+     "metrics": {
+      "rms": 0.0471,
+      "peak": 0.148,
+      "clipped": 0.0,
+      "crest": 3.15,
+      "onsetsPerSec": 12.89,
+      "centroidHz": 254,
+      "highRatio": 0.0,
+      "lowRatio": 0.397,
+      "width": 0.664,
+      "meanPan": 0.38,
+      "panStd": 0.218,
+      "tail": 0.655,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 47.8,
+      "novelty": 1.031,
+      "flatness": 0.0173,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-011",
@@ -1581,7 +3807,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -20.52,
-     "peakDb": -11.89
+     "peakDb": -11.89,
+     "metrics": {
+      "rms": 0.057,
+      "peak": 0.174,
+      "clipped": 0.0,
+      "crest": 3.06,
+      "onsetsPerSec": 7.39,
+      "centroidHz": 211,
+      "highRatio": 0.0,
+      "lowRatio": 0.478,
+      "width": 0.635,
+      "meanPan": 0.405,
+      "panStd": 0.24,
+      "tail": 0.524,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 43.7,
+      "novelty": 0.907,
+      "flatness": 0.0163,
+      "pitchHz": 264.1,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l2-012",
@@ -1595,7 +3842,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -20.78,
-     "peakDb": -10.93
+     "peakDb": -10.93,
+     "metrics": {
+      "rms": 0.0741,
+      "peak": 0.216,
+      "clipped": 0.0,
+      "crest": 2.92,
+      "onsetsPerSec": 8.53,
+      "centroidHz": 166,
+      "highRatio": 0.0,
+      "lowRatio": 0.576,
+      "width": 0.343,
+      "meanPan": 0.321,
+      "panStd": 0.218,
+      "tail": 0.591,
+      "activeFrames": 226,
+      "swing": 0.045,
+      "jitter": 46.8,
+      "novelty": 1.076,
+      "flatness": 0.016,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l2-013",
@@ -1609,7 +3877,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -21.7,
-     "peakDb": -11.13
+     "peakDb": -11.13,
+     "metrics": {
+      "rms": 0.0681,
+      "peak": 0.219,
+      "clipped": 0.0,
+      "crest": 3.22,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 221,
+      "highRatio": 0.0,
+      "lowRatio": 0.457,
+      "width": 0.314,
+      "meanPan": 0.625,
+      "panStd": 0.168,
+      "tail": 0.434,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 48.9,
+      "novelty": 0.881,
+      "flatness": 0.0154,
+      "pitchHz": 264.9,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l2-014",
@@ -1623,7 +3912,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -21.46,
-     "peakDb": -10.75
+     "peakDb": -10.75,
+     "metrics": {
+      "rms": 0.0591,
+      "peak": 0.21,
+      "clipped": 0.0,
+      "crest": 3.55,
+      "onsetsPerSec": 11.94,
+      "centroidHz": 254,
+      "highRatio": 0.0,
+      "lowRatio": 0.341,
+      "width": 0.512,
+      "meanPan": 0.572,
+      "panStd": 0.212,
+      "tail": 0.525,
+      "activeFrames": 226,
+      "swing": 0.059,
+      "jitter": 45.9,
+      "novelty": 1.026,
+      "flatness": 0.0161,
+      "pitchHz": 265.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l2-015",
@@ -1637,7 +3947,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -20.83,
-     "peakDb": -10.77
+     "peakDb": -10.77,
+     "metrics": {
+      "rms": 0.0663,
+      "peak": 0.223,
+      "clipped": 0.0,
+      "crest": 3.37,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 223,
+      "highRatio": 0.0,
+      "lowRatio": 0.416,
+      "width": 0.469,
+      "meanPan": 0.462,
+      "panStd": 0.239,
+      "tail": 0.495,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 48.8,
+      "novelty": 1.171,
+      "flatness": 0.0159,
+      "pitchHz": 262.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l2-016",
@@ -1651,7 +3982,28 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -20.16,
-     "peakDb": -11.05
+     "peakDb": -11.05,
+     "metrics": {
+      "rms": 0.0719,
+      "peak": 0.218,
+      "clipped": 0.0,
+      "crest": 3.04,
+      "onsetsPerSec": 9.86,
+      "centroidHz": 198,
+      "highRatio": 0.0,
+      "lowRatio": 0.502,
+      "width": 0.464,
+      "meanPan": 0.382,
+      "panStd": 0.246,
+      "tail": 0.482,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 49.2,
+      "novelty": 0.889,
+      "flatness": 0.0159,
+      "pitchHz": 262.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "drone-l4-001",
@@ -1665,7 +4017,28 @@
      "bars": 4,
      "section": "top",
      "rmsDb": -25.51,
-     "peakDb": -14.58
+     "peakDb": -14.58,
+     "metrics": {
+      "rms": 0.0261,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.65,
+      "onsetsPerSec": 13.56,
+      "centroidHz": 256,
+      "highRatio": 0.0,
+      "lowRatio": 0.389,
+      "width": 0.757,
+      "meanPan": 0.269,
+      "panStd": 0.146,
+      "tail": 0.471,
+      "activeFrames": 453,
+      "swing": 0.0,
+      "jitter": 47.4,
+      "novelty": 1.055,
+      "flatness": 0.0105,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l4-002",
@@ -1679,7 +4052,28 @@
      "bars": 4,
      "section": "top",
      "rmsDb": -23.41,
-     "peakDb": -13.01
+     "peakDb": -13.01,
+     "metrics": {
+      "rms": 0.0331,
+      "peak": 0.138,
+      "clipped": 0.0,
+      "crest": 4.15,
+      "onsetsPerSec": 10.14,
+      "centroidHz": 299,
+      "highRatio": 0.0,
+      "lowRatio": 0.328,
+      "width": 0.759,
+      "meanPan": 0.377,
+      "panStd": 0.183,
+      "tail": 0.537,
+      "activeFrames": 453,
+      "swing": 0.032,
+      "jitter": 48.3,
+      "novelty": 0.992,
+      "flatness": 0.015,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l4-003",
@@ -1693,7 +4087,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -22.8,
-     "peakDb": -12.77
+     "peakDb": -12.77,
+     "metrics": {
+      "rms": 0.0367,
+      "peak": 0.135,
+      "clipped": 0.0,
+      "crest": 3.66,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 271,
+      "highRatio": 0.0,
+      "lowRatio": 0.381,
+      "width": 0.743,
+      "meanPan": 0.369,
+      "panStd": 0.211,
+      "tail": 0.511,
+      "activeFrames": 453,
+      "swing": 0.0,
+      "jitter": 49.6,
+      "novelty": 1.051,
+      "flatness": 0.0155,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l4-004",
@@ -1707,7 +4122,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -23.23,
-     "peakDb": -12.48
+     "peakDb": -12.48,
+     "metrics": {
+      "rms": 0.0356,
+      "peak": 0.134,
+      "clipped": 0.0,
+      "crest": 3.78,
+      "onsetsPerSec": 7.11,
+      "centroidHz": 302,
+      "highRatio": 0.0,
+      "lowRatio": 0.311,
+      "width": 0.734,
+      "meanPan": 0.421,
+      "panStd": 0.194,
+      "tail": 0.537,
+      "activeFrames": 453,
+      "swing": 0.015,
+      "jitter": 49.2,
+      "novelty": 0.966,
+      "flatness": 0.0157,
+      "pitchHz": 264.1,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l4-005",
@@ -1721,7 +4157,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -21.11,
-     "peakDb": -11.89
+     "peakDb": -11.89,
+     "metrics": {
+      "rms": 0.0523,
+      "peak": 0.174,
+      "clipped": 0.0,
+      "crest": 3.33,
+      "onsetsPerSec": 12.89,
+      "centroidHz": 230,
+      "highRatio": 0.0,
+      "lowRatio": 0.442,
+      "width": 0.647,
+      "meanPan": 0.394,
+      "panStd": 0.231,
+      "tail": 0.554,
+      "activeFrames": 453,
+      "swing": 0.0,
+      "jitter": 48.2,
+      "novelty": 0.978,
+      "flatness": 0.0168,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "drone-l4-006",
@@ -1735,7 +4192,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -21.22,
-     "peakDb": -10.93
+     "peakDb": -10.93,
+     "metrics": {
+      "rms": 0.0712,
+      "peak": 0.219,
+      "clipped": 0.0,
+      "crest": 3.08,
+      "onsetsPerSec": 8.34,
+      "centroidHz": 193,
+      "highRatio": 0.0,
+      "lowRatio": 0.518,
+      "width": 0.33,
+      "meanPan": 0.456,
+      "panStd": 0.249,
+      "tail": 0.499,
+      "activeFrames": 453,
+      "swing": 0.036,
+      "jitter": 47.1,
+      "novelty": 1.046,
+      "flatness": 0.0157,
+      "pitchHz": 264.1,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "drone-l4-007",
@@ -1749,7 +4227,28 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -21.13,
-     "peakDb": -10.75
+     "peakDb": -10.75,
+     "metrics": {
+      "rms": 0.0628,
+      "peak": 0.223,
+      "clipped": 0.0,
+      "crest": 3.56,
+      "onsetsPerSec": 11.28,
+      "centroidHz": 237,
+      "highRatio": 0.0,
+      "lowRatio": 0.382,
+      "width": 0.489,
+      "meanPan": 0.513,
+      "panStd": 0.233,
+      "tail": 0.515,
+      "activeFrames": 453,
+      "swing": 0.023,
+      "jitter": 45.9,
+      "novelty": 1.063,
+      "flatness": 0.016,
+      "pitchHz": 264.1,
+      "pitchRange": 0.4
+     }
     }
    ]
   },
@@ -1776,7 +4275,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -52.03,
-     "peakDb": -35.81
+     "peakDb": -35.81,
+     "metrics": {
+      "rms": 0.0008,
+      "peak": 0.004,
+      "clipped": 0.0,
+      "crest": 5.34,
+      "onsetsPerSec": 10.24,
+      "centroidHz": 2554,
+      "highRatio": 0.428,
+      "lowRatio": 0.203,
+      "width": 0.902,
+      "meanPan": 0.491,
+      "panStd": 0.108,
+      "tail": 0.653,
+      "activeFrames": 112,
+      "swing": 0.088,
+      "jitter": 45.5,
+      "novelty": 0.0,
+      "flatness": 0.1987
+     }
     },
     {
      "id": "slip-l1-002",
@@ -1790,7 +4308,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -49.53,
-     "peakDb": -32.97
+     "peakDb": -32.97,
+     "metrics": {
+      "rms": 0.001,
+      "peak": 0.006,
+      "clipped": 0.0,
+      "crest": 5.72,
+      "onsetsPerSec": 9.1,
+      "centroidHz": 2269,
+      "highRatio": 0.374,
+      "lowRatio": 0.224,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.105,
+      "tail": 0.739,
+      "activeFrames": 112,
+      "swing": 0.07,
+      "jitter": 45.3,
+      "novelty": 0.0,
+      "flatness": 0.1839
+     }
     },
     {
      "id": "slip-l1-003",
@@ -1804,7 +4341,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -46.49,
-     "peakDb": -29.89
+     "peakDb": -29.89,
+     "metrics": {
+      "rms": 0.0015,
+      "peak": 0.009,
+      "clipped": 0.0,
+      "crest": 5.76,
+      "onsetsPerSec": 8.72,
+      "centroidHz": 2255,
+      "highRatio": 0.372,
+      "lowRatio": 0.225,
+      "width": 0.902,
+      "meanPan": 0.494,
+      "panStd": 0.104,
+      "tail": 0.741,
+      "activeFrames": 112,
+      "swing": 0.088,
+      "jitter": 45.2,
+      "novelty": 0.0,
+      "flatness": 0.1694
+     }
     },
     {
      "id": "slip-l1-004",
@@ -1818,7 +4374,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -43.53,
-     "peakDb": -26.84
+     "peakDb": -26.84,
+     "metrics": {
+      "rms": 0.0021,
+      "peak": 0.012,
+      "clipped": 0.0,
+      "crest": 5.72,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 2223,
+      "highRatio": 0.366,
+      "lowRatio": 0.226,
+      "width": 0.902,
+      "meanPan": 0.494,
+      "panStd": 0.105,
+      "tail": 0.741,
+      "activeFrames": 112,
+      "swing": 0.07,
+      "jitter": 44.4,
+      "novelty": 0.0,
+      "flatness": 0.1582
+     }
     },
     {
      "id": "slip-l1-005",
@@ -1832,7 +4407,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -40.85,
-     "peakDb": -24.26
+     "peakDb": -24.26,
+     "metrics": {
+      "rms": 0.0028,
+      "peak": 0.016,
+      "clipped": 0.0,
+      "crest": 5.58,
+      "onsetsPerSec": 9.48,
+      "centroidHz": 2309,
+      "highRatio": 0.382,
+      "lowRatio": 0.221,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.105,
+      "tail": 0.72,
+      "activeFrames": 112,
+      "swing": 0.07,
+      "jitter": 44.8,
+      "novelty": 0.0,
+      "flatness": 0.1502
+     }
     },
     {
      "id": "slip-l1-006",
@@ -1846,7 +4440,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -39.47,
-     "peakDb": -23.15
+     "peakDb": -23.15,
+     "metrics": {
+      "rms": 0.0033,
+      "peak": 0.017,
+      "clipped": 0.0,
+      "crest": 5.22,
+      "onsetsPerSec": 11.0,
+      "centroidHz": 2494,
+      "highRatio": 0.418,
+      "lowRatio": 0.207,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.106,
+      "tail": 0.654,
+      "activeFrames": 112,
+      "swing": 0.071,
+      "jitter": 45.8,
+      "novelty": 0.0,
+      "flatness": 0.146
+     }
     },
     {
      "id": "slip-l1-007",
@@ -1860,7 +4473,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -38.44,
-     "peakDb": -22.05
+     "peakDb": -22.05,
+     "metrics": {
+      "rms": 0.0037,
+      "peak": 0.02,
+      "clipped": 0.0,
+      "crest": 5.24,
+      "onsetsPerSec": 10.62,
+      "centroidHz": 2465,
+      "highRatio": 0.412,
+      "lowRatio": 0.209,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.108,
+      "tail": 0.666,
+      "activeFrames": 112,
+      "swing": 0.042,
+      "jitter": 46.7,
+      "novelty": 0.0,
+      "flatness": 0.1439
+     }
     },
     {
      "id": "slip-l1-008",
@@ -1874,7 +4506,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -32.86,
-     "peakDb": -15.0
+     "peakDb": -15.0,
+     "metrics": {
+      "rms": 0.0071,
+      "peak": 0.041,
+      "clipped": 0.0,
+      "crest": 5.73,
+      "onsetsPerSec": 7.2,
+      "centroidHz": 1362,
+      "highRatio": 0.201,
+      "lowRatio": 0.301,
+      "width": 0.903,
+      "meanPan": 0.51,
+      "panStd": 0.114,
+      "tail": 0.812,
+      "activeFrames": 112,
+      "swing": 0.042,
+      "jitter": 41.4,
+      "novelty": 0.0,
+      "flatness": 0.1361
+     }
     },
     {
      "id": "slip-l1-009",
@@ -1888,7 +4539,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -30.02,
-     "peakDb": -12.06
+     "peakDb": -12.06,
+     "metrics": {
+      "rms": 0.0099,
+      "peak": 0.058,
+      "clipped": 0.0,
+      "crest": 5.84,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 1356,
+      "highRatio": 0.199,
+      "lowRatio": 0.3,
+      "width": 0.902,
+      "meanPan": 0.507,
+      "panStd": 0.115,
+      "tail": 0.776,
+      "activeFrames": 112,
+      "swing": 0.009,
+      "jitter": 37.6,
+      "novelty": 0.0,
+      "flatness": 0.1321
+     }
     },
     {
      "id": "slip-l1-010",
@@ -1902,7 +4572,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -29.53,
-     "peakDb": -11.59
+     "peakDb": -11.59,
+     "metrics": {
+      "rms": 0.0104,
+      "peak": 0.062,
+      "clipped": 0.0,
+      "crest": 5.94,
+      "onsetsPerSec": 5.31,
+      "centroidHz": 1466,
+      "highRatio": 0.22,
+      "lowRatio": 0.292,
+      "width": 0.902,
+      "meanPan": 0.505,
+      "panStd": 0.117,
+      "tail": 0.705,
+      "activeFrames": 112,
+      "swing": 0.052,
+      "jitter": 35.4,
+      "novelty": 0.0,
+      "flatness": 0.131
+     }
     },
     {
      "id": "slip-l1-011",
@@ -1916,7 +4605,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -29.44,
-     "peakDb": -11.76
+     "peakDb": -11.76,
+     "metrics": {
+      "rms": 0.0106,
+      "peak": 0.062,
+      "clipped": 0.0,
+      "crest": 5.82,
+      "onsetsPerSec": 7.2,
+      "centroidHz": 1509,
+      "highRatio": 0.229,
+      "lowRatio": 0.287,
+      "width": 0.902,
+      "meanPan": 0.509,
+      "panStd": 0.121,
+      "tail": 0.731,
+      "activeFrames": 112,
+      "swing": 0.036,
+      "jitter": 40.7,
+      "novelty": 0.0,
+      "flatness": 0.1299
+     }
     },
     {
      "id": "slip-l1-012",
@@ -1930,7 +4638,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -28.95,
-     "peakDb": -11.11
+     "peakDb": -11.11,
+     "metrics": {
+      "rms": 0.0112,
+      "peak": 0.065,
+      "clipped": 0.0,
+      "crest": 5.81,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 1635,
+      "highRatio": 0.252,
+      "lowRatio": 0.275,
+      "width": 0.901,
+      "meanPan": 0.502,
+      "panStd": 0.12,
+      "tail": 0.713,
+      "activeFrames": 112,
+      "swing": 0.006,
+      "jitter": 38.4,
+      "novelty": 0.0,
+      "flatness": 0.1278
+     }
     },
     {
      "id": "slip-l1-013",
@@ -1944,7 +4671,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -28.93,
-     "peakDb": -12.74
+     "peakDb": -12.74,
+     "metrics": {
+      "rms": 0.0129,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 6.43,
+      "onsetsPerSec": 14.03,
+      "centroidHz": 1977,
+      "highRatio": 0.328,
+      "lowRatio": 0.108,
+      "width": 0.871,
+      "meanPan": 0.472,
+      "panStd": 0.121,
+      "tail": 0.721,
+      "activeFrames": 112,
+      "swing": 0.006,
+      "jitter": 47.2,
+      "novelty": 0.0,
+      "flatness": 0.1018
+     }
     },
     {
      "id": "slip-l1-014",
@@ -1958,7 +4704,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -27.46,
-     "peakDb": -9.61
+     "peakDb": -9.61,
+     "metrics": {
+      "rms": 0.0171,
+      "peak": 0.098,
+      "clipped": 0.0,
+      "crest": 5.73,
+      "onsetsPerSec": 11.0,
+      "centroidHz": 395,
+      "highRatio": 0.008,
+      "lowRatio": 0.176,
+      "width": 0.837,
+      "meanPan": 0.48,
+      "panStd": 0.143,
+      "tail": 0.642,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 49.9,
+      "novelty": 0.0,
+      "flatness": 0.0533
+     }
     },
     {
      "id": "slip-l1-015",
@@ -1972,7 +4737,26 @@
      "bars": 1,
      "section": "insert 8 bars",
      "rmsDb": -27.26,
-     "peakDb": -8.73
+     "peakDb": -8.73,
+     "metrics": {
+      "rms": 0.0266,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 5.8,
+      "onsetsPerSec": 12.13,
+      "centroidHz": 382,
+      "highRatio": 0.005,
+      "lowRatio": 0.214,
+      "width": 0.625,
+      "meanPan": 0.539,
+      "panStd": 0.179,
+      "tail": 0.849,
+      "activeFrames": 112,
+      "swing": 0.0,
+      "jitter": 44.0,
+      "novelty": 0.0,
+      "flatness": 0.0541
+     }
     },
     {
      "id": "slip-l2-001",
@@ -1986,7 +4770,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -47.75,
-     "peakDb": -29.89
+     "peakDb": -29.89,
+     "metrics": {
+      "rms": 0.0013,
+      "peak": 0.009,
+      "clipped": 0.0,
+      "crest": 6.66,
+      "onsetsPerSec": 7.58,
+      "centroidHz": 2235,
+      "highRatio": 0.368,
+      "lowRatio": 0.221,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.105,
+      "tail": 0.739,
+      "activeFrames": 226,
+      "swing": 0.089,
+      "jitter": 42.4,
+      "novelty": 0.846,
+      "flatness": 0.1765
+     }
     },
     {
      "id": "slip-l2-002",
@@ -2000,7 +4803,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -41.98,
-     "peakDb": -24.26
+     "peakDb": -24.26,
+     "metrics": {
+      "rms": 0.0025,
+      "peak": 0.016,
+      "clipped": 0.0,
+      "crest": 6.36,
+      "onsetsPerSec": 7.96,
+      "centroidHz": 2254,
+      "highRatio": 0.372,
+      "lowRatio": 0.219,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.106,
+      "tail": 0.727,
+      "activeFrames": 226,
+      "swing": 0.084,
+      "jitter": 42.2,
+      "novelty": 0.871,
+      "flatness": 0.1541
+     }
     },
     {
      "id": "slip-l2-003",
@@ -2014,7 +4836,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -38.93,
-     "peakDb": -22.05
+     "peakDb": -22.05,
+     "metrics": {
+      "rms": 0.0035,
+      "peak": 0.02,
+      "clipped": 0.0,
+      "crest": 5.54,
+      "onsetsPerSec": 9.86,
+      "centroidHz": 2453,
+      "highRatio": 0.409,
+      "lowRatio": 0.205,
+      "width": 0.902,
+      "meanPan": 0.492,
+      "panStd": 0.108,
+      "tail": 0.654,
+      "activeFrames": 226,
+      "swing": 0.076,
+      "jitter": 43.9,
+      "novelty": 0.959,
+      "flatness": 0.1448
+     }
     },
     {
      "id": "slip-l2-004",
@@ -2028,7 +4869,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -31.21,
-     "peakDb": -12.06
+     "peakDb": -12.06,
+     "metrics": {
+      "rms": 0.0086,
+      "peak": 0.058,
+      "clipped": 0.0,
+      "crest": 6.71,
+      "onsetsPerSec": 6.83,
+      "centroidHz": 1354,
+      "highRatio": 0.199,
+      "lowRatio": 0.299,
+      "width": 0.903,
+      "meanPan": 0.508,
+      "panStd": 0.115,
+      "tail": 0.812,
+      "activeFrames": 226,
+      "swing": 0.065,
+      "jitter": 39.7,
+      "novelty": 1.004,
+      "flatness": 0.1341
+     }
     },
     {
      "id": "slip-l2-005",
@@ -2042,7 +4902,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -29.48,
-     "peakDb": -11.59
+     "peakDb": -11.59,
+     "metrics": {
+      "rms": 0.0105,
+      "peak": 0.062,
+      "clipped": 0.0,
+      "crest": 5.9,
+      "onsetsPerSec": 6.45,
+      "centroidHz": 1484,
+      "highRatio": 0.223,
+      "lowRatio": 0.288,
+      "width": 0.902,
+      "meanPan": 0.507,
+      "panStd": 0.119,
+      "tail": 0.719,
+      "activeFrames": 226,
+      "swing": 0.078,
+      "jitter": 40.8,
+      "novelty": 0.986,
+      "flatness": 0.1303
+     }
     },
     {
      "id": "slip-l2-006",
@@ -2056,7 +4935,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -28.94,
-     "peakDb": -11.11
+     "peakDb": -11.11,
+     "metrics": {
+      "rms": 0.0121,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 6.85,
+      "onsetsPerSec": 6.64,
+      "centroidHz": 1838,
+      "highRatio": 0.297,
+      "lowRatio": 0.177,
+      "width": 0.886,
+      "meanPan": 0.487,
+      "panStd": 0.119,
+      "tail": 0.713,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 41.7,
+      "novelty": 0.857,
+      "flatness": 0.1153
+     }
     },
     {
      "id": "slip-l2-007",
@@ -2070,7 +4968,26 @@
      "bars": 2,
      "section": "insert 8 bars",
      "rmsDb": -27.36,
-     "peakDb": -8.73
+     "peakDb": -8.73,
+     "metrics": {
+      "rms": 0.0223,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 6.9,
+      "onsetsPerSec": 9.86,
+      "centroidHz": 385,
+      "highRatio": 0.006,
+      "lowRatio": 0.203,
+      "width": 0.728,
+      "meanPan": 0.51,
+      "panStd": 0.163,
+      "tail": 0.805,
+      "activeFrames": 226,
+      "swing": 0.0,
+      "jitter": 47.3,
+      "novelty": 1.107,
+      "flatness": 0.0536
+     }
     },
     {
      "id": "slip-l4-001",
@@ -2084,7 +5001,26 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -43.97,
-     "peakDb": -24.26
+     "peakDb": -24.26,
+     "metrics": {
+      "rms": 0.002,
+      "peak": 0.016,
+      "clipped": 0.0,
+      "crest": 8.0,
+      "onsetsPerSec": 8.63,
+      "centroidHz": 2249,
+      "highRatio": 0.371,
+      "lowRatio": 0.22,
+      "width": 0.902,
+      "meanPan": 0.493,
+      "panStd": 0.105,
+      "tail": 0.741,
+      "activeFrames": 453,
+      "swing": 0.066,
+      "jitter": 42.7,
+      "novelty": 0.851,
+      "flatness": 0.1653
+     }
     },
     {
      "id": "slip-l4-002",
@@ -2098,7 +5034,26 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -33.54,
-     "peakDb": -12.06
+     "peakDb": -12.06,
+     "metrics": {
+      "rms": 0.0066,
+      "peak": 0.058,
+      "clipped": 0.0,
+      "crest": 8.77,
+      "onsetsPerSec": 3.79,
+      "centroidHz": 1513,
+      "highRatio": 0.229,
+      "lowRatio": 0.285,
+      "width": 0.902,
+      "meanPan": 0.506,
+      "panStd": 0.114,
+      "tail": 0.748,
+      "activeFrames": 453,
+      "swing": 0.045,
+      "jitter": 43.2,
+      "novelty": 0.954,
+      "flatness": 0.1394
+     }
     },
     {
      "id": "slip-l4-003",
@@ -2112,7 +5067,26 @@
      "bars": 4,
      "section": "insert 8 bars",
      "rmsDb": -29.2,
-     "peakDb": -11.11
+     "peakDb": -11.11,
+     "metrics": {
+      "rms": 0.0113,
+      "peak": 0.083,
+      "clipped": 0.0,
+      "crest": 7.31,
+      "onsetsPerSec": 7.3,
+      "centroidHz": 1681,
+      "highRatio": 0.264,
+      "lowRatio": 0.225,
+      "width": 0.894,
+      "meanPan": 0.496,
+      "panStd": 0.121,
+      "tail": 0.716,
+      "activeFrames": 453,
+      "swing": 0.029,
+      "jitter": 41.2,
+      "novelty": 0.932,
+      "flatness": 0.1228
+     }
     },
     {
      "id": "slip-hit-001",
@@ -2126,7 +5100,26 @@
      "bars": 15.885,
      "section": "insert 8 bars",
      "rmsDb": -31.8,
-     "peakDb": -8.73
+     "peakDb": -8.73,
+     "metrics": {
+      "rms": 0.0106,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 14.53,
+      "onsetsPerSec": 1.34,
+      "centroidHz": 959,
+      "highRatio": 0.119,
+      "lowRatio": 0.207,
+      "width": 0.83,
+      "meanPan": 0.503,
+      "panStd": 0.136,
+      "tail": 0.449,
+      "activeFrames": 1432,
+      "swing": 0.0,
+      "jitter": 48.3,
+      "novelty": 1.042,
+      "flatness": 0.1186
+     }
     }
    ]
   }

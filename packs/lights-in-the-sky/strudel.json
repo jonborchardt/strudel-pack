@@ -96,8 +96,7 @@
   "flute/flute-l2-002.wav",
   "flute/flute-l2-003.wav",
   "flute/flute-l2-004.wav",
-  "flute/flute-l4-001.wav",
-  "flute/flute-hit-001.wav"
+  "flute/flute-l4-001.wav"
  ],
  "lights_in_the_sky_flute_l1": [
   "flute/flute-l1-001.wav",
@@ -119,9 +118,6 @@
  "lights_in_the_sky_flute_l4": [
   "flute/flute-l4-001.wav"
  ],
- "lights_in_the_sky_flute_hit": [
-  "flute/flute-hit-001.wav"
- ],
  "lights_in_the_sky_flute_l1_001": "flute/flute-l1-001.wav",
  "lights_in_the_sky_flute_l1_002": "flute/flute-l1-002.wav",
  "lights_in_the_sky_flute_l1_003": "flute/flute-l1-003.wav",
@@ -136,7 +132,6 @@
  "lights_in_the_sky_flute_l2_003": "flute/flute-l2-003.wav",
  "lights_in_the_sky_flute_l2_004": "flute/flute-l2-004.wav",
  "lights_in_the_sky_flute_l4_001": "flute/flute-l4-001.wav",
- "lights_in_the_sky_flute_hit_001": "flute/flute-hit-001.wav",
  "lights_in_the_sky_piano": [
   "piano/piano-l1-001.wav",
   "piano/piano-l1-002.wav",
@@ -440,7 +435,8 @@
   "voc/voc-ph-029.wav",
   "voc/voc-ph-030.wav",
   "voc/voc-ph-031.wav",
-  "voc/voc-ph-032.wav"
+  "voc/voc-ph-032.wav",
+  "voc/voc-ph-033.wav"
  ],
  "lights_in_the_sky_voc_l1": [
   "voc/voc-l1-001.wav",
@@ -491,7 +487,8 @@
   "voc/voc-ph-029.wav",
   "voc/voc-ph-030.wav",
   "voc/voc-ph-031.wav",
-  "voc/voc-ph-032.wav"
+  "voc/voc-ph-032.wav",
+  "voc/voc-ph-033.wav"
  ],
  "lights_in_the_sky_voc_l1_001": "voc/voc-l1-001.wav",
  "lights_in_the_sky_voc_l1_002": "voc/voc-l1-002.wav",
@@ -535,5 +532,6 @@
  "lights_in_the_sky_voc_ph_029": "voc/voc-ph-029.wav",
  "lights_in_the_sky_voc_ph_030": "voc/voc-ph-030.wav",
  "lights_in_the_sky_voc_ph_031": "voc/voc-ph-031.wav",
- "lights_in_the_sky_voc_ph_032": "voc/voc-ph-032.wav"
+ "lights_in_the_sky_voc_ph_032": "voc/voc-ph-032.wav",
+ "lights_in_the_sky_voc_ph_033": "voc/voc-ph-033.wav"
 }

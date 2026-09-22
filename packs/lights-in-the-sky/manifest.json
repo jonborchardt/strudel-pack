@@ -3,10 +3,11 @@
   "name": "strudle-pack",
   "version": "0.1.0"
  },
- "generatedAt": "2026-09-22T00:24:20+00:00",
+ "generatedAt": "2026-09-22T04:29:48+00:00",
  "song": {
   "id": "lights-in-the-sky",
   "title": "Lights in the Sky",
+  "album": "The Slip",
   "bpm": 55.0,
   "beats_per_bar": 4.0,
   "markers": [
@@ -61,7 +62,7 @@
   "voice": true,
   "whisper_model": "small"
  },
- "bytes": 182976728,
+ "bytes": 176382016,
  "clipCount": 167,
  "stems": [
   {
@@ -87,7 +88,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -49.88,
-     "peakDb": -36.61
+     "peakDb": -36.61,
+     "metrics": {
+      "rms": 0.0023,
+      "peak": 0.007,
+      "clipped": 0.0,
+      "crest": 3.24,
+      "onsetsPerSec": 16.04,
+      "centroidHz": 196,
+      "highRatio": 0.0,
+      "lowRatio": 0.601,
+      "width": 0.499,
+      "meanPan": 0.998,
+      "panStd": 0.004,
+      "tail": 0.507,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.5,
+      "novelty": 0.92,
+      "flatness": 0.0662,
+      "pitchHz": 127.1,
+      "pitchRange": 0.9
+     }
     },
     {
      "id": "lights-amb-l1-002",
@@ -101,7 +123,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -46.28,
-     "peakDb": -31.47
+     "peakDb": -31.47,
+     "metrics": {
+      "rms": 0.0035,
+      "peak": 0.018,
+      "clipped": 0.0,
+      "crest": 5.07,
+      "onsetsPerSec": 12.6,
+      "centroidHz": 173,
+      "highRatio": 0.0,
+      "lowRatio": 0.656,
+      "width": 0.466,
+      "meanPan": 0.512,
+      "panStd": 0.279,
+      "tail": 0.712,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 83.3,
+      "novelty": 0.999,
+      "flatness": 0.0578,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-003",
@@ -115,7 +158,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -41.66,
-     "peakDb": -27.32
+     "peakDb": -27.32,
+     "metrics": {
+      "rms": 0.0061,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 4.48,
+      "onsetsPerSec": 13.06,
+      "centroidHz": 188,
+      "highRatio": 0.0,
+      "lowRatio": 0.545,
+      "width": 0.451,
+      "meanPan": 0.265,
+      "panStd": 0.149,
+      "tail": 0.404,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 81.8,
+      "novelty": 1.291,
+      "flatness": 0.0539,
+      "pitchHz": 137.4,
+      "pitchRange": 16.5
+     }
     },
     {
      "id": "lights-amb-l1-004",
@@ -129,7 +193,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -48.39,
-     "peakDb": -35.6
+     "peakDb": -35.6,
+     "metrics": {
+      "rms": 0.0027,
+      "peak": 0.01,
+      "clipped": 0.0,
+      "crest": 3.58,
+      "onsetsPerSec": 14.21,
+      "centroidHz": 210,
+      "highRatio": 0.0,
+      "lowRatio": 0.563,
+      "width": 0.5,
+      "meanPan": 0.921,
+      "panStd": 0.1,
+      "tail": 0.451,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.7,
+      "novelty": 1.069,
+      "flatness": 0.0644,
+      "pitchHz": 126.0,
+      "pitchRange": 1.2
+     }
     },
     {
      "id": "lights-amb-l1-005",
@@ -143,7 +228,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -48.0,
-     "peakDb": -34.65
+     "peakDb": -34.65,
+     "metrics": {
+      "rms": 0.0028,
+      "peak": 0.01,
+      "clipped": 0.0,
+      "crest": 3.6,
+      "onsetsPerSec": 14.9,
+      "centroidHz": 193,
+      "highRatio": 0.0,
+      "lowRatio": 0.611,
+      "width": 0.499,
+      "meanPan": 0.942,
+      "panStd": 0.088,
+      "tail": 0.558,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.8,
+      "novelty": 0.813,
+      "flatness": 0.06,
+      "pitchHz": 126.9,
+      "pitchRange": 12.1
+     }
     },
     {
      "id": "lights-amb-l1-006",
@@ -157,7 +263,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -44.02,
-     "peakDb": -27.91
+     "peakDb": -27.91,
+     "metrics": {
+      "rms": 0.0046,
+      "peak": 0.023,
+      "clipped": 0.0,
+      "crest": 4.91,
+      "onsetsPerSec": 12.37,
+      "centroidHz": 189,
+      "highRatio": 0.001,
+      "lowRatio": 0.59,
+      "width": 0.465,
+      "meanPan": 0.459,
+      "panStd": 0.255,
+      "tail": 0.721,
+      "activeFrames": 186,
+      "swing": 0.023,
+      "jitter": 76.2,
+      "novelty": 1.113,
+      "flatness": 0.0802,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-007",
@@ -171,7 +298,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -41.37,
-     "peakDb": -27.24
+     "peakDb": -27.24,
+     "metrics": {
+      "rms": 0.0063,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 4.2,
+      "onsetsPerSec": 11.46,
+      "centroidHz": 164,
+      "highRatio": 0.0,
+      "lowRatio": 0.56,
+      "width": 0.448,
+      "meanPan": 0.322,
+      "panStd": 0.212,
+      "tail": 0.28,
+      "activeFrames": 186,
+      "swing": 0.002,
+      "jitter": 75.1,
+      "novelty": 1.351,
+      "flatness": 0.0483,
+      "pitchHz": 134.0,
+      "pitchRange": 1.1
+     }
     },
     {
      "id": "lights-amb-l1-008",
@@ -185,7 +333,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -48.94,
-     "peakDb": -34.27
+     "peakDb": -34.27,
+     "metrics": {
+      "rms": 0.0025,
+      "peak": 0.01,
+      "clipped": 0.0,
+      "crest": 4.06,
+      "onsetsPerSec": 12.6,
+      "centroidHz": 215,
+      "highRatio": 0.0,
+      "lowRatio": 0.595,
+      "width": 0.496,
+      "meanPan": 0.969,
+      "panStd": 0.05,
+      "tail": 0.218,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.1,
+      "novelty": 0.876,
+      "flatness": 0.0696,
+      "pitchHz": 126.9,
+      "pitchRange": 0.9
+     }
     },
     {
      "id": "lights-amb-l1-009",
@@ -199,7 +368,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -48.45,
-     "peakDb": -31.47
+     "peakDb": -31.47,
+     "metrics": {
+      "rms": 0.0028,
+      "peak": 0.014,
+      "clipped": 0.0,
+      "crest": 5.06,
+      "onsetsPerSec": 9.4,
+      "centroidHz": 165,
+      "highRatio": 0.0,
+      "lowRatio": 0.686,
+      "width": 0.452,
+      "meanPan": 0.194,
+      "panStd": 0.179,
+      "tail": 0.874,
+      "activeFrames": 186,
+      "swing": 0.029,
+      "jitter": 87.5,
+      "novelty": 1.016,
+      "flatness": 0.0749,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-010",
@@ -213,7 +403,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -42.43,
-     "peakDb": -27.28
+     "peakDb": -27.28,
+     "metrics": {
+      "rms": 0.0056,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 4.82,
+      "onsetsPerSec": 12.15,
+      "centroidHz": 193,
+      "highRatio": 0.0,
+      "lowRatio": 0.525,
+      "width": 0.456,
+      "meanPan": 0.122,
+      "panStd": 0.045,
+      "tail": 0.362,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.2,
+      "novelty": 1.416,
+      "flatness": 0.0589,
+      "pitchHz": 137.8,
+      "pitchRange": 16.7
+     }
     },
     {
      "id": "lights-amb-l1-011",
@@ -227,7 +438,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -52.73,
-     "peakDb": -36.36
+     "peakDb": -36.36,
+     "metrics": {
+      "rms": 0.0017,
+      "peak": 0.007,
+      "clipped": 0.0,
+      "crest": 4.42,
+      "onsetsPerSec": 6.87,
+      "centroidHz": 327,
+      "highRatio": 0.001,
+      "lowRatio": 0.406,
+      "width": 0.478,
+      "meanPan": 0.785,
+      "panStd": 0.237,
+      "tail": 0.43,
+      "activeFrames": 186,
+      "swing": 0.03,
+      "jitter": 73.7,
+      "novelty": 1.098,
+      "flatness": 0.0754,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-012",
@@ -241,7 +473,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -51.85,
-     "peakDb": -37.76
+     "peakDb": -37.76,
+     "metrics": {
+      "rms": 0.0018,
+      "peak": 0.009,
+      "clipped": 0.0,
+      "crest": 4.71,
+      "onsetsPerSec": 10.31,
+      "centroidHz": 320,
+      "highRatio": 0.001,
+      "lowRatio": 0.366,
+      "width": 0.479,
+      "meanPan": 0.856,
+      "panStd": 0.171,
+      "tail": 0.614,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 78.0,
+      "novelty": 1.019,
+      "flatness": 0.0675,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-013",
@@ -255,7 +508,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -45.13,
-     "peakDb": -27.86
+     "peakDb": -27.86,
+     "metrics": {
+      "rms": 0.0041,
+      "peak": 0.025,
+      "clipped": 0.0,
+      "crest": 6.06,
+      "onsetsPerSec": 9.17,
+      "centroidHz": 215,
+      "highRatio": 0.001,
+      "lowRatio": 0.549,
+      "width": 0.455,
+      "meanPan": 0.299,
+      "panStd": 0.211,
+      "tail": 0.788,
+      "activeFrames": 186,
+      "swing": 0.04,
+      "jitter": 76.2,
+      "novelty": 1.098,
+      "flatness": 0.0833,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l1-014",
@@ -269,7 +543,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -42.19,
-     "peakDb": -27.26
+     "peakDb": -27.26,
+     "metrics": {
+      "rms": 0.0058,
+      "peak": 0.026,
+      "clipped": 0.0,
+      "crest": 4.59,
+      "onsetsPerSec": 10.08,
+      "centroidHz": 177,
+      "highRatio": 0.0,
+      "lowRatio": 0.523,
+      "width": 0.45,
+      "meanPan": 0.182,
+      "panStd": 0.121,
+      "tail": 0.153,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 83.6,
+      "novelty": 1.391,
+      "flatness": 0.05,
+      "pitchHz": 137.0,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "lights-amb-l1-015",
@@ -283,7 +578,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -48.66,
-     "peakDb": -32.61
+     "peakDb": -32.61,
+     "metrics": {
+      "rms": 0.0026,
+      "peak": 0.012,
+      "clipped": 0.0,
+      "crest": 4.6,
+      "onsetsPerSec": 10.31,
+      "centroidHz": 352,
+      "highRatio": 0.001,
+      "lowRatio": 0.429,
+      "width": 0.494,
+      "meanPan": 0.971,
+      "panStd": 0.067,
+      "tail": 0.694,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 82.3,
+      "novelty": 1.078,
+      "flatness": 0.0593,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l2-001",
@@ -297,7 +613,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -47.72,
-     "peakDb": -31.47
+     "peakDb": -31.47,
+     "metrics": {
+      "rms": 0.003,
+      "peak": 0.018,
+      "clipped": 0.0,
+      "crest": 6.04,
+      "onsetsPerSec": 5.39,
+      "centroidHz": 180,
+      "highRatio": 0.0,
+      "lowRatio": 0.638,
+      "width": 0.476,
+      "meanPan": 0.66,
+      "panStd": 0.323,
+      "tail": 0.641,
+      "activeFrames": 374,
+      "swing": 0.011,
+      "jitter": 79.1,
+      "novelty": 0.918,
+      "flatness": 0.062,
+      "pitchHz": 126.4,
+      "pitchRange": 12.2
+     }
     },
     {
      "id": "lights-amb-l2-002",
@@ -311,7 +648,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -43.83,
-     "peakDb": -27.32
+     "peakDb": -27.32,
+     "metrics": {
+      "rms": 0.0047,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 5.81,
+      "onsetsPerSec": 7.68,
+      "centroidHz": 191,
+      "highRatio": 0.0,
+      "lowRatio": 0.548,
+      "width": 0.459,
+      "meanPan": 0.38,
+      "panStd": 0.287,
+      "tail": 0.417,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 83.9,
+      "novelty": 1.069,
+      "flatness": 0.0591,
+      "pitchHz": 127.5,
+      "pitchRange": 13.4
+     }
     },
     {
      "id": "lights-amb-l2-003",
@@ -325,7 +683,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -45.57,
-     "peakDb": -27.91
+     "peakDb": -27.91,
+     "metrics": {
+      "rms": 0.0038,
+      "peak": 0.023,
+      "clipped": 0.0,
+      "crest": 5.91,
+      "onsetsPerSec": 9.62,
+      "centroidHz": 190,
+      "highRatio": 0.0,
+      "lowRatio": 0.594,
+      "width": 0.475,
+      "meanPan": 0.597,
+      "panStd": 0.312,
+      "tail": 0.665,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 79.8,
+      "novelty": 0.955,
+      "flatness": 0.0701,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l2-004",
@@ -339,7 +718,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -43.68,
-     "peakDb": -27.24
+     "peakDb": -27.24,
+     "metrics": {
+      "rms": 0.0048,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 5.51,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 171,
+      "highRatio": 0.0,
+      "lowRatio": 0.565,
+      "width": 0.455,
+      "meanPan": 0.419,
+      "panStd": 0.303,
+      "tail": 0.265,
+      "activeFrames": 374,
+      "swing": 0.002,
+      "jitter": 73.6,
+      "novelty": 1.061,
+      "flatness": 0.059,
+      "pitchHz": 132.2,
+      "pitchRange": 1.4
+     }
     },
     {
      "id": "lights-amb-l2-005",
@@ -353,7 +753,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -45.06,
-     "peakDb": -27.28
+     "peakDb": -27.28,
+     "metrics": {
+      "rms": 0.0041,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 6.53,
+      "onsetsPerSec": 6.3,
+      "centroidHz": 204,
+      "highRatio": 0.0,
+      "lowRatio": 0.514,
+      "width": 0.458,
+      "meanPan": 0.179,
+      "panStd": 0.202,
+      "tail": 0.376,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 78.5,
+      "novelty": 1.069,
+      "flatness": 0.0673,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l2-006",
@@ -367,7 +788,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -47.3,
-     "peakDb": -27.86
+     "peakDb": -27.86,
+     "metrics": {
+      "rms": 0.0032,
+      "peak": 0.025,
+      "clipped": 0.0,
+      "crest": 7.81,
+      "onsetsPerSec": 2.52,
+      "centroidHz": 233,
+      "highRatio": 0.001,
+      "lowRatio": 0.515,
+      "width": 0.459,
+      "meanPan": 0.397,
+      "panStd": 0.294,
+      "tail": 0.742,
+      "activeFrames": 374,
+      "swing": 0.087,
+      "jitter": 77.3,
+      "novelty": 0.971,
+      "flatness": 0.0754,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l2-007",
@@ -381,7 +823,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -44.32,
-     "peakDb": -27.26
+     "peakDb": -27.26,
+     "metrics": {
+      "rms": 0.0045,
+      "peak": 0.026,
+      "clipped": 0.0,
+      "crest": 5.9,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 207,
+      "highRatio": 0.0,
+      "lowRatio": 0.506,
+      "width": 0.458,
+      "meanPan": 0.327,
+      "panStd": 0.326,
+      "tail": 0.31,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 81.5,
+      "novelty": 1.284,
+      "flatness": 0.0547,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "lights-amb-l4-001",
@@ -395,7 +858,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -44.62,
-     "peakDb": -27.32
+     "peakDb": -27.32,
+     "metrics": {
+      "rms": 0.0043,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 6.39,
+      "onsetsPerSec": 6.99,
+      "centroidHz": 191,
+      "highRatio": 0.0,
+      "lowRatio": 0.565,
+      "width": 0.466,
+      "meanPan": 0.467,
+      "panStd": 0.315,
+      "tail": 0.534,
+      "activeFrames": 750,
+      "swing": 0.011,
+      "jitter": 84.4,
+      "novelty": 1.025,
+      "flatness": 0.0646,
+      "pitchHz": 126.7,
+      "pitchRange": 13.3
+     }
     },
     {
      "id": "lights-amb-l4-002",
@@ -409,7 +893,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -45.86,
-     "peakDb": -27.24
+     "peakDb": -27.24,
+     "metrics": {
+      "rms": 0.0038,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 7.09,
+      "onsetsPerSec": 4.53,
+      "centroidHz": 173,
+      "highRatio": 0.0,
+      "lowRatio": 0.581,
+      "width": 0.456,
+      "meanPan": 0.409,
+      "panStd": 0.315,
+      "tail": 0.363,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 78.3,
+      "novelty": 1.022,
+      "flatness": 0.0718,
+      "pitchHz": 127.8,
+      "pitchRange": 11.7
+     }
     },
     {
      "id": "lights-amb-l4-003",
@@ -423,13 +928,34 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -46.04,
-     "peakDb": -27.28
+     "peakDb": -27.28,
+     "metrics": {
+      "rms": 0.0037,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 7.31,
+      "onsetsPerSec": 6.19,
+      "centroidHz": 215,
+      "highRatio": 0.0,
+      "lowRatio": 0.514,
+      "width": 0.459,
+      "meanPan": 0.26,
+      "panStd": 0.263,
+      "tail": 0.555,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 81.0,
+      "novelty": 1.015,
+      "flatness": 0.0714,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     }
    ]
   },
   {
    "name": "flute",
-   "role": "other",
+   "role": "winds",
    "sourceFile": "LITS Flute.wav",
    "sha256": "fc1f882ba1391d8dc5ff0555530f3cdb4b2d963a7b32f57dad9695fc98efd5cf",
    "seconds": 231.273,
@@ -450,7 +976,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -36.89,
-     "peakDb": -31.57
+     "peakDb": -31.57,
+     "metrics": {
+      "rms": 0.0143,
+      "peak": 0.026,
+      "clipped": 0.0,
+      "crest": 1.84,
+      "onsetsPerSec": 5.27,
+      "centroidHz": 383,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.003,
+      "tail": 0.534,
+      "activeFrames": 186,
+      "swing": 0.048,
+      "jitter": 77.5,
+      "novelty": 1.011,
+      "flatness": 0.0182
+     }
     },
     {
      "id": "flute-l1-002",
@@ -464,7 +1009,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -40.27,
-     "peakDb": -30.4
+     "peakDb": -30.4,
+     "metrics": {
+      "rms": 0.0097,
+      "peak": 0.03,
+      "clipped": 0.0,
+      "crest": 3.11,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 539,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.346,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.645,
+      "flatness": 0.0274
+     }
     },
     {
      "id": "flute-l1-003",
@@ -478,7 +1042,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -40.47,
-     "peakDb": -32.98
+     "peakDb": -32.98,
+     "metrics": {
+      "rms": 0.0095,
+      "peak": 0.022,
+      "clipped": 0.0,
+      "crest": 2.36,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 547,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.436,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.616,
+      "flatness": 0.0278
+     }
     },
     {
      "id": "flute-l1-004",
@@ -492,7 +1075,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -38.71,
-     "peakDb": -29.63
+     "peakDb": -29.63,
+     "metrics": {
+      "rms": 0.0116,
+      "peak": 0.033,
+      "clipped": 0.0,
+      "crest": 2.83,
+      "onsetsPerSec": 1.83,
+      "centroidHz": 511,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.421,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 91.5,
+      "novelty": 0.564,
+      "flatness": 0.0207
+     }
     },
     {
      "id": "flute-l1-005",
@@ -506,7 +1108,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -36.83,
-     "peakDb": -28.92
+     "peakDb": -28.92,
+     "metrics": {
+      "rms": 0.0144,
+      "peak": 0.036,
+      "clipped": 0.0,
+      "crest": 2.48,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 384,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.502,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 1.029,
+      "flatness": 0.0175
+     }
     },
     {
      "id": "flute-l1-006",
@@ -520,7 +1141,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -40.27,
-     "peakDb": -30.39
+     "peakDb": -30.39,
+     "metrics": {
+      "rms": 0.0097,
+      "peak": 0.03,
+      "clipped": 0.0,
+      "crest": 3.11,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 539,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.346,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.646,
+      "flatness": 0.0273
+     }
     },
     {
      "id": "flute-l1-007",
@@ -534,7 +1174,26 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -40.47,
-     "peakDb": -33.0
+     "peakDb": -33.0,
+     "metrics": {
+      "rms": 0.0095,
+      "peak": 0.022,
+      "clipped": 0.0,
+      "crest": 2.36,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 547,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.438,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.618,
+      "flatness": 0.0278
+     }
     },
     {
      "id": "flute-l1-008",
@@ -548,7 +1207,26 @@
      "bars": 1,
      "section": "End",
      "rmsDb": -38.8,
-     "peakDb": -29.63
+     "peakDb": -29.63,
+     "metrics": {
+      "rms": 0.0115,
+      "peak": 0.033,
+      "clipped": 0.0,
+      "crest": 2.86,
+      "onsetsPerSec": 2.06,
+      "centroidHz": 511,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.351,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 94.8,
+      "novelty": 0.56,
+      "flatness": 0.0208
+     }
     },
     {
      "id": "flute-l1-009",
@@ -562,7 +1240,26 @@
      "bars": 1,
      "section": "End",
      "rmsDb": -47.96,
-     "peakDb": -35.27
+     "peakDb": -35.27,
+     "metrics": {
+      "rms": 0.004,
+      "peak": 0.017,
+      "clipped": 0.0,
+      "crest": 4.3,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 378,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.001,
+      "tail": 0.021,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.114,
+      "flatness": 0.0604
+     }
     },
     {
      "id": "flute-l2-001",
@@ -576,7 +1273,26 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -38.26,
-     "peakDb": -30.4
+     "peakDb": -30.4,
+     "metrics": {
+      "rms": 0.0122,
+      "peak": 0.03,
+      "clipped": 0.0,
+      "crest": 2.46,
+      "onsetsPerSec": 5.73,
+      "centroidHz": 431,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.003,
+      "tail": 0.469,
+      "activeFrames": 374,
+      "swing": 0.044,
+      "jitter": 81.7,
+      "novelty": 0.878,
+      "flatness": 0.0227
+     }
     },
     {
      "id": "flute-l2-002",
@@ -590,7 +1306,26 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -39.5,
-     "peakDb": -29.63
+     "peakDb": -29.63,
+     "metrics": {
+      "rms": 0.0106,
+      "peak": 0.033,
+      "clipped": 0.0,
+      "crest": 3.1,
+      "onsetsPerSec": 0.8,
+      "centroidHz": 526,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.427,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 97.5,
+      "novelty": 0.738,
+      "flatness": 0.0242
+     }
     },
     {
      "id": "flute-l2-003",
@@ -604,7 +1339,26 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -38.22,
-     "peakDb": -28.92
+     "peakDb": -28.92,
+     "metrics": {
+      "rms": 0.0123,
+      "peak": 0.036,
+      "clipped": 0.0,
+      "crest": 2.91,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 432,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.45,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.884,
+      "flatness": 0.0224
+     }
     },
     {
      "id": "flute-l2-004",
@@ -618,7 +1372,26 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -39.56,
-     "peakDb": -29.63
+     "peakDb": -29.63,
+     "metrics": {
+      "rms": 0.0105,
+      "peak": 0.033,
+      "clipped": 0.0,
+      "crest": 3.12,
+      "onsetsPerSec": 0.8,
+      "centroidHz": 526,
+      "highRatio": 0.0,
+      "lowRatio": 0.001,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.386,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 97.5,
+      "novelty": 0.737,
+      "flatness": 0.0243
+     }
     },
     {
      "id": "flute-l4-001",
@@ -632,21 +1405,26 @@
      "bars": 4,
      "section": "Chorus 2",
      "rmsDb": -38.81,
-     "peakDb": -28.92
-    },
-    {
-     "id": "flute-hit-001",
-     "sound": "lights_in_the_sky_flute_hit_001",
-     "kind": "hit",
-     "file": "flute/flute-hit-001.wav",
-     "startSeconds": 183.25,
-     "endSeconds": 221.734989,
-     "seconds": 38.484989,
-     "startBar": 43,
-     "bars": 8.819,
-     "section": "Chorus 2",
-     "rmsDb": -39.19,
-     "peakDb": -28.92
+     "peakDb": -28.92,
+     "metrics": {
+      "rms": 0.0115,
+      "peak": 0.036,
+      "clipped": 0.0,
+      "crest": 3.12,
+      "onsetsPerSec": 0.46,
+      "centroidHz": 472,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.0,
+      "meanPan": 0.503,
+      "panStd": 0.0,
+      "tail": 0.44,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 91.8,
+      "novelty": 0.821,
+      "flatness": 0.0233
+     }
     }
    ]
   },
@@ -673,7 +1451,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -30.15,
-     "peakDb": -15.37
+     "peakDb": -15.37,
+     "metrics": {
+      "rms": 0.0306,
+      "peak": 0.166,
+      "clipped": 0.0,
+      "crest": 5.42,
+      "onsetsPerSec": 7.79,
+      "centroidHz": 287,
+      "highRatio": 0.0,
+      "lowRatio": 0.05,
+      "width": 0.03,
+      "meanPan": 0.548,
+      "panStd": 0.04,
+      "tail": 0.141,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 73.7,
+      "novelty": 0.076,
+      "flatness": 0.0049,
+      "pitchHz": 65.2,
+      "pitchRange": 17.4
+     }
     },
     {
      "id": "piano-l1-002",
@@ -687,7 +1486,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -28.89,
-     "peakDb": -11.27
+     "peakDb": -11.27,
+     "metrics": {
+      "rms": 0.0356,
+      "peak": 0.267,
+      "clipped": 0.0,
+      "crest": 7.48,
+      "onsetsPerSec": 5.96,
+      "centroidHz": 365,
+      "highRatio": 0.0,
+      "lowRatio": 0.006,
+      "width": 0.017,
+      "meanPan": 0.508,
+      "panStd": 0.026,
+      "tail": 0.309,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.5,
+      "novelty": 0.199,
+      "flatness": 0.0043,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-003",
@@ -701,7 +1521,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -30.32,
-     "peakDb": -15.8
+     "peakDb": -15.8,
+     "metrics": {
+      "rms": 0.0302,
+      "peak": 0.159,
+      "clipped": 0.0,
+      "crest": 5.26,
+      "onsetsPerSec": 6.65,
+      "centroidHz": 253,
+      "highRatio": 0.0,
+      "lowRatio": 0.217,
+      "width": 0.014,
+      "meanPan": 0.526,
+      "panStd": 0.033,
+      "tail": 0.2,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 80.7,
+      "novelty": 0.399,
+      "flatness": 0.0048,
+      "pitchHz": 54.4,
+      "pitchRange": 0.1
+     }
     },
     {
      "id": "piano-l1-004",
@@ -715,7 +1556,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -30.14,
-     "peakDb": -12.91
+     "peakDb": -12.91,
+     "metrics": {
+      "rms": 0.0308,
+      "peak": 0.21,
+      "clipped": 0.0,
+      "crest": 6.82,
+      "onsetsPerSec": 5.73,
+      "centroidHz": 306,
+      "highRatio": 0.0,
+      "lowRatio": 0.077,
+      "width": 0.021,
+      "meanPan": 0.523,
+      "panStd": 0.053,
+      "tail": 0.268,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.216,
+      "flatness": 0.0053,
+      "pitchHz": 57.8,
+      "pitchRange": 3.6
+     }
     },
     {
      "id": "piano-l1-005",
@@ -729,7 +1591,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -27.44,
-     "peakDb": -10.12
+     "peakDb": -10.12,
+     "metrics": {
+      "rms": 0.0419,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 7.41,
+      "onsetsPerSec": 6.87,
+      "centroidHz": 311,
+      "highRatio": 0.0,
+      "lowRatio": 0.026,
+      "width": 0.026,
+      "meanPan": 0.519,
+      "panStd": 0.034,
+      "tail": 0.254,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 75.3,
+      "novelty": 0.158,
+      "flatness": 0.0042,
+      "pitchHz": 175.0,
+      "pitchRange": 0.1
+     }
     },
     {
      "id": "piano-l1-006",
@@ -743,7 +1626,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -27.11,
-     "peakDb": -9.71
+     "peakDb": -9.71,
+     "metrics": {
+      "rms": 0.0437,
+      "peak": 0.318,
+      "clipped": 0.0,
+      "crest": 7.26,
+      "onsetsPerSec": 5.5,
+      "centroidHz": 395,
+      "highRatio": 0.0,
+      "lowRatio": 0.004,
+      "width": 0.017,
+      "meanPan": 0.508,
+      "panStd": 0.022,
+      "tail": 0.185,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.4,
+      "novelty": 0.104,
+      "flatness": 0.0035,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-007",
@@ -757,7 +1661,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -28.66,
-     "peakDb": -12.95
+     "peakDb": -12.95,
+     "metrics": {
+      "rms": 0.0366,
+      "peak": 0.219,
+      "clipped": 0.0,
+      "crest": 5.98,
+      "onsetsPerSec": 5.96,
+      "centroidHz": 270,
+      "highRatio": 0.0,
+      "lowRatio": 0.174,
+      "width": 0.016,
+      "meanPan": 0.527,
+      "panStd": 0.036,
+      "tail": 0.175,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 76.8,
+      "novelty": 0.203,
+      "flatness": 0.004,
+      "pitchHz": 54.5,
+      "pitchRange": 19.4
+     }
     },
     {
      "id": "piano-l1-008",
@@ -771,7 +1696,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -27.57,
-     "peakDb": -10.14
+     "peakDb": -10.14,
+     "metrics": {
+      "rms": 0.0414,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 7.48,
+      "onsetsPerSec": 6.19,
+      "centroidHz": 346,
+      "highRatio": 0.0,
+      "lowRatio": 0.061,
+      "width": 0.02,
+      "meanPan": 0.511,
+      "panStd": 0.047,
+      "tail": 0.3,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 75.8,
+      "novelty": 0.09,
+      "flatness": 0.0043,
+      "pitchHz": 57.8,
+      "pitchRange": 0.0
+     }
     },
     {
      "id": "piano-l1-009",
@@ -785,7 +1731,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -26.38,
-     "peakDb": -9.95
+     "peakDb": -9.95,
+     "metrics": {
+      "rms": 0.0474,
+      "peak": 0.312,
+      "clipped": 0.0,
+      "crest": 6.59,
+      "onsetsPerSec": 7.33,
+      "centroidHz": 308,
+      "highRatio": 0.0,
+      "lowRatio": 0.027,
+      "width": 0.024,
+      "meanPan": 0.517,
+      "panStd": 0.035,
+      "tail": 0.103,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 83.4,
+      "novelty": 0.182,
+      "flatness": 0.0036,
+      "pitchHz": 175.0,
+      "pitchRange": 0.2
+     }
     },
     {
      "id": "piano-l1-010",
@@ -799,7 +1766,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -26.91,
-     "peakDb": -10.42
+     "peakDb": -10.42,
+     "metrics": {
+      "rms": 0.0448,
+      "peak": 0.288,
+      "clipped": 0.0,
+      "crest": 6.44,
+      "onsetsPerSec": 7.33,
+      "centroidHz": 368,
+      "highRatio": 0.0,
+      "lowRatio": 0.004,
+      "width": 0.016,
+      "meanPan": 0.501,
+      "panStd": 0.027,
+      "tail": 0.251,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 74.8,
+      "novelty": 0.227,
+      "flatness": 0.0036,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-011",
@@ -813,7 +1801,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -26.76,
-     "peakDb": -11.42
+     "peakDb": -11.42,
+     "metrics": {
+      "rms": 0.0456,
+      "peak": 0.257,
+      "clipped": 0.0,
+      "crest": 5.64,
+      "onsetsPerSec": 5.96,
+      "centroidHz": 271,
+      "highRatio": 0.0,
+      "lowRatio": 0.213,
+      "width": 0.014,
+      "meanPan": 0.526,
+      "panStd": 0.033,
+      "tail": 0.188,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 74.0,
+      "novelty": 0.22,
+      "flatness": 0.0034,
+      "pitchHz": 54.5,
+      "pitchRange": 0.1
+     }
     },
     {
      "id": "piano-l1-012",
@@ -827,7 +1836,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -25.87,
-     "peakDb": -9.09
+     "peakDb": -9.09,
+     "metrics": {
+      "rms": 0.0504,
+      "peak": 0.331,
+      "clipped": 0.0,
+      "crest": 6.58,
+      "onsetsPerSec": 4.35,
+      "centroidHz": 351,
+      "highRatio": 0.0,
+      "lowRatio": 0.066,
+      "width": 0.02,
+      "meanPan": 0.518,
+      "panStd": 0.046,
+      "tail": 0.247,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 76.2,
+      "novelty": 0.116,
+      "flatness": 0.0037,
+      "pitchHz": 57.8,
+      "pitchRange": 0.0
+     }
     },
     {
      "id": "piano-l1-013",
@@ -841,7 +1871,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -26.19,
-     "peakDb": -10.36
+     "peakDb": -10.36,
+     "metrics": {
+      "rms": 0.0484,
+      "peak": 0.303,
+      "clipped": 0.0,
+      "crest": 6.26,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 308,
+      "highRatio": 0.0,
+      "lowRatio": 0.033,
+      "width": 0.025,
+      "meanPan": 0.52,
+      "panStd": 0.035,
+      "tail": 0.123,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.4,
+      "novelty": 0.256,
+      "flatness": 0.0036,
+      "pitchHz": 175.0,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l1-014",
@@ -855,7 +1906,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -26.92,
-     "peakDb": -9.9
+     "peakDb": -9.9,
+     "metrics": {
+      "rms": 0.0447,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 6.94,
+      "onsetsPerSec": 6.42,
+      "centroidHz": 385,
+      "highRatio": 0.0,
+      "lowRatio": 0.004,
+      "width": 0.017,
+      "meanPan": 0.501,
+      "panStd": 0.025,
+      "tail": 0.157,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 78.3,
+      "novelty": 0.34,
+      "flatness": 0.0037,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-015",
@@ -869,7 +1941,28 @@
      "bars": 1,
      "section": "Verse 1",
      "rmsDb": -24.95,
-     "peakDb": -11.04
+     "peakDb": -11.04,
+     "metrics": {
+      "rms": 0.0561,
+      "peak": 0.268,
+      "clipped": 0.0,
+      "crest": 4.78,
+      "onsetsPerSec": 6.19,
+      "centroidHz": 274,
+      "highRatio": 0.0,
+      "lowRatio": 0.138,
+      "width": 0.014,
+      "meanPan": 0.526,
+      "panStd": 0.038,
+      "tail": 0.216,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 76.5,
+      "novelty": 0.129,
+      "flatness": 0.0032,
+      "pitchHz": 54.6,
+      "pitchRange": 8.1
+     }
     },
     {
      "id": "piano-l1-016",
@@ -883,7 +1976,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -22.26,
-     "peakDb": -4.29
+     "peakDb": -4.29,
+     "metrics": {
+      "rms": 0.0763,
+      "peak": 0.566,
+      "clipped": 0.0,
+      "crest": 7.41,
+      "onsetsPerSec": 7.33,
+      "centroidHz": 331,
+      "highRatio": 0.0,
+      "lowRatio": 0.025,
+      "width": 0.02,
+      "meanPan": 0.527,
+      "panStd": 0.032,
+      "tail": 0.242,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 83.6,
+      "novelty": 0.141,
+      "flatness": 0.0028,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-017",
@@ -897,7 +2011,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -25.78,
-     "peakDb": -8.88
+     "peakDb": -8.88,
+     "metrics": {
+      "rms": 0.0508,
+      "peak": 0.355,
+      "clipped": 0.0,
+      "crest": 6.99,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 344,
+      "highRatio": 0.0,
+      "lowRatio": 0.047,
+      "width": 0.023,
+      "meanPan": 0.502,
+      "panStd": 0.057,
+      "tail": 0.042,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 75.3,
+      "novelty": 0.334,
+      "flatness": 0.0034,
+      "pitchHz": 86.7,
+      "pitchRange": 20.5
+     }
     },
     {
      "id": "piano-l1-018",
@@ -911,7 +2046,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -25.44,
-     "peakDb": -9.66
+     "peakDb": -9.66,
+     "metrics": {
+      "rms": 0.0529,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 5.86,
+      "onsetsPerSec": 5.73,
+      "centroidHz": 359,
+      "highRatio": 0.0,
+      "lowRatio": 0.033,
+      "width": 0.021,
+      "meanPan": 0.529,
+      "panStd": 0.052,
+      "tail": 0.335,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 75.0,
+      "novelty": 0.76,
+      "flatness": 0.0034,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-019",
@@ -925,7 +2081,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -25.73,
-     "peakDb": -7.87
+     "peakDb": -7.87,
+     "metrics": {
+      "rms": 0.0511,
+      "peak": 0.382,
+      "clipped": 0.0,
+      "crest": 7.49,
+      "onsetsPerSec": 2.29,
+      "centroidHz": 372,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.024,
+      "meanPan": 0.588,
+      "panStd": 0.038,
+      "tail": 0.173,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 31.8,
+      "novelty": 0.478,
+      "flatness": 0.0035,
+      "pitchHz": 51.7,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "piano-l1-020",
@@ -939,7 +2116,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -23.97,
-     "peakDb": -7.07
+     "peakDb": -7.07,
+     "metrics": {
+      "rms": 0.0627,
+      "peak": 0.424,
+      "clipped": 0.0,
+      "crest": 6.76,
+      "onsetsPerSec": 2.29,
+      "centroidHz": 390,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.02,
+      "meanPan": 0.547,
+      "panStd": 0.041,
+      "tail": 0.139,
+      "activeFrames": 186,
+      "swing": 0.245,
+      "jitter": 54.0,
+      "novelty": 0.119,
+      "flatness": 0.0036,
+      "pitchHz": 97.1,
+      "pitchRange": 10.6
+     }
     },
     {
      "id": "piano-l1-021",
@@ -953,7 +2151,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -25.81,
-     "peakDb": -8.11
+     "peakDb": -8.11,
+     "metrics": {
+      "rms": 0.0507,
+      "peak": 0.378,
+      "clipped": 0.0,
+      "crest": 7.45,
+      "onsetsPerSec": 1.6,
+      "centroidHz": 395,
+      "highRatio": 0.0,
+      "lowRatio": 0.018,
+      "width": 0.021,
+      "meanPan": 0.506,
+      "panStd": 0.07,
+      "tail": 0.027,
+      "activeFrames": 186,
+      "swing": 0.185,
+      "jitter": 28.0,
+      "novelty": 0.493,
+      "flatness": 0.0044,
+      "pitchHz": 86.6,
+      "pitchRange": 23.0
+     }
     },
     {
      "id": "piano-l1-022",
@@ -967,7 +2186,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -25.19,
-     "peakDb": -9.11
+     "peakDb": -9.11,
+     "metrics": {
+      "rms": 0.0544,
+      "peak": 0.318,
+      "clipped": 0.0,
+      "crest": 5.84,
+      "onsetsPerSec": 6.42,
+      "centroidHz": 374,
+      "highRatio": 0.0,
+      "lowRatio": 0.009,
+      "width": 0.023,
+      "meanPan": 0.568,
+      "panStd": 0.054,
+      "tail": 0.364,
+      "activeFrames": 186,
+      "swing": 0.007,
+      "jitter": 76.8,
+      "novelty": 0.183,
+      "flatness": 0.0038,
+      "pitchHz": 163.9,
+      "pitchRange": 24.0
+     }
     },
     {
      "id": "piano-l1-023",
@@ -981,7 +2221,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -24.5,
-     "peakDb": -6.05
+     "peakDb": -6.05,
+     "metrics": {
+      "rms": 0.0589,
+      "peak": 0.453,
+      "clipped": 0.0,
+      "crest": 7.69,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 337,
+      "highRatio": 0.0,
+      "lowRatio": 0.018,
+      "width": 0.022,
+      "meanPan": 0.567,
+      "panStd": 0.051,
+      "tail": 0.104,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.4,
+      "novelty": 1.125,
+      "flatness": 0.0037,
+      "pitchHz": 105.8,
+      "pitchRange": 21.1
+     }
     },
     {
      "id": "piano-l1-024",
@@ -995,7 +2256,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -25.96,
-     "peakDb": -8.48
+     "peakDb": -8.48,
+     "metrics": {
+      "rms": 0.0498,
+      "peak": 0.359,
+      "clipped": 0.0,
+      "crest": 7.21,
+      "onsetsPerSec": 5.96,
+      "centroidHz": 365,
+      "highRatio": 0.0,
+      "lowRatio": 0.007,
+      "width": 0.019,
+      "meanPan": 0.552,
+      "panStd": 0.037,
+      "tail": 0.078,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.7,
+      "novelty": 0.168,
+      "flatness": 0.0036,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-025",
@@ -1009,7 +2291,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.93,
-     "peakDb": -12.03
+     "peakDb": -12.03,
+     "metrics": {
+      "rms": 0.0396,
+      "peak": 0.249,
+      "clipped": 0.0,
+      "crest": 6.3,
+      "onsetsPerSec": 6.65,
+      "centroidHz": 286,
+      "highRatio": 0.0,
+      "lowRatio": 0.027,
+      "width": 0.026,
+      "meanPan": 0.551,
+      "panStd": 0.049,
+      "tail": 0.142,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.27,
+      "flatness": 0.0045,
+      "pitchHz": 176.4,
+      "pitchRange": 17.8
+     }
     },
     {
      "id": "piano-l1-026",
@@ -1023,7 +2326,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.88,
-     "peakDb": -11.76
+     "peakDb": -11.76,
+     "metrics": {
+      "rms": 0.04,
+      "peak": 0.249,
+      "clipped": 0.0,
+      "crest": 6.23,
+      "onsetsPerSec": 8.02,
+      "centroidHz": 350,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.017,
+      "meanPan": 0.505,
+      "panStd": 0.028,
+      "tail": 0.19,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.6,
+      "novelty": 0.122,
+      "flatness": 0.0038,
+      "pitchHz": 172.9,
+      "pitchRange": 9.9
+     }
     },
     {
      "id": "piano-l1-027",
@@ -1037,7 +2361,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -25.22,
-     "peakDb": -7.86
+     "peakDb": -7.86,
+     "metrics": {
+      "rms": 0.0544,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 6.75,
+      "onsetsPerSec": 9.62,
+      "centroidHz": 283,
+      "highRatio": 0.0,
+      "lowRatio": 0.225,
+      "width": 0.015,
+      "meanPan": 0.524,
+      "panStd": 0.037,
+      "tail": 0.304,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.107,
+      "flatness": 0.0032,
+      "pitchHz": 54.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l1-028",
@@ -1051,7 +2396,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -28.37,
-     "peakDb": -11.21
+     "peakDb": -11.21,
+     "metrics": {
+      "rms": 0.0377,
+      "peak": 0.262,
+      "clipped": 0.0,
+      "crest": 6.95,
+      "onsetsPerSec": 5.04,
+      "centroidHz": 373,
+      "highRatio": 0.0,
+      "lowRatio": 0.063,
+      "width": 0.025,
+      "meanPan": 0.537,
+      "panStd": 0.048,
+      "tail": 0.195,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 73.8,
+      "novelty": 0.513,
+      "flatness": 0.0046,
+      "pitchHz": 57.8,
+      "pitchRange": 26.0
+     }
     },
     {
      "id": "piano-l1-029",
@@ -1065,7 +2431,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.95,
-     "peakDb": -12.52
+     "peakDb": -12.52,
+     "metrics": {
+      "rms": 0.0395,
+      "peak": 0.235,
+      "clipped": 0.0,
+      "crest": 5.94,
+      "onsetsPerSec": 8.02,
+      "centroidHz": 290,
+      "highRatio": 0.0,
+      "lowRatio": 0.027,
+      "width": 0.026,
+      "meanPan": 0.551,
+      "panStd": 0.049,
+      "tail": 0.139,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 78.0,
+      "novelty": 0.256,
+      "flatness": 0.0044,
+      "pitchHz": 176.4,
+      "pitchRange": 18.4
+     }
     },
     {
      "id": "piano-l1-030",
@@ -1079,7 +2466,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.87,
-     "peakDb": -11.73
+     "peakDb": -11.73,
+     "metrics": {
+      "rms": 0.0401,
+      "peak": 0.25,
+      "clipped": 0.0,
+      "crest": 6.25,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 350,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.017,
+      "meanPan": 0.505,
+      "panStd": 0.028,
+      "tail": 0.189,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 80.7,
+      "novelty": 0.12,
+      "flatness": 0.0038,
+      "pitchHz": 172.9,
+      "pitchRange": 16.2
+     }
     },
     {
      "id": "piano-l1-031",
@@ -1093,7 +2501,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -25.22,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0544,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 6.76,
+      "onsetsPerSec": 9.63,
+      "centroidHz": 283,
+      "highRatio": 0.0,
+      "lowRatio": 0.225,
+      "width": 0.015,
+      "meanPan": 0.524,
+      "panStd": 0.037,
+      "tail": 0.304,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.106,
+      "flatness": 0.0032,
+      "pitchHz": 54.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l1-032",
@@ -1107,7 +2536,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.64,
-     "peakDb": -10.55
+     "peakDb": -10.55,
+     "metrics": {
+      "rms": 0.0409,
+      "peak": 0.284,
+      "clipped": 0.0,
+      "crest": 6.95,
+      "onsetsPerSec": 4.81,
+      "centroidHz": 400,
+      "highRatio": 0.0,
+      "lowRatio": 0.054,
+      "width": 0.027,
+      "meanPan": 0.531,
+      "panStd": 0.047,
+      "tail": 0.374,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 73.7,
+      "novelty": 0.807,
+      "flatness": 0.0044,
+      "pitchHz": 57.8,
+      "pitchRange": 26.0
+     }
     },
     {
      "id": "piano-l1-033",
@@ -1121,7 +2571,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.81,
-     "peakDb": -12.57
+     "peakDb": -12.57,
+     "metrics": {
+      "rms": 0.0402,
+      "peak": 0.233,
+      "clipped": 0.0,
+      "crest": 5.81,
+      "onsetsPerSec": 7.79,
+      "centroidHz": 300,
+      "highRatio": 0.0,
+      "lowRatio": 0.026,
+      "width": 0.026,
+      "meanPan": 0.55,
+      "panStd": 0.048,
+      "tail": 0.135,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.1,
+      "novelty": 0.25,
+      "flatness": 0.0042,
+      "pitchHz": 175.7,
+      "pitchRange": 17.6
+     }
     },
     {
      "id": "piano-l1-034",
@@ -1135,7 +2606,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.88,
-     "peakDb": -11.71
+     "peakDb": -11.71,
+     "metrics": {
+      "rms": 0.04,
+      "peak": 0.251,
+      "clipped": 0.0,
+      "crest": 6.27,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 349,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.017,
+      "meanPan": 0.505,
+      "panStd": 0.028,
+      "tail": 0.19,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 80.7,
+      "novelty": 0.122,
+      "flatness": 0.0038,
+      "pitchHz": 172.9,
+      "pitchRange": 16.2
+     }
     },
     {
      "id": "piano-l1-035",
@@ -1149,7 +2641,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -25.22,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0544,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 6.76,
+      "onsetsPerSec": 9.63,
+      "centroidHz": 283,
+      "highRatio": 0.0,
+      "lowRatio": 0.225,
+      "width": 0.015,
+      "meanPan": 0.524,
+      "panStd": 0.038,
+      "tail": 0.305,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.106,
+      "flatness": 0.0032,
+      "pitchHz": 54.6,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l1-036",
@@ -1163,7 +2676,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.64,
-     "peakDb": -10.55
+     "peakDb": -10.55,
+     "metrics": {
+      "rms": 0.0409,
+      "peak": 0.285,
+      "clipped": 0.0,
+      "crest": 6.95,
+      "onsetsPerSec": 4.81,
+      "centroidHz": 400,
+      "highRatio": 0.0,
+      "lowRatio": 0.054,
+      "width": 0.027,
+      "meanPan": 0.531,
+      "panStd": 0.047,
+      "tail": 0.373,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 73.7,
+      "novelty": 0.806,
+      "flatness": 0.0044,
+      "pitchHz": 57.8,
+      "pitchRange": 26.0
+     }
     },
     {
      "id": "piano-l1-037",
@@ -1177,7 +2711,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.82,
-     "peakDb": -12.51
+     "peakDb": -12.51,
+     "metrics": {
+      "rms": 0.0401,
+      "peak": 0.235,
+      "clipped": 0.0,
+      "crest": 5.85,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 300,
+      "highRatio": 0.0,
+      "lowRatio": 0.026,
+      "width": 0.026,
+      "meanPan": 0.55,
+      "panStd": 0.047,
+      "tail": 0.135,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.5,
+      "novelty": 0.253,
+      "flatness": 0.0042,
+      "pitchHz": 175.0,
+      "pitchRange": 17.6
+     }
     },
     {
      "id": "piano-l1-038",
@@ -1191,7 +2746,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -27.88,
-     "peakDb": -11.73
+     "peakDb": -11.73,
+     "metrics": {
+      "rms": 0.04,
+      "peak": 0.25,
+      "clipped": 0.0,
+      "crest": 6.25,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 349,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.017,
+      "meanPan": 0.505,
+      "panStd": 0.028,
+      "tail": 0.19,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 80.7,
+      "novelty": 0.122,
+      "flatness": 0.0038,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-039",
@@ -1205,7 +2781,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -25.22,
-     "peakDb": -7.86
+     "peakDb": -7.86,
+     "metrics": {
+      "rms": 0.0544,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 6.76,
+      "onsetsPerSec": 9.63,
+      "centroidHz": 283,
+      "highRatio": 0.0,
+      "lowRatio": 0.225,
+      "width": 0.015,
+      "meanPan": 0.524,
+      "panStd": 0.038,
+      "tail": 0.304,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.106,
+      "flatness": 0.0032,
+      "pitchHz": 54.5,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l1-040",
@@ -1219,7 +2816,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -22.59,
-     "peakDb": -3.72
+     "peakDb": -3.72,
+     "metrics": {
+      "rms": 0.0734,
+      "peak": 0.591,
+      "clipped": 0.0,
+      "crest": 8.06,
+      "onsetsPerSec": 8.94,
+      "centroidHz": 338,
+      "highRatio": 0.0,
+      "lowRatio": 0.027,
+      "width": 0.021,
+      "meanPan": 0.529,
+      "panStd": 0.034,
+      "tail": 0.183,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 83.2,
+      "novelty": 0.216,
+      "flatness": 0.0029,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-041",
@@ -1233,7 +2851,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -25.53,
-     "peakDb": -8.78
+     "peakDb": -8.78,
+     "metrics": {
+      "rms": 0.0522,
+      "peak": 0.333,
+      "clipped": 0.0,
+      "crest": 6.37,
+      "onsetsPerSec": 8.02,
+      "centroidHz": 354,
+      "highRatio": 0.0,
+      "lowRatio": 0.044,
+      "width": 0.025,
+      "meanPan": 0.516,
+      "panStd": 0.071,
+      "tail": 0.043,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 82.3,
+      "novelty": 0.517,
+      "flatness": 0.0034,
+      "pitchHz": 86.8,
+      "pitchRange": 23.0
+     }
     },
     {
      "id": "piano-l1-042",
@@ -1247,7 +2886,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -24.99,
-     "peakDb": -9.21
+     "peakDb": -9.21,
+     "metrics": {
+      "rms": 0.0557,
+      "peak": 0.319,
+      "clipped": 0.0,
+      "crest": 5.73,
+      "onsetsPerSec": 3.9,
+      "centroidHz": 380,
+      "highRatio": 0.0,
+      "lowRatio": 0.03,
+      "width": 0.022,
+      "meanPan": 0.532,
+      "panStd": 0.055,
+      "tail": 0.341,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 74.6,
+      "novelty": 0.722,
+      "flatness": 0.0034,
+      "pitchHz": 172.3,
+      "pitchRange": 11.1
+     }
     },
     {
      "id": "piano-l1-043",
@@ -1261,7 +2921,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -25.73,
-     "peakDb": -7.88
+     "peakDb": -7.88,
+     "metrics": {
+      "rms": 0.0511,
+      "peak": 0.382,
+      "clipped": 0.0,
+      "crest": 7.48,
+      "onsetsPerSec": 2.29,
+      "centroidHz": 372,
+      "highRatio": 0.0,
+      "lowRatio": 0.031,
+      "width": 0.024,
+      "meanPan": 0.588,
+      "panStd": 0.038,
+      "tail": 0.173,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 31.8,
+      "novelty": 0.479,
+      "flatness": 0.0035,
+      "pitchHz": 51.7,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "piano-l1-044",
@@ -1275,7 +2956,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -23.61,
-     "peakDb": -6.52
+     "peakDb": -6.52,
+     "metrics": {
+      "rms": 0.0653,
+      "peak": 0.461,
+      "clipped": 0.0,
+      "crest": 7.06,
+      "onsetsPerSec": 2.06,
+      "centroidHz": 387,
+      "highRatio": 0.0,
+      "lowRatio": 0.005,
+      "width": 0.02,
+      "meanPan": 0.545,
+      "panStd": 0.04,
+      "tail": 0.197,
+      "activeFrames": 186,
+      "swing": 0.208,
+      "jitter": 74.2,
+      "novelty": 0.113,
+      "flatness": 0.0035,
+      "pitchHz": 97.1,
+      "pitchRange": 10.2
+     }
     },
     {
      "id": "piano-l1-045",
@@ -1289,7 +2991,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -23.91,
-     "peakDb": -6.31
+     "peakDb": -6.31,
+     "metrics": {
+      "rms": 0.0631,
+      "peak": 0.452,
+      "clipped": 0.0,
+      "crest": 7.15,
+      "onsetsPerSec": 2.75,
+      "centroidHz": 371,
+      "highRatio": 0.0,
+      "lowRatio": 0.01,
+      "width": 0.021,
+      "meanPan": 0.524,
+      "panStd": 0.072,
+      "tail": 0.186,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 55.2,
+      "novelty": 0.421,
+      "flatness": 0.0036,
+      "pitchHz": 172.9,
+      "pitchRange": 18.2
+     }
     },
     {
      "id": "piano-l1-046",
@@ -1303,7 +3026,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -24.77,
-     "peakDb": -7.26
+     "peakDb": -7.26,
+     "metrics": {
+      "rms": 0.0571,
+      "peak": 0.411,
+      "clipped": 0.0,
+      "crest": 7.2,
+      "onsetsPerSec": 4.58,
+      "centroidHz": 382,
+      "highRatio": 0.0,
+      "lowRatio": 0.007,
+      "width": 0.024,
+      "meanPan": 0.568,
+      "panStd": 0.055,
+      "tail": 0.338,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 68.9,
+      "novelty": 0.259,
+      "flatness": 0.0037,
+      "pitchHz": 163.9,
+      "pitchRange": 27.9
+     }
     },
     {
      "id": "piano-l1-047",
@@ -1317,7 +3061,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -23.76,
-     "peakDb": -7.7
+     "peakDb": -7.7,
+     "metrics": {
+      "rms": 0.0642,
+      "peak": 0.396,
+      "clipped": 0.0,
+      "crest": 6.16,
+      "onsetsPerSec": 7.1,
+      "centroidHz": 328,
+      "highRatio": 0.0,
+      "lowRatio": 0.019,
+      "width": 0.02,
+      "meanPan": 0.553,
+      "panStd": 0.053,
+      "tail": 0.194,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.3,
+      "novelty": 1.066,
+      "flatness": 0.0032,
+      "pitchHz": 103.5,
+      "pitchRange": 21.0
+     }
     },
     {
      "id": "piano-l1-048",
@@ -1331,7 +3096,28 @@
      "bars": 1,
      "section": "End",
      "rmsDb": -26.27,
-     "peakDb": -8.59
+     "peakDb": -8.59,
+     "metrics": {
+      "rms": 0.0481,
+      "peak": 0.36,
+      "clipped": 0.0,
+      "crest": 7.48,
+      "onsetsPerSec": 2.75,
+      "centroidHz": 354,
+      "highRatio": 0.0,
+      "lowRatio": 0.006,
+      "width": 0.02,
+      "meanPan": 0.555,
+      "panStd": 0.036,
+      "tail": 0.045,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 79.5,
+      "novelty": 0.326,
+      "flatness": 0.0039,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l1-049",
@@ -1345,7 +3131,28 @@
      "bars": 1,
      "section": "End",
      "rmsDb": -36.99,
-     "peakDb": -19.05
+     "peakDb": -19.05,
+     "metrics": {
+      "rms": 0.014,
+      "peak": 0.108,
+      "clipped": 0.0,
+      "crest": 7.72,
+      "onsetsPerSec": 0.69,
+      "centroidHz": 302,
+      "highRatio": 0.0,
+      "lowRatio": 0.023,
+      "width": 0.02,
+      "meanPan": 0.507,
+      "panStd": 0.035,
+      "tail": 0.003,
+      "activeFrames": 186,
+      "swing": 0.0,
+      "jitter": 72.6,
+      "novelty": 0.638,
+      "flatness": 0.0166,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l2-001",
@@ -1359,7 +3166,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -29.47,
-     "peakDb": -11.27
+     "peakDb": -11.27,
+     "metrics": {
+      "rms": 0.0332,
+      "peak": 0.267,
+      "clipped": 0.0,
+      "crest": 8.03,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 333,
+      "highRatio": 0.0,
+      "lowRatio": 0.024,
+      "width": 0.023,
+      "meanPan": 0.526,
+      "panStd": 0.039,
+      "tail": 0.231,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 74.3,
+      "novelty": 0.143,
+      "flatness": 0.0046,
+      "pitchHz": null,
+      "pitchRange": null
+     }
     },
     {
      "id": "piano-l2-002",
@@ -1373,7 +3201,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -30.23,
-     "peakDb": -12.91
+     "peakDb": -12.91,
+     "metrics": {
+      "rms": 0.0305,
+      "peak": 0.21,
+      "clipped": 0.0,
+      "crest": 6.88,
+      "onsetsPerSec": 5.16,
+      "centroidHz": 280,
+      "highRatio": 0.0,
+      "lowRatio": 0.147,
+      "width": 0.018,
+      "meanPan": 0.524,
+      "panStd": 0.045,
+      "tail": 0.23,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 80.8,
+      "novelty": 0.283,
+      "flatness": 0.005,
+      "pitchHz": 57.7,
+      "pitchRange": 1.1
+     }
     },
     {
      "id": "piano-l2-003",
@@ -1387,7 +3236,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -27.27,
-     "peakDb": -9.71
+     "peakDb": -9.71,
+     "metrics": {
+      "rms": 0.0428,
+      "peak": 0.318,
+      "clipped": 0.0,
+      "crest": 7.41,
+      "onsetsPerSec": 5.84,
+      "centroidHz": 355,
+      "highRatio": 0.0,
+      "lowRatio": 0.014,
+      "width": 0.021,
+      "meanPan": 0.513,
+      "panStd": 0.031,
+      "tail": 0.212,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 76.7,
+      "novelty": 0.138,
+      "flatness": 0.0039,
+      "pitchHz": 175.0,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l2-004",
@@ -1401,7 +3271,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -28.08,
-     "peakDb": -10.14
+     "peakDb": -10.14,
+     "metrics": {
+      "rms": 0.0391,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 7.92,
+      "onsetsPerSec": 5.96,
+      "centroidHz": 313,
+      "highRatio": 0.0,
+      "lowRatio": 0.111,
+      "width": 0.018,
+      "meanPan": 0.518,
+      "panStd": 0.044,
+      "tail": 0.228,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 82.6,
+      "novelty": 0.164,
+      "flatness": 0.0042,
+      "pitchHz": 57.7,
+      "pitchRange": 8.1
+     }
     },
     {
      "id": "piano-l2-005",
@@ -1415,7 +3306,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -26.64,
-     "peakDb": -9.95
+     "peakDb": -9.95,
+     "metrics": {
+      "rms": 0.0461,
+      "peak": 0.312,
+      "clipped": 0.0,
+      "crest": 6.77,
+      "onsetsPerSec": 6.3,
+      "centroidHz": 337,
+      "highRatio": 0.0,
+      "lowRatio": 0.016,
+      "width": 0.02,
+      "meanPan": 0.51,
+      "panStd": 0.033,
+      "tail": 0.153,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 79.3,
+      "novelty": 0.199,
+      "flatness": 0.0036,
+      "pitchHz": 175.0,
+      "pitchRange": 0.3
+     }
     },
     {
      "id": "piano-l2-006",
@@ -1429,7 +3341,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -26.3,
-     "peakDb": -9.09
+     "peakDb": -9.09,
+     "metrics": {
+      "rms": 0.048,
+      "peak": 0.331,
+      "clipped": 0.0,
+      "crest": 6.9,
+      "onsetsPerSec": 5.16,
+      "centroidHz": 315,
+      "highRatio": 0.0,
+      "lowRatio": 0.132,
+      "width": 0.017,
+      "meanPan": 0.521,
+      "panStd": 0.042,
+      "tail": 0.22,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 73.7,
+      "novelty": 0.171,
+      "flatness": 0.0035,
+      "pitchHz": 57.7,
+      "pitchRange": 1.0
+     }
     },
     {
      "id": "piano-l2-007",
@@ -1443,7 +3376,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -26.54,
-     "peakDb": -9.9
+     "peakDb": -9.9,
+     "metrics": {
+      "rms": 0.0466,
+      "peak": 0.31,
+      "clipped": 0.0,
+      "crest": 6.65,
+      "onsetsPerSec": 5.61,
+      "centroidHz": 343,
+      "highRatio": 0.0,
+      "lowRatio": 0.02,
+      "width": 0.021,
+      "meanPan": 0.511,
+      "panStd": 0.033,
+      "tail": 0.138,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 79.8,
+      "novelty": 0.313,
+      "flatness": 0.0036,
+      "pitchHz": 174.7,
+      "pitchRange": 0.4
+     }
     },
     {
      "id": "piano-l2-008",
@@ -1457,7 +3411,28 @@
      "bars": 2,
      "section": "Verse 1",
      "rmsDb": -23.4,
-     "peakDb": -4.29
+     "peakDb": -4.29,
+     "metrics": {
+      "rms": 0.067,
+      "peak": 0.566,
+      "clipped": 0.0,
+      "crest": 8.44,
+      "onsetsPerSec": 6.07,
+      "centroidHz": 311,
+      "highRatio": 0.0,
+      "lowRatio": 0.064,
+      "width": 0.018,
+      "meanPan": 0.526,
+      "panStd": 0.033,
+      "tail": 0.232,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 76.4,
+      "novelty": 0.168,
+      "flatness": 0.003,
+      "pitchHz": 54.6,
+      "pitchRange": 13.5
+     }
     },
     {
      "id": "piano-l2-009",
@@ -1471,7 +3446,28 @@
      "bars": 2,
      "section": "Chorus 1",
      "rmsDb": -25.61,
-     "peakDb": -8.88
+     "peakDb": -8.88,
+     "metrics": {
+      "rms": 0.0518,
+      "peak": 0.355,
+      "clipped": 0.0,
+      "crest": 6.85,
+      "onsetsPerSec": 6.88,
+      "centroidHz": 351,
+      "highRatio": 0.0,
+      "lowRatio": 0.04,
+      "width": 0.022,
+      "meanPan": 0.516,
+      "panStd": 0.055,
+      "tail": 0.114,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 78.0,
+      "novelty": 0.711,
+      "flatness": 0.0034,
+      "pitchHz": 171.6,
+      "pitchRange": 23.0
+     }
     },
     {
      "id": "piano-l2-010",
@@ -1485,7 +3481,28 @@
      "bars": 2,
      "section": "Chorus 1",
      "rmsDb": -24.76,
-     "peakDb": -7.07
+     "peakDb": -7.07,
+     "metrics": {
+      "rms": 0.0572,
+      "peak": 0.424,
+      "clipped": 0.0,
+      "crest": 7.42,
+      "onsetsPerSec": 2.64,
+      "centroidHz": 382,
+      "highRatio": 0.0,
+      "lowRatio": 0.015,
+      "width": 0.022,
+      "meanPan": 0.563,
+      "panStd": 0.043,
+      "tail": 0.154,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 71.2,
+      "novelty": 0.255,
+      "flatness": 0.0035,
+      "pitchHz": 51.7,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "piano-l2-011",
@@ -1499,7 +3516,28 @@
      "bars": 2,
      "section": "Chorus 1",
      "rmsDb": -25.49,
-     "peakDb": -8.11
+     "peakDb": -8.11,
+     "metrics": {
+      "rms": 0.0526,
+      "peak": 0.378,
+      "clipped": 0.0,
+      "crest": 7.19,
+      "onsetsPerSec": 2.64,
+      "centroidHz": 384,
+      "highRatio": 0.0,
+      "lowRatio": 0.014,
+      "width": 0.022,
+      "meanPan": 0.539,
+      "panStd": 0.069,
+      "tail": 0.149,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 49.6,
+      "novelty": 0.566,
+      "flatness": 0.0041,
+      "pitchHz": 163.9,
+      "pitchRange": 23.9
+     }
     },
     {
      "id": "piano-l2-012",
@@ -1513,7 +3551,28 @@
      "bars": 2,
      "section": "Chorus 1",
      "rmsDb": -25.17,
-     "peakDb": -6.05
+     "peakDb": -6.05,
+     "metrics": {
+      "rms": 0.0546,
+      "peak": 0.453,
+      "clipped": 0.0,
+      "crest": 8.3,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 349,
+      "highRatio": 0.0,
+      "lowRatio": 0.013,
+      "width": 0.021,
+      "meanPan": 0.561,
+      "panStd": 0.047,
+      "tail": 0.088,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 83.8,
+      "novelty": 0.552,
+      "flatness": 0.0036,
+      "pitchHz": 104.5,
+      "pitchRange": 21.1
+     }
     },
     {
      "id": "piano-l2-013",
@@ -1527,7 +3586,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -27.9,
-     "peakDb": -11.76
+     "peakDb": -11.76,
+     "metrics": {
+      "rms": 0.0398,
+      "peak": 0.249,
+      "clipped": 0.0,
+      "crest": 6.27,
+      "onsetsPerSec": 6.42,
+      "centroidHz": 319,
+      "highRatio": 0.0,
+      "lowRatio": 0.016,
+      "width": 0.022,
+      "meanPan": 0.528,
+      "panStd": 0.046,
+      "tail": 0.169,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 77.9,
+      "novelty": 0.179,
+      "flatness": 0.0042,
+      "pitchHz": 175.0,
+      "pitchRange": 17.6
+     }
     },
     {
      "id": "piano-l2-014",
@@ -1541,7 +3621,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -26.52,
-     "peakDb": -7.86
+     "peakDb": -7.86,
+     "metrics": {
+      "rms": 0.0468,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 7.85,
+      "onsetsPerSec": 7.68,
+      "centroidHz": 312,
+      "highRatio": 0.0,
+      "lowRatio": 0.173,
+      "width": 0.018,
+      "meanPan": 0.529,
+      "panStd": 0.042,
+      "tail": 0.251,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 77.3,
+      "novelty": 0.302,
+      "flatness": 0.0039,
+      "pitchHz": 57.7,
+      "pitchRange": 24.6
+     }
     },
     {
      "id": "piano-l2-015",
@@ -1555,7 +3656,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -27.91,
-     "peakDb": -11.73
+     "peakDb": -11.73,
+     "metrics": {
+      "rms": 0.0398,
+      "peak": 0.25,
+      "clipped": 0.0,
+      "crest": 6.29,
+      "onsetsPerSec": 7.33,
+      "centroidHz": 320,
+      "highRatio": 0.0,
+      "lowRatio": 0.016,
+      "width": 0.022,
+      "meanPan": 0.528,
+      "panStd": 0.046,
+      "tail": 0.167,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 78.2,
+      "novelty": 0.176,
+      "flatness": 0.0041,
+      "pitchHz": 175.0,
+      "pitchRange": 17.7
+     }
     },
     {
      "id": "piano-l2-016",
@@ -1569,7 +3691,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -26.27,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0481,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 7.64,
+      "onsetsPerSec": 7.68,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.163,
+      "width": 0.019,
+      "meanPan": 0.527,
+      "panStd": 0.041,
+      "tail": 0.342,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 77.2,
+      "novelty": 0.399,
+      "flatness": 0.0038,
+      "pitchHz": 57.7,
+      "pitchRange": 24.6
+     }
     },
     {
      "id": "piano-l2-017",
@@ -1583,7 +3726,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -27.85,
-     "peakDb": -11.71
+     "peakDb": -11.71,
+     "metrics": {
+      "rms": 0.0401,
+      "peak": 0.251,
+      "clipped": 0.0,
+      "crest": 6.26,
+      "onsetsPerSec": 7.1,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.016,
+      "width": 0.022,
+      "meanPan": 0.528,
+      "panStd": 0.046,
+      "tail": 0.164,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 79.2,
+      "novelty": 0.175,
+      "flatness": 0.004,
+      "pitchHz": 173.6,
+      "pitchRange": 17.5
+     }
     },
     {
      "id": "piano-l2-018",
@@ -1597,7 +3761,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -26.27,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0481,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 7.64,
+      "onsetsPerSec": 7.68,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.163,
+      "width": 0.019,
+      "meanPan": 0.527,
+      "panStd": 0.041,
+      "tail": 0.342,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 77.2,
+      "novelty": 0.399,
+      "flatness": 0.0038,
+      "pitchHz": 57.7,
+      "pitchRange": 24.6
+     }
     },
     {
      "id": "piano-l2-019",
@@ -1611,7 +3796,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -27.85,
-     "peakDb": -11.73
+     "peakDb": -11.73,
+     "metrics": {
+      "rms": 0.0401,
+      "peak": 0.25,
+      "clipped": 0.0,
+      "crest": 6.25,
+      "onsetsPerSec": 6.99,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.016,
+      "width": 0.022,
+      "meanPan": 0.527,
+      "panStd": 0.045,
+      "tail": 0.164,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 78.6,
+      "novelty": 0.176,
+      "flatness": 0.004,
+      "pitchHz": 173.6,
+      "pitchRange": 17.5
+     }
     },
     {
      "id": "piano-l2-020",
@@ -1625,7 +3831,28 @@
      "bars": 2,
      "section": "Verse 2",
      "rmsDb": -23.71,
-     "peakDb": -3.72
+     "peakDb": -3.72,
+     "metrics": {
+      "rms": 0.0646,
+      "peak": 0.591,
+      "clipped": 0.0,
+      "crest": 9.15,
+      "onsetsPerSec": 5.27,
+      "centroidHz": 318,
+      "highRatio": 0.0,
+      "lowRatio": 0.098,
+      "width": 0.019,
+      "meanPan": 0.527,
+      "panStd": 0.035,
+      "tail": 0.228,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 79.6,
+      "novelty": 0.177,
+      "flatness": 0.0031,
+      "pitchHz": 54.6,
+      "pitchRange": 0.9
+     }
     },
     {
      "id": "piano-l2-021",
@@ -1639,7 +3866,28 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -25.25,
-     "peakDb": -8.78
+     "peakDb": -8.78,
+     "metrics": {
+      "rms": 0.054,
+      "peak": 0.333,
+      "clipped": 0.0,
+      "crest": 6.16,
+      "onsetsPerSec": 3.78,
+      "centroidHz": 367,
+      "highRatio": 0.0,
+      "lowRatio": 0.036,
+      "width": 0.023,
+      "meanPan": 0.525,
+      "panStd": 0.063,
+      "tail": 0.117,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 68.0,
+      "novelty": 0.773,
+      "flatness": 0.0034,
+      "pitchHz": 172.3,
+      "pitchRange": 23.0
+     }
     },
     {
      "id": "piano-l2-022",
@@ -1653,7 +3901,28 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -24.54,
-     "peakDb": -6.52
+     "peakDb": -6.52,
+     "metrics": {
+      "rms": 0.0586,
+      "peak": 0.461,
+      "clipped": 0.0,
+      "crest": 7.87,
+      "onsetsPerSec": 2.06,
+      "centroidHz": 381,
+      "highRatio": 0.0,
+      "lowRatio": 0.015,
+      "width": 0.022,
+      "meanPan": 0.562,
+      "panStd": 0.043,
+      "tail": 0.187,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 62.0,
+      "novelty": 0.251,
+      "flatness": 0.0035,
+      "pitchHz": 51.7,
+      "pitchRange": 13.0
+     }
     },
     {
      "id": "piano-l2-023",
@@ -1667,7 +3936,28 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -24.32,
-     "peakDb": -6.31
+     "peakDb": -6.31,
+     "metrics": {
+      "rms": 0.0602,
+      "peak": 0.452,
+      "clipped": 0.0,
+      "crest": 7.51,
+      "onsetsPerSec": 2.98,
+      "centroidHz": 376,
+      "highRatio": 0.0,
+      "lowRatio": 0.009,
+      "width": 0.022,
+      "meanPan": 0.544,
+      "panStd": 0.068,
+      "tail": 0.227,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 56.4,
+      "novelty": 0.364,
+      "flatness": 0.0036,
+      "pitchHz": 171.6,
+      "pitchRange": 23.9
+     }
     },
     {
      "id": "piano-l2-024",
@@ -1681,7 +3971,28 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -24.84,
-     "peakDb": -7.7
+     "peakDb": -7.7,
+     "metrics": {
+      "rms": 0.0567,
+      "peak": 0.396,
+      "clipped": 0.0,
+      "crest": 6.97,
+      "onsetsPerSec": 5.39,
+      "centroidHz": 338,
+      "highRatio": 0.0,
+      "lowRatio": 0.014,
+      "width": 0.02,
+      "meanPan": 0.553,
+      "panStd": 0.049,
+      "tail": 0.111,
+      "activeFrames": 374,
+      "swing": 0.0,
+      "jitter": 82.2,
+      "novelty": 0.637,
+      "flatness": 0.0036,
+      "pitchHz": 97.6,
+      "pitchRange": 21.0
+     }
     },
     {
      "id": "piano-l4-001",
@@ -1695,7 +4006,28 @@
      "bars": 4,
      "section": "Verse 1",
      "rmsDb": -28.5,
-     "peakDb": -9.71
+     "peakDb": -9.71,
+     "metrics": {
+      "rms": 0.0372,
+      "peak": 0.318,
+      "clipped": 0.0,
+      "crest": 8.54,
+      "onsetsPerSec": 4.87,
+      "centroidHz": 330,
+      "highRatio": 0.0,
+      "lowRatio": 0.059,
+      "width": 0.02,
+      "meanPan": 0.517,
+      "panStd": 0.036,
+      "tail": 0.219,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 76.1,
+      "novelty": 0.206,
+      "flatness": 0.0044,
+      "pitchHz": 68.9,
+      "pitchRange": 20.3
+     }
     },
     {
      "id": "piano-l4-002",
@@ -1709,7 +4041,28 @@
      "bars": 4,
      "section": "Verse 1",
      "rmsDb": -27.3,
-     "peakDb": -9.95
+     "peakDb": -9.95,
+     "metrics": {
+      "rms": 0.0427,
+      "peak": 0.312,
+      "clipped": 0.0,
+      "crest": 7.31,
+      "onsetsPerSec": 5.73,
+      "centroidHz": 327,
+      "highRatio": 0.0,
+      "lowRatio": 0.056,
+      "width": 0.02,
+      "meanPan": 0.513,
+      "panStd": 0.037,
+      "tail": 0.179,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 78.9,
+      "novelty": 0.187,
+      "flatness": 0.0039,
+      "pitchHz": 170.6,
+      "pitchRange": 20.3
+     }
     },
     {
      "id": "piano-l4-003",
@@ -1723,7 +4076,28 @@
      "bars": 4,
      "section": "Verse 1",
      "rmsDb": -26.42,
-     "peakDb": -9.09
+     "peakDb": -9.09,
+     "metrics": {
+      "rms": 0.0473,
+      "peak": 0.331,
+      "clipped": 0.0,
+      "crest": 7.0,
+      "onsetsPerSec": 5.44,
+      "centroidHz": 329,
+      "highRatio": 0.0,
+      "lowRatio": 0.078,
+      "width": 0.019,
+      "meanPan": 0.517,
+      "panStd": 0.038,
+      "tail": 0.175,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 76.1,
+      "novelty": 0.246,
+      "flatness": 0.0036,
+      "pitchHz": 58.0,
+      "pitchRange": 20.3
+     }
     },
     {
      "id": "piano-l4-004",
@@ -1737,7 +4111,28 @@
      "bars": 4,
      "section": "Verse 1",
      "rmsDb": -24.37,
-     "peakDb": -4.29
+     "peakDb": -4.29,
+     "metrics": {
+      "rms": 0.0599,
+      "peak": 0.566,
+      "clipped": 0.0,
+      "crest": 9.44,
+      "onsetsPerSec": 4.58,
+      "centroidHz": 326,
+      "highRatio": 0.0,
+      "lowRatio": 0.055,
+      "width": 0.019,
+      "meanPan": 0.523,
+      "panStd": 0.043,
+      "tail": 0.19,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 74.8,
+      "novelty": 0.424,
+      "flatness": 0.0032,
+      "pitchHz": 86.6,
+      "pitchRange": 20.2
+     }
     },
     {
      "id": "piano-l4-005",
@@ -1751,7 +4146,28 @@
      "bars": 4,
      "section": "Chorus 1",
      "rmsDb": -25.11,
-     "peakDb": -7.07
+     "peakDb": -7.07,
+     "metrics": {
+      "rms": 0.0549,
+      "peak": 0.424,
+      "clipped": 0.0,
+      "crest": 7.72,
+      "onsetsPerSec": 2.29,
+      "centroidHz": 383,
+      "highRatio": 0.0,
+      "lowRatio": 0.014,
+      "width": 0.022,
+      "meanPan": 0.552,
+      "panStd": 0.058,
+      "tail": 0.151,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 68.8,
+      "novelty": 0.401,
+      "flatness": 0.0038,
+      "pitchHz": 86.6,
+      "pitchRange": 27.7
+     }
     },
     {
      "id": "piano-l4-006",
@@ -1765,7 +4181,28 @@
      "bars": 4,
      "section": "Chorus 1",
      "rmsDb": -26.32,
-     "peakDb": -6.05
+     "peakDb": -6.05,
+     "metrics": {
+      "rms": 0.0478,
+      "peak": 0.453,
+      "clipped": 0.0,
+      "crest": 9.48,
+      "onsetsPerSec": 4.93,
+      "centroidHz": 338,
+      "highRatio": 0.0,
+      "lowRatio": 0.014,
+      "width": 0.021,
+      "meanPan": 0.55,
+      "panStd": 0.05,
+      "tail": 0.116,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 81.9,
+      "novelty": 0.348,
+      "flatness": 0.0039,
+      "pitchHz": 165.8,
+      "pitchRange": 21.4
+     }
     },
     {
      "id": "piano-l4-007",
@@ -1779,7 +4216,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -27.16,
-     "peakDb": -7.86
+     "peakDb": -7.86,
+     "metrics": {
+      "rms": 0.0434,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 8.46,
+      "onsetsPerSec": 7.56,
+      "centroidHz": 316,
+      "highRatio": 0.0,
+      "lowRatio": 0.107,
+      "width": 0.019,
+      "meanPan": 0.528,
+      "panStd": 0.044,
+      "tail": 0.222,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 78.3,
+      "novelty": 0.28,
+      "flatness": 0.004,
+      "pitchHz": 68.8,
+      "pitchRange": 21.4
+     }
     },
     {
      "id": "piano-l4-008",
@@ -1793,7 +4251,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -26.98,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0443,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 8.3,
+      "onsetsPerSec": 7.39,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.103,
+      "width": 0.02,
+      "meanPan": 0.527,
+      "panStd": 0.043,
+      "tail": 0.284,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 78.2,
+      "novelty": 0.359,
+      "flatness": 0.0039,
+      "pitchHz": 65.0,
+      "pitchRange": 20.6
+     }
     },
     {
      "id": "piano-l4-009",
@@ -1807,7 +4286,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -26.99,
-     "peakDb": -7.85
+     "peakDb": -7.85,
+     "metrics": {
+      "rms": 0.0443,
+      "peak": 0.368,
+      "clipped": 0.0,
+      "crest": 8.31,
+      "onsetsPerSec": 7.45,
+      "centroidHz": 325,
+      "highRatio": 0.0,
+      "lowRatio": 0.103,
+      "width": 0.02,
+      "meanPan": 0.527,
+      "panStd": 0.043,
+      "tail": 0.284,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 78.4,
+      "novelty": 0.358,
+      "flatness": 0.0039,
+      "pitchHz": 65.0,
+      "pitchRange": 20.5
+     }
     },
     {
      "id": "piano-l4-010",
@@ -1821,7 +4321,28 @@
      "bars": 4,
      "section": "Verse 2",
      "rmsDb": -24.42,
-     "peakDb": -3.72
+     "peakDb": -3.72,
+     "metrics": {
+      "rms": 0.0595,
+      "peak": 0.591,
+      "clipped": 0.0,
+      "crest": 9.93,
+      "onsetsPerSec": 3.84,
+      "centroidHz": 338,
+      "highRatio": 0.0,
+      "lowRatio": 0.073,
+      "width": 0.021,
+      "meanPan": 0.526,
+      "panStd": 0.048,
+      "tail": 0.184,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 74.6,
+      "novelty": 0.481,
+      "flatness": 0.0032,
+      "pitchHz": 86.6,
+      "pitchRange": 25.8
+     }
     },
     {
      "id": "piano-l4-011",
@@ -1835,7 +4356,28 @@
      "bars": 4,
      "section": "Chorus 2",
      "rmsDb": -24.43,
-     "peakDb": -6.31
+     "peakDb": -6.31,
+     "metrics": {
+      "rms": 0.0594,
+      "peak": 0.461,
+      "clipped": 0.0,
+      "crest": 7.77,
+      "onsetsPerSec": 1.78,
+      "centroidHz": 378,
+      "highRatio": 0.0,
+      "lowRatio": 0.012,
+      "width": 0.022,
+      "meanPan": 0.552,
+      "panStd": 0.058,
+      "tail": 0.212,
+      "activeFrames": 750,
+      "swing": 0.0,
+      "jitter": 61.7,
+      "novelty": 0.317,
+      "flatness": 0.0036,
+      "pitchHz": 96.9,
+      "pitchRange": 24.5
+     }
     }
    ]
   },
@@ -1862,7 +4404,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -31.4,
-     "peakDb": -13.88
+     "peakDb": -13.88,
+     "metrics": {
+      "rms": 0.0267,
+      "peak": 0.184,
+      "clipped": 0.0,
+      "crest": 6.89,
+      "onsetsPerSec": 0.69,
+      "centroidHz": 262,
+      "highRatio": 0.001,
+      "lowRatio": 0.143,
+      "width": 0.014,
+      "meanPan": 0.502,
+      "panStd": 0.055,
+      "tail": 0.719,
+      "activeFrames": 161,
+      "swing": 0.097,
+      "jitter": 15.8,
+      "novelty": 1.418,
+      "flatness": 0.0414,
+      "pitchHz": 131.4,
+      "pitchRange": 9.1
+     }
     },
     {
      "id": "voc-l1-002",
@@ -1876,7 +4439,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -36.5,
-     "peakDb": -20.27
+     "peakDb": -20.27,
+     "metrics": {
+      "rms": 0.0148,
+      "peak": 0.093,
+      "clipped": 0.0,
+      "crest": 6.26,
+      "onsetsPerSec": 1.15,
+      "centroidHz": 287,
+      "highRatio": 0.002,
+      "lowRatio": 0.294,
+      "width": 0.015,
+      "meanPan": 0.513,
+      "panStd": 0.043,
+      "tail": 0.585,
+      "activeFrames": 177,
+      "swing": 0.041,
+      "jitter": 63.5,
+      "novelty": 1.377,
+      "flatness": 0.0566,
+      "pitchHz": 130.9,
+      "pitchRange": 7.1
+     }
     },
     {
      "id": "voc-l1-003",
@@ -1890,7 +4474,28 @@
      "bars": 1,
      "section": "Chorus 1",
      "rmsDb": -29.97,
-     "peakDb": -15.24
+     "peakDb": -15.24,
+     "metrics": {
+      "rms": 0.0314,
+      "peak": 0.164,
+      "clipped": 0.0,
+      "crest": 5.23,
+      "onsetsPerSec": 3.21,
+      "centroidHz": 254,
+      "highRatio": 0.001,
+      "lowRatio": 0.144,
+      "width": 0.018,
+      "meanPan": 0.503,
+      "panStd": 0.059,
+      "tail": 0.719,
+      "activeFrames": 178,
+      "swing": 0.049,
+      "jitter": 76.7,
+      "novelty": 1.183,
+      "flatness": 0.0422,
+      "pitchHz": 132.2,
+      "pitchRange": 8.8
+     }
     },
     {
      "id": "voc-l1-004",
@@ -1904,7 +4509,28 @@
      "bars": 1,
      "section": "Verse 2",
      "rmsDb": -35.65,
-     "peakDb": -20.73
+     "peakDb": -20.73,
+     "metrics": {
+      "rms": 0.0163,
+      "peak": 0.088,
+      "clipped": 0.0,
+      "crest": 5.42,
+      "onsetsPerSec": 2.98,
+      "centroidHz": 317,
+      "highRatio": 0.005,
+      "lowRatio": 0.2,
+      "width": 0.026,
+      "meanPan": 0.495,
+      "panStd": 0.052,
+      "tail": 0.178,
+      "activeFrames": 176,
+      "swing": 0.0,
+      "jitter": 58.7,
+      "novelty": 1.238,
+      "flatness": 0.0473,
+      "pitchHz": 131.2,
+      "pitchRange": 4.7
+     }
     },
     {
      "id": "voc-l1-005",
@@ -1918,7 +4544,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -32.79,
-     "peakDb": -19.02
+     "peakDb": -19.02,
+     "metrics": {
+      "rms": 0.0228,
+      "peak": 0.108,
+      "clipped": 0.0,
+      "crest": 4.73,
+      "onsetsPerSec": 0.69,
+      "centroidHz": 238,
+      "highRatio": 0.0,
+      "lowRatio": 0.193,
+      "width": 0.013,
+      "meanPan": 0.507,
+      "panStd": 0.051,
+      "tail": 0.357,
+      "activeFrames": 177,
+      "swing": 0.061,
+      "jitter": 14.6,
+      "novelty": 1.018,
+      "flatness": 0.0427,
+      "pitchHz": 129.7,
+      "pitchRange": 8.7
+     }
     },
     {
      "id": "voc-l1-006",
@@ -1932,7 +4579,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -33.73,
-     "peakDb": -16.74
+     "peakDb": -16.74,
+     "metrics": {
+      "rms": 0.0204,
+      "peak": 0.139,
+      "clipped": 0.0,
+      "crest": 6.8,
+      "onsetsPerSec": 0.69,
+      "centroidHz": 305,
+      "highRatio": 0.002,
+      "lowRatio": 0.122,
+      "width": 0.014,
+      "meanPan": 0.505,
+      "panStd": 0.049,
+      "tail": 0.788,
+      "activeFrames": 163,
+      "swing": 0.098,
+      "jitter": 45.0,
+      "novelty": 1.135,
+      "flatness": 0.0439,
+      "pitchHz": 131.6,
+      "pitchRange": 9.2
+     }
     },
     {
      "id": "voc-l1-007",
@@ -1946,7 +4614,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -30.93,
-     "peakDb": -16.62
+     "peakDb": -16.62,
+     "metrics": {
+      "rms": 0.0281,
+      "peak": 0.139,
+      "clipped": 0.0,
+      "crest": 4.93,
+      "onsetsPerSec": 2.98,
+      "centroidHz": 332,
+      "highRatio": 0.001,
+      "lowRatio": 0.102,
+      "width": 0.022,
+      "meanPan": 0.511,
+      "panStd": 0.056,
+      "tail": 0.654,
+      "activeFrames": 175,
+      "swing": 0.0,
+      "jitter": 52.2,
+      "novelty": 1.306,
+      "flatness": 0.0334,
+      "pitchHz": 130.9,
+      "pitchRange": 10.9
+     }
     },
     {
      "id": "voc-l1-008",
@@ -1960,7 +4649,28 @@
      "bars": 1,
      "section": "Chorus 2",
      "rmsDb": -34.43,
-     "peakDb": -15.86
+     "peakDb": -15.86,
+     "metrics": {
+      "rms": 0.0188,
+      "peak": 0.154,
+      "clipped": 0.0,
+      "crest": 8.17,
+      "onsetsPerSec": 1.83,
+      "centroidHz": 453,
+      "highRatio": 0.019,
+      "lowRatio": 0.212,
+      "width": 0.017,
+      "meanPan": 0.498,
+      "panStd": 0.049,
+      "tail": 0.555,
+      "activeFrames": 171,
+      "swing": 0.144,
+      "jitter": 77.1,
+      "novelty": 1.109,
+      "flatness": 0.0445,
+      "pitchHz": 132.0,
+      "pitchRange": 8.9
+     }
     },
     {
      "id": "voc-l2-001",
@@ -1974,7 +4684,28 @@
      "bars": 2,
      "section": "Chorus 1",
      "rmsDb": -30.59,
-     "peakDb": -15.24
+     "peakDb": -15.24,
+     "metrics": {
+      "rms": 0.0293,
+      "peak": 0.164,
+      "clipped": 0.0,
+      "crest": 5.61,
+      "onsetsPerSec": 1.37,
+      "centroidHz": 290,
+      "highRatio": 0.006,
+      "lowRatio": 0.138,
+      "width": 0.017,
+      "meanPan": 0.509,
+      "panStd": 0.056,
+      "tail": 0.824,
+      "activeFrames": 319,
+      "swing": 0.0,
+      "jitter": 75.0,
+      "novelty": 1.17,
+      "flatness": 0.0421,
+      "pitchHz": 132.4,
+      "pitchRange": 11.6
+     }
     },
     {
      "id": "voc-l2-002",
@@ -1988,7 +4719,28 @@
      "bars": 2,
      "section": "Chorus 2",
      "rmsDb": -31.45,
-     "peakDb": -16.62
+     "peakDb": -16.62,
+     "metrics": {
+      "rms": 0.0265,
+      "peak": 0.139,
+      "clipped": 0.0,
+      "crest": 5.23,
+      "onsetsPerSec": 3.32,
+      "centroidHz": 330,
+      "highRatio": 0.004,
+      "lowRatio": 0.114,
+      "width": 0.019,
+      "meanPan": 0.512,
+      "panStd": 0.051,
+      "tail": 0.761,
+      "activeFrames": 309,
+      "swing": 0.027,
+      "jitter": 66.6,
+      "novelty": 1.244,
+      "flatness": 0.0381,
+      "pitchHz": 131.4,
+      "pitchRange": 11.4
+     }
     },
     {
      "id": "voc-l4-001",
@@ -2002,7 +4754,28 @@
      "bars": 4,
      "section": "Chorus 1",
      "rmsDb": -32.39,
-     "peakDb": -14.83
+     "peakDb": -14.83,
+     "metrics": {
+      "rms": 0.0238,
+      "peak": 0.175,
+      "clipped": 0.0,
+      "crest": 7.34,
+      "onsetsPerSec": 1.72,
+      "centroidHz": 291,
+      "highRatio": 0.007,
+      "lowRatio": 0.134,
+      "width": 0.017,
+      "meanPan": 0.5,
+      "panStd": 0.062,
+      "tail": 0.549,
+      "activeFrames": 594,
+      "swing": 0.015,
+      "jitter": 75.8,
+      "novelty": 1.184,
+      "flatness": 0.0455,
+      "pitchHz": 154.2,
+      "pitchRange": 9.1
+     }
     },
     {
      "id": "voc-ph-001",
@@ -2034,7 +4807,29 @@
        "end": 13.02,
        "word": "gone"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0148,
+      "peak": 0.091,
+      "clipped": 0.0,
+      "crest": 6.16,
+      "onsetsPerSec": 4.44,
+      "centroidHz": 407,
+      "highRatio": 0.015,
+      "lowRatio": 0.356,
+      "width": 0.029,
+      "meanPan": 0.492,
+      "panStd": 0.041,
+      "tail": 0.558,
+      "activeFrames": 102,
+      "swing": 0.0,
+      "jitter": 92.3,
+      "novelty": 1.19,
+      "flatness": 0.0417,
+      "pitchHz": 118.2,
+      "pitchRange": 2.7,
+      "wordsPerSec": 1.21
+     }
     },
     {
      "id": "voc-ph-002",
@@ -2066,7 +4861,29 @@
        "end": 18.56,
        "word": "play"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0155,
+      "peak": 0.087,
+      "clipped": 0.0,
+      "crest": 5.6,
+      "onsetsPerSec": 3.61,
+      "centroidHz": 346,
+      "highRatio": 0.013,
+      "lowRatio": 0.365,
+      "width": 0.023,
+      "meanPan": 0.518,
+      "panStd": 0.036,
+      "tail": 0.999,
+      "activeFrames": 67,
+      "swing": 0.107,
+      "jitter": 59.7,
+      "novelty": 1.274,
+      "flatness": 0.0425,
+      "pitchHz": 128.2,
+      "pitchRange": 3.3,
+      "wordsPerSec": 1.55
+     }
     },
     {
      "id": "voc-ph-003",
@@ -2088,7 +4905,29 @@
        "end": 19.06,
        "word": "The"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0049,
+      "peak": 0.022,
+      "clipped": 0.0,
+      "crest": 4.49,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 198,
+      "highRatio": 0.002,
+      "lowRatio": 0.719,
+      "width": 0.038,
+      "meanPan": 0.465,
+      "panStd": 0.031,
+      "tail": 0.002,
+      "activeFrames": 27,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.414,
+      "flatness": 0.1337,
+      "pitchHz": 132.0,
+      "pitchRange": 0.5,
+      "wordsPerSec": 1.43
+     }
     },
     {
      "id": "voc-ph-004",
@@ -2110,7 +4949,29 @@
        "end": 47.01,
        "word": "thing"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0292,
+      "peak": 0.095,
+      "clipped": 0.0,
+      "crest": 3.26,
+      "onsetsPerSec": 8.33,
+      "centroidHz": 205,
+      "highRatio": 0.0,
+      "lowRatio": 0.065,
+      "width": 0.007,
+      "meanPan": 0.555,
+      "panStd": 0.017,
+      "tail": 0.906,
+      "activeFrames": 19,
+      "swing": 0.0,
+      "jitter": 90.6,
+      "novelty": 0.741,
+      "flatness": 0.0387,
+      "pitchHz": 156.4,
+      "pitchRange": 0.2,
+      "wordsPerSec": 2.08
+     }
     },
     {
      "id": "voc-ph-005",
@@ -2137,7 +4998,29 @@
        "end": 53.57,
        "word": "true"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0102,
+      "peak": 0.155,
+      "clipped": 0.0,
+      "crest": 15.17,
+      "onsetsPerSec": 0.71,
+      "centroidHz": 587,
+      "highRatio": 0.011,
+      "lowRatio": 0.38,
+      "width": 0.025,
+      "meanPan": 0.502,
+      "panStd": 0.037,
+      "tail": 0.327,
+      "activeFrames": 59,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.726,
+      "flatness": 0.0406,
+      "pitchHz": 130.1,
+      "pitchRange": 2.3,
+      "wordsPerSec": 1.43
+     }
     },
     {
      "id": "voc-ph-006",
@@ -2159,7 +5042,29 @@
        "end": 54.11,
        "word": "The"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0049,
+      "peak": 0.018,
+      "clipped": 0.0,
+      "crest": 3.7,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 180,
+      "highRatio": 0.0,
+      "lowRatio": 0.652,
+      "width": 0.038,
+      "meanPan": 0.461,
+      "panStd": 0.027,
+      "tail": 0.005,
+      "activeFrames": 30,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.371,
+      "flatness": 0.0759,
+      "pitchHz": 130.5,
+      "pitchRange": 0.2,
+      "wordsPerSec": 1.35
+     }
     },
     {
      "id": "voc-ph-007",
@@ -2186,7 +5091,29 @@
        "end": 66.8,
        "word": "thing"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0148,
+      "peak": 0.105,
+      "clipped": 0.0,
+      "crest": 7.13,
+      "onsetsPerSec": 1.4,
+      "centroidHz": 457,
+      "highRatio": 0.027,
+      "lowRatio": 0.225,
+      "width": 0.015,
+      "meanPan": 0.508,
+      "panStd": 0.042,
+      "tail": 0.049,
+      "activeFrames": 122,
+      "swing": 0.183,
+      "jitter": 110.1,
+      "novelty": 0.836,
+      "flatness": 0.0534,
+      "pitchHz": 117.3,
+      "pitchRange": 5.5,
+      "wordsPerSec": 0.7
+     }
     },
     {
      "id": "voc-ph-008",
@@ -2208,7 +5135,29 @@
        "end": 67.91,
        "word": "I"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.005,
+      "peak": 0.027,
+      "clipped": 0.0,
+      "crest": 5.54,
+      "onsetsPerSec": 2.78,
+      "centroidHz": 397,
+      "highRatio": 0.019,
+      "lowRatio": 0.743,
+      "width": 0.006,
+      "meanPan": 0.497,
+      "panStd": 0.015,
+      "tail": 0.021,
+      "activeFrames": 30,
+      "swing": 0.0,
+      "jitter": 32.7,
+      "novelty": 1.565,
+      "flatness": 0.0823,
+      "pitchHz": 104.5,
+      "pitchRange": 0.0,
+      "wordsPerSec": 1.39
+     }
     },
     {
      "id": "voc-ph-009",
@@ -2240,7 +5189,29 @@
        "end": 71.07,
        "word": "do"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0121,
+      "peak": 0.054,
+      "clipped": 0.0,
+      "crest": 4.45,
+      "onsetsPerSec": 1.97,
+      "centroidHz": 348,
+      "highRatio": 0.016,
+      "lowRatio": 0.406,
+      "width": 0.03,
+      "meanPan": 0.501,
+      "panStd": 0.048,
+      "tail": 0.018,
+      "activeFrames": 64,
+      "swing": 0.027,
+      "jitter": 16.7,
+      "novelty": 0.633,
+      "flatness": 0.0518,
+      "pitchHz": 129.1,
+      "pitchRange": 2.9,
+      "wordsPerSec": 1.97
+     }
     },
     {
      "id": "voc-ph-010",
@@ -2262,7 +5233,29 @@
        "end": 81.57,
        "word": "Ching,"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0367,
+      "peak": 0.122,
+      "clipped": 0.0,
+      "crest": 3.33,
+      "onsetsPerSec": 4.29,
+      "centroidHz": 324,
+      "highRatio": 0.002,
+      "lowRatio": 0.05,
+      "width": 0.011,
+      "meanPan": 0.509,
+      "panStd": 0.056,
+      "tail": 0.463,
+      "activeFrames": 29,
+      "swing": 0.0,
+      "jitter": 114.7,
+      "novelty": 1.342,
+      "flatness": 0.0286,
+      "pitchHz": 156.1,
+      "pitchRange": 2.3,
+      "wordsPerSec": 1.43
+     }
     },
     {
      "id": "voc-ph-011",
@@ -2284,7 +5277,29 @@
        "end": 85.4,
        "word": "fall,"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0358,
+      "peak": 0.184,
+      "clipped": 0.0,
+      "crest": 5.15,
+      "onsetsPerSec": 5.56,
+      "centroidHz": 318,
+      "highRatio": 0.001,
+      "lowRatio": 0.003,
+      "width": 0.018,
+      "meanPan": 0.464,
+      "panStd": 0.049,
+      "tail": 0.997,
+      "activeFrames": 20,
+      "swing": 0.0,
+      "jitter": 91.5,
+      "novelty": 1.454,
+      "flatness": 0.055,
+      "pitchHz": 175.7,
+      "pitchRange": 1.0,
+      "wordsPerSec": 1.85
+     }
     },
     {
      "id": "voc-ph-012",
@@ -2311,7 +5326,29 @@
        "end": 91.01,
        "word": "here"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0248,
+      "peak": 0.093,
+      "clipped": 0.0,
+      "crest": 3.74,
+      "onsetsPerSec": 7.27,
+      "centroidHz": 241,
+      "highRatio": 0.001,
+      "lowRatio": 0.172,
+      "width": 0.011,
+      "meanPan": 0.524,
+      "panStd": 0.041,
+      "tail": 0.235,
+      "activeFrames": 46,
+      "swing": 0.077,
+      "jitter": 66.6,
+      "novelty": 1.102,
+      "flatness": 0.0402,
+      "pitchHz": 147.0,
+      "pitchRange": 3.5,
+      "wordsPerSec": 1.82
+     }
     },
     {
      "id": "voc-ph-013",
@@ -2338,7 +5375,29 @@
        "end": 95.4,
        "word": "you,"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0185,
+      "peak": 0.175,
+      "clipped": 0.0,
+      "crest": 9.47,
+      "onsetsPerSec": 1.36,
+      "centroidHz": 379,
+      "highRatio": 0.025,
+      "lowRatio": 0.006,
+      "width": 0.015,
+      "meanPan": 0.456,
+      "panStd": 0.073,
+      "tail": 0.998,
+      "activeFrames": 61,
+      "swing": 0.216,
+      "jitter": 23.4,
+      "novelty": 0.0,
+      "flatness": 0.0516,
+      "pitchHz": 174.3,
+      "pitchRange": 0.7,
+      "wordsPerSec": 0.9
+     }
     },
     {
      "id": "voc-ph-014",
@@ -2375,7 +5434,29 @@
        "end": 100.11,
        "word": "sky"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0342,
+      "peak": 0.137,
+      "clipped": 0.0,
+      "crest": 4.0,
+      "onsetsPerSec": 1.76,
+      "centroidHz": 363,
+      "highRatio": 0.021,
+      "lowRatio": 0.123,
+      "width": 0.013,
+      "meanPan": 0.522,
+      "panStd": 0.052,
+      "tail": 0.369,
+      "activeFrames": 72,
+      "swing": 0.018,
+      "jitter": 36.9,
+      "novelty": 1.12,
+      "flatness": 0.0389,
+      "pitchHz": 153.9,
+      "pitchRange": 4.4,
+      "wordsPerSec": 2.35
+     }
     },
     {
      "id": "voc-ph-015",
@@ -2407,7 +5488,29 @@
        "end": 111.03,
        "word": "beside"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0208,
+      "peak": 0.137,
+      "clipped": 0.0,
+      "crest": 6.58,
+      "onsetsPerSec": 0.6,
+      "centroidHz": 385,
+      "highRatio": 0.025,
+      "lowRatio": 0.314,
+      "width": 0.013,
+      "meanPan": 0.486,
+      "panStd": 0.056,
+      "tail": 0.0,
+      "activeFrames": 105,
+      "swing": 0.0,
+      "jitter": 20.9,
+      "novelty": 0.0,
+      "flatness": 0.047,
+      "pitchHz": 148.5,
+      "pitchRange": 9.1,
+      "wordsPerSec": 0.9
+     }
     },
     {
      "id": "voc-ph-016",
@@ -2429,7 +5532,29 @@
        "end": 112.19,
        "word": "I'm"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0097,
+      "peak": 0.107,
+      "clipped": 0.0,
+      "crest": 10.95,
+      "onsetsPerSec": 0.94,
+      "centroidHz": 470,
+      "highRatio": 0.022,
+      "lowRatio": 0.001,
+      "width": 0.018,
+      "meanPan": 0.486,
+      "panStd": 0.056,
+      "tail": 0.001,
+      "activeFrames": 20,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.586,
+      "flatness": 0.0763,
+      "pitchHz": 177.8,
+      "pitchRange": 0.7,
+      "wordsPerSec": 0.94
+     }
     },
     {
      "id": "voc-ph-017",
@@ -2461,7 +5586,29 @@
        "end": 117.56,
        "word": "waste"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0238,
+      "peak": 0.082,
+      "clipped": 0.0,
+      "crest": 3.44,
+      "onsetsPerSec": 4.61,
+      "centroidHz": 279,
+      "highRatio": 0.011,
+      "lowRatio": 0.091,
+      "width": 0.011,
+      "meanPan": 0.519,
+      "panStd": 0.055,
+      "tail": 0.31,
+      "activeFrames": 64,
+      "swing": 0.0,
+      "jitter": 90.5,
+      "novelty": 1.549,
+      "flatness": 0.0404,
+      "pitchHz": 155.3,
+      "pitchRange": 6.8,
+      "wordsPerSec": 1.97
+     }
     },
     {
      "id": "voc-ph-018",
@@ -2488,7 +5635,29 @@
        "end": 123.34,
        "word": "can't"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.012,
+      "peak": 0.068,
+      "clipped": 0.0,
+      "crest": 5.66,
+      "onsetsPerSec": 6.03,
+      "centroidHz": 306,
+      "highRatio": 0.007,
+      "lowRatio": 0.603,
+      "width": 0.03,
+      "meanPan": 0.478,
+      "panStd": 0.039,
+      "tail": 0.189,
+      "activeFrames": 48,
+      "swing": 0.095,
+      "jitter": 43.4,
+      "novelty": 1.29,
+      "flatness": 0.0497,
+      "pitchHz": 129.7,
+      "pitchRange": 3.1,
+      "wordsPerSec": 1.72
+     }
     },
     {
      "id": "voc-ph-019",
@@ -2510,7 +5679,29 @@
        "end": 158.05,
        "word": "clear"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0091,
+      "peak": 0.049,
+      "clipped": 0.0,
+      "crest": 5.41,
+      "onsetsPerSec": 3.57,
+      "centroidHz": 310,
+      "highRatio": 0.001,
+      "lowRatio": 0.54,
+      "width": 0.039,
+      "meanPan": 0.469,
+      "panStd": 0.042,
+      "tail": 0.798,
+      "activeFrames": 23,
+      "swing": 0.0,
+      "jitter": 71.4,
+      "novelty": 1.526,
+      "flatness": 0.0519,
+      "pitchHz": 131.2,
+      "pitchRange": 0.6,
+      "wordsPerSec": 1.79
+     }
     },
     {
      "id": "voc-ph-020",
@@ -2532,7 +5723,29 @@
        "end": 175.54,
        "word": "Disappear"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0093,
+      "peak": 0.049,
+      "clipped": 0.0,
+      "crest": 5.23,
+      "onsetsPerSec": 8.55,
+      "centroidHz": 426,
+      "highRatio": 0.016,
+      "lowRatio": 0.304,
+      "width": 0.023,
+      "meanPan": 0.504,
+      "panStd": 0.044,
+      "tail": 0.328,
+      "activeFrames": 64,
+      "swing": 0.0,
+      "jitter": 69.0,
+      "novelty": 0.6,
+      "flatness": 0.0549,
+      "pitchHz": 118.9,
+      "pitchRange": 3.5,
+      "wordsPerSec": 0.66
+     }
     },
     {
      "id": "voc-ph-021",
@@ -2554,7 +5767,29 @@
        "end": 176.18,
        "word": "Leave"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0054,
+      "peak": 0.023,
+      "clipped": 0.0,
+      "crest": 4.22,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 238,
+      "highRatio": 0.001,
+      "lowRatio": 0.699,
+      "width": 0.039,
+      "meanPan": 0.464,
+      "panStd": 0.034,
+      "tail": 0.006,
+      "activeFrames": 35,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.253,
+      "flatness": 0.0719,
+      "pitchHz": 129.9,
+      "pitchRange": 0.4,
+      "wordsPerSec": 1.19
+     }
     },
     {
      "id": "voc-ph-022",
@@ -2581,7 +5816,29 @@
        "end": 180.11,
        "word": "here"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0278,
+      "peak": 0.1,
+      "clipped": 0.0,
+      "crest": 3.6,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 283,
+      "highRatio": 0.001,
+      "lowRatio": 0.346,
+      "width": 0.027,
+      "meanPan": 0.521,
+      "panStd": 0.043,
+      "tail": 0.202,
+      "activeFrames": 50,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.766,
+      "flatness": 0.0296,
+      "pitchHz": 125.1,
+      "pitchRange": 3.4,
+      "wordsPerSec": 1.67
+     }
     },
     {
      "id": "voc-ph-023",
@@ -2603,7 +5860,29 @@
        "end": 186.2,
        "word": "Ching,"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0373,
+      "peak": 0.116,
+      "clipped": 0.0,
+      "crest": 3.12,
+      "onsetsPerSec": 8.33,
+      "centroidHz": 367,
+      "highRatio": 0.003,
+      "lowRatio": 0.057,
+      "width": 0.01,
+      "meanPan": 0.501,
+      "panStd": 0.061,
+      "tail": 0.709,
+      "activeFrames": 30,
+      "swing": 0.0,
+      "jitter": 100.0,
+      "novelty": 1.287,
+      "flatness": 0.0291,
+      "pitchHz": 164.6,
+      "pitchRange": 2.4,
+      "wordsPerSec": 1.39
+     }
     },
     {
      "id": "voc-ph-024",
@@ -2630,7 +5909,29 @@
        "end": 187.44,
        "word": "drown"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0207,
+      "peak": 0.088,
+      "clipped": 0.0,
+      "crest": 4.25,
+      "onsetsPerSec": 4.55,
+      "centroidHz": 269,
+      "highRatio": 0.001,
+      "lowRatio": 0.462,
+      "width": 0.033,
+      "meanPan": 0.48,
+      "panStd": 0.044,
+      "tail": 0.27,
+      "activeFrames": 36,
+      "swing": 0.0,
+      "jitter": 47.1,
+      "novelty": 1.478,
+      "flatness": 0.0308,
+      "pitchHz": 129.7,
+      "pitchRange": 1.8,
+      "wordsPerSec": 2.27
+     }
     },
     {
      "id": "voc-ph-025",
@@ -2638,91 +5939,196 @@
      "kind": "ph",
      "file": "voc/voc-ph-025.wav",
      "startSeconds": 189.15,
-     "endSeconds": 191.01,
-     "seconds": 1.86,
+     "endSeconds": 190.49,
+     "seconds": 1.34,
      "startBar": 44,
-     "bars": 0.426,
+     "bars": 0.307,
      "section": "Chorus 2",
-     "rmsDb": -30.39,
+     "rmsDb": -31.65,
      "peakDb": -19.02,
-     "transcript": "Fall down",
+     "transcript": "Follow",
      "words": [
       {
        "start": 189.25,
-       "end": 190.21,
-       "word": "Fall"
-      },
-      {
-       "start": 190.21,
-       "end": 190.91,
-       "word": "down"
+       "end": 190.39,
+       "word": "Follow"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.026,
+      "peak": 0.108,
+      "clipped": 0.0,
+      "crest": 4.15,
+      "onsetsPerSec": 3.73,
+      "centroidHz": 274,
+      "highRatio": 0.001,
+      "lowRatio": 0.013,
+      "width": 0.014,
+      "meanPan": 0.485,
+      "panStd": 0.06,
+      "tail": 0.995,
+      "activeFrames": 53,
+      "swing": 0.357,
+      "jitter": 38.2,
+      "novelty": 1.145,
+      "flatness": 0.0553,
+      "pitchHz": 170.3,
+      "pitchRange": 8.4,
+      "wordsPerSec": 0.75
+     }
     },
     {
      "id": "voc-ph-026",
      "sound": "lights_in_the_sky_voc_ph_026",
      "kind": "ph",
      "file": "voc/voc-ph-026.wav",
-     "startSeconds": 191.44,
-     "endSeconds": 192.66,
-     "seconds": 1.22,
+     "startSeconds": 190.92,
+     "endSeconds": 191.9,
+     "seconds": 0.98,
      "startBar": 44,
-     "bars": 0.28,
+     "bars": 0.225,
      "section": "Chorus 2",
-     "rmsDb": -38.21,
+     "rmsDb": -33.73,
      "peakDb": -22.61,
-     "transcript": "Side",
+     "transcript": "down",
      "words": [
       {
-       "start": 191.54,
-       "end": 192.56,
-       "word": "Side"
+       "start": 191.02,
+       "end": 191.8,
+       "word": "down"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0203,
+      "peak": 0.071,
+      "clipped": 0.0,
+      "crest": 3.48,
+      "onsetsPerSec": 2.04,
+      "centroidHz": 237,
+      "highRatio": 0.0,
+      "lowRatio": 0.412,
+      "width": 0.031,
+      "meanPan": 0.494,
+      "panStd": 0.039,
+      "tail": 0.19,
+      "activeFrames": 41,
+      "swing": 0.118,
+      "jitter": 2.3,
+      "novelty": 0.76,
+      "flatness": 0.0291,
+      "pitchHz": 127.5,
+      "pitchRange": 2.6,
+      "wordsPerSec": 1.02
+     }
     },
     {
      "id": "voc-ph-027",
      "sound": "lights_in_the_sky_voc_ph_027",
      "kind": "ph",
      "file": "voc/voc-ph-027.wav",
-     "startSeconds": 199.14,
+     "startSeconds": 198.08,
      "endSeconds": 200.22,
-     "seconds": 1.08,
+     "seconds": 2.14,
      "startBar": 46,
-     "bars": 0.248,
+     "bars": 0.49,
      "section": "Chorus 2",
-     "rmsDb": -35.5,
-     "peakDb": -19.59,
-     "transcript": "you,",
+     "rmsDb": -35.96,
+     "peakDb": -19.4,
+     "transcript": "side you",
      "words": [
+      {
+       "start": 198.18,
+       "end": 198.94,
+       "word": "side"
+      },
       {
        "start": 199.24,
        "end": 200.12,
-       "word": "you,"
+       "word": "you"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0158,
+      "peak": 0.105,
+      "clipped": 0.0,
+      "crest": 6.64,
+      "onsetsPerSec": 0.93,
+      "centroidHz": 319,
+      "highRatio": 0.016,
+      "lowRatio": 0.001,
+      "width": 0.017,
+      "meanPan": 0.42,
+      "panStd": 0.055,
+      "tail": 0.999,
+      "activeFrames": 54,
+      "swing": 0.108,
+      "jitter": 24.5,
+      "novelty": 0.427,
+      "flatness": 0.0598,
+      "pitchHz": 174.3,
+      "pitchRange": 0.4,
+      "wordsPerSec": 0.93
+     }
     },
     {
      "id": "voc-ph-028",
      "sound": "lights_in_the_sky_voc_ph_028",
      "kind": "ph",
      "file": "voc/voc-ph-028.wav",
-     "startSeconds": 203.26,
-     "endSeconds": 205.08,
-     "seconds": 1.82,
-     "startBar": 47,
-     "bars": 0.417,
+     "startSeconds": 200.02,
+     "endSeconds": 200.86,
+     "seconds": 0.84,
+     "startBar": 46,
+     "bars": 0.193,
      "section": "Chorus 2",
-     "rmsDb": -30.28,
-     "peakDb": -18.74,
-     "transcript": "it's in the sky",
+     "rmsDb": -39.6,
+     "peakDb": -24.58,
+     "transcript": "It's",
      "words": [
       {
-       "start": 203.36,
-       "end": 203.66,
-       "word": "it's"
-      },
+       "start": 200.12,
+       "end": 200.76,
+       "word": "It's"
+      }
+     ],
+     "metrics": {
+      "rms": 0.0103,
+      "peak": 0.054,
+      "clipped": 0.0,
+      "crest": 5.23,
+      "onsetsPerSec": 1.19,
+      "centroidHz": 214,
+      "highRatio": 0.0,
+      "lowRatio": 0.0,
+      "width": 0.023,
+      "meanPan": 0.394,
+      "panStd": 0.05,
+      "tail": 0.0,
+      "activeFrames": 26,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.169,
+      "flatness": 0.0736,
+      "pitchHz": 176.1,
+      "pitchRange": 0.3,
+      "wordsPerSec": 1.19
+     }
+    },
+    {
+     "id": "voc-ph-029",
+     "sound": "lights_in_the_sky_voc_ph_029",
+     "kind": "ph",
+     "file": "voc/voc-ph-029.wav",
+     "startSeconds": 203.56,
+     "endSeconds": 205.08,
+     "seconds": 1.52,
+     "startBar": 47,
+     "bars": 0.348,
+     "section": "Chorus 2",
+     "rmsDb": -29.96,
+     "peakDb": -18.74,
+     "transcript": "in the sky",
+     "words": [
       {
        "start": 203.66,
        "end": 203.96,
@@ -2738,13 +6144,35 @@
        "end": 204.98,
        "word": "sky"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0315,
+      "peak": 0.115,
+      "clipped": 0.0,
+      "crest": 3.66,
+      "onsetsPerSec": 3.95,
+      "centroidHz": 294,
+      "highRatio": 0.009,
+      "lowRatio": 0.175,
+      "width": 0.014,
+      "meanPan": 0.53,
+      "panStd": 0.036,
+      "tail": 0.216,
+      "activeFrames": 64,
+      "swing": 0.0,
+      "jitter": 78.1,
+      "novelty": 1.34,
+      "flatness": 0.0361,
+      "pitchHz": 132.0,
+      "pitchRange": 5.4,
+      "wordsPerSec": 1.97
+     }
     },
     {
-     "id": "voc-ph-029",
-     "sound": "lights_in_the_sky_voc_ph_029",
+     "id": "voc-ph-030",
+     "sound": "lights_in_the_sky_voc_ph_030",
      "kind": "ph",
-     "file": "voc/voc-ph-029.wav",
+     "file": "voc/voc-ph-030.wav",
      "startSeconds": 206.66,
      "endSeconds": 209.18,
      "seconds": 2.52,
@@ -2765,35 +6193,79 @@
        "end": 209.08,
        "word": "goodbye"
       }
-     ]
-    },
-    {
-     "id": "voc-ph-030",
-     "sound": "lights_in_the_sky_voc_ph_030",
-     "kind": "ph",
-     "file": "voc/voc-ph-030.wav",
-     "startSeconds": 209.26,
-     "endSeconds": 210.16,
-     "seconds": 0.9,
-     "startBar": 48,
-     "bars": 0.206,
-     "section": "Chorus 2",
-     "rmsDb": -34.31,
-     "peakDb": -22.24,
-     "transcript": "And",
-     "words": [
-      {
-       "start": 209.36,
-       "end": 210.06,
-       "word": "And"
-      }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0349,
+      "peak": 0.139,
+      "clipped": 0.0,
+      "crest": 3.97,
+      "onsetsPerSec": 7.94,
+      "centroidHz": 323,
+      "highRatio": 0.001,
+      "lowRatio": 0.056,
+      "width": 0.022,
+      "meanPan": 0.513,
+      "panStd": 0.058,
+      "tail": 0.658,
+      "activeFrames": 104,
+      "swing": 0.0,
+      "jitter": 89.8,
+      "novelty": 1.383,
+      "flatness": 0.0255,
+      "pitchHz": 145.5,
+      "pitchRange": 11.8,
+      "wordsPerSec": 0.79
+     }
     },
     {
      "id": "voc-ph-031",
      "sound": "lights_in_the_sky_voc_ph_031",
      "kind": "ph",
      "file": "voc/voc-ph-031.wav",
+     "startSeconds": 208.98,
+     "endSeconds": 210.16,
+     "seconds": 1.18,
+     "startBar": 48,
+     "bars": 0.27,
+     "section": "Chorus 2",
+     "rmsDb": -33.52,
+     "peakDb": -19.05,
+     "transcript": "And",
+     "words": [
+      {
+       "start": 209.08,
+       "end": 210.06,
+       "word": "And"
+      }
+     ],
+     "metrics": {
+      "rms": 0.0207,
+      "peak": 0.106,
+      "clipped": 0.0,
+      "crest": 5.11,
+      "onsetsPerSec": 0.0,
+      "centroidHz": 374,
+      "highRatio": 0.002,
+      "lowRatio": 0.368,
+      "width": 0.037,
+      "meanPan": 0.492,
+      "panStd": 0.035,
+      "tail": 0.023,
+      "activeFrames": 49,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.748,
+      "flatness": 0.0345,
+      "pitchHz": 131.2,
+      "pitchRange": 1.4,
+      "wordsPerSec": 0.85
+     }
+    },
+    {
+     "id": "voc-ph-032",
+     "sound": "lights_in_the_sky_voc_ph_032",
+     "kind": "ph",
+     "file": "voc/voc-ph-032.wav",
      "startSeconds": 212.36,
      "endSeconds": 213.26,
      "seconds": 0.9,
@@ -2809,29 +6281,73 @@
        "end": 213.16,
        "word": "stay"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0214,
+      "peak": 0.077,
+      "clipped": 0.0,
+      "crest": 3.59,
+      "onsetsPerSec": 1.11,
+      "centroidHz": 603,
+      "highRatio": 0.065,
+      "lowRatio": 0.135,
+      "width": 0.012,
+      "meanPan": 0.535,
+      "panStd": 0.038,
+      "tail": 0.138,
+      "activeFrames": 37,
+      "swing": 0.0,
+      "jitter": 0.0,
+      "novelty": 0.856,
+      "flatness": 0.0481,
+      "pitchHz": 142.7,
+      "pitchRange": 5.7,
+      "wordsPerSec": 1.11
+     }
     },
     {
-     "id": "voc-ph-032",
-     "sound": "lights_in_the_sky_voc_ph_032",
+     "id": "voc-ph-033",
+     "sound": "lights_in_the_sky_voc_ph_033",
      "kind": "ph",
-     "file": "voc/voc-ph-032.wav",
+     "file": "voc/voc-ph-033.wav",
      "startSeconds": 216.53,
-     "endSeconds": 217.47,
-     "seconds": 0.94,
+     "endSeconds": 217.45,
+     "seconds": 0.92,
      "startBar": 50,
-     "bars": 0.215,
+     "bars": 0.211,
      "section": "End",
-     "rmsDb": -39.2,
+     "rmsDb": -39.43,
      "peakDb": -21.73,
      "transcript": "you",
      "words": [
       {
        "start": 216.63,
-       "end": 217.37,
+       "end": 217.35,
        "word": "you"
       }
-     ]
+     ],
+     "metrics": {
+      "rms": 0.0106,
+      "peak": 0.079,
+      "clipped": 0.0,
+      "crest": 7.43,
+      "onsetsPerSec": 1.09,
+      "centroidHz": 253,
+      "highRatio": 0.001,
+      "lowRatio": 0.001,
+      "width": 0.016,
+      "meanPan": 0.456,
+      "panStd": 0.048,
+      "tail": 0.778,
+      "activeFrames": 18,
+      "swing": 0.173,
+      "jitter": 0.0,
+      "novelty": 1.394,
+      "flatness": 0.082,
+      "pitchHz": 174.3,
+      "pitchRange": 0.2,
+      "wordsPerSec": 1.09
+     }
     }
    ]
   }

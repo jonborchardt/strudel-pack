@@ -5,6 +5,7 @@
  "song": {
   "id": "discipline",
   "title": "Discipline",
+  "album": "The Slip",
   "bpm": 122.0,
   "beats_per_bar": 4.0,
   "markers": [
@@ -1361,99 +1362,115 @@
   },
   "discipline_bv_ph_001": {
    "sound": "bv:118",
-   "bars": 0.64
+   "bars": 0.579
   },
   "discipline_bv_ph_002": {
    "sound": "bv:119",
-   "bars": 0.58
+   "bars": 1.352
   },
   "discipline_bv_ph_003": {
    "sound": "bv:120",
-   "bars": 2.786
+   "bars": 1.891
   },
   "discipline_bv_ph_004": {
    "sound": "bv:121",
-   "bars": 3.213
+   "bars": 4.158
   },
   "discipline_bv_ph_005": {
    "sound": "bv:122",
-   "bars": 0.62
+   "bars": 0.874
   },
   "discipline_bv_ph_006": {
    "sound": "bv:123",
-   "bars": 2.298
+   "bars": 1.769
   },
   "discipline_bv_ph_007": {
    "sound": "bv:124",
-   "bars": 0.651
+   "bars": 0.579
   },
   "discipline_bv_ph_008": {
    "sound": "bv:125",
-   "bars": 2.582
+   "bars": 0.63
   },
   "discipline_bv_ph_009": {
    "sound": "bv:126",
-   "bars": 0.732
+   "bars": 2.46
   },
   "discipline_bv_ph_010": {
    "sound": "bv:127",
-   "bars": 2.074
+   "bars": 1.322
   },
   "discipline_bv_ph_011": {
    "sound": "bv:128",
-   "bars": 1.393
+   "bars": 1.82
   },
   "discipline_bv_ph_012": {
    "sound": "bv:129",
-   "bars": 2.074
+   "bars": 0.661
   },
   "discipline_bv_ph_013": {
    "sound": "bv:130",
-   "bars": 0.559
+   "bars": 0.417
   },
   "discipline_bv_ph_014": {
    "sound": "bv:131",
-   "bars": 2.145
+   "bars": 2.41
   },
   "discipline_bv_ph_015": {
    "sound": "bv:132",
-   "bars": 0.59
+   "bars": 0.458
   },
   "discipline_bv_ph_016": {
    "sound": "bv:133",
-   "bars": 0.275
+   "bars": 2.043
   },
   "discipline_bv_ph_017": {
    "sound": "bv:134",
-   "bars": 1.962
+   "bars": 0.508
   },
   "discipline_bv_ph_018": {
    "sound": "bv:135",
-   "bars": 0.437
+   "bars": 2.887
   },
   "discipline_bv_ph_019": {
    "sound": "bv:136",
-   "bars": 1.861
+   "bars": 0.315
   },
   "discipline_bv_ph_020": {
    "sound": "bv:137",
-   "bars": 0.681
+   "bars": 2.104
   },
   "discipline_bv_ph_021": {
    "sound": "bv:138",
-   "bars": 3.741
+   "bars": 0.397
   },
   "discipline_bv_ph_022": {
    "sound": "bv:139",
-   "bars": 0.874
+   "bars": 0.193
   },
   "discipline_bv_ph_023": {
    "sound": "bv:140",
-   "bars": 1.911
+   "bars": 2.105
   },
   "discipline_bv_ph_024": {
    "sound": "bv:141",
-   "bars": 3.528
+   "bars": 0.437
+  },
+  "discipline_bv_ph_025": {
+   "sound": "bv:142",
+   "bars": 2.013
+  },
+  "discipline_bv_ph_026": {
+   "sound": "bv:143",
+   "bars": 0.569
+  },
+  "discipline_bv_ph_027": {
+   "sound": "bv:144",
+   "bars": 1.007
+  },
+  "discipline_bv_ph_028": {
+   "sound": "bv:145",
+   "bars": 1.952
   },
   "discipline_drums_l1_001": {
    "sound": "drums:0",
@@ -2979,121 +2996,241 @@
    "sound": "lead:115",
    "bars": 4
   },
-  "discipline_lead_hit_001": {
+  "discipline_lead_ph_001": {
    "sound": "lead:116",
-   "bars": 0.745
+   "bars": 0.488
   },
-  "discipline_lead_hit_002": {
+  "discipline_lead_ph_002": {
    "sound": "lead:117",
-   "bars": 6.072
+   "bars": 0.956
   },
-  "discipline_lead_hit_003": {
+  "discipline_lead_ph_003": {
    "sound": "lead:118",
-   "bars": 3.241
+   "bars": 2.847
   },
-  "discipline_lead_hit_004": {
+  "discipline_lead_ph_004": {
    "sound": "lead:119",
-   "bars": 5.645
+   "bars": 0.895
   },
-  "discipline_lead_hit_005": {
+  "discipline_lead_ph_005": {
    "sound": "lead:120",
-   "bars": 9.193
+   "bars": 2.338
   },
-  "discipline_lead_hit_006": {
+  "discipline_lead_ph_006": {
    "sound": "lead:121",
-   "bars": 0.374
+   "bars": 1.027
   },
-  "discipline_lead_hit_007": {
+  "discipline_lead_ph_007": {
    "sound": "lead:122",
-   "bars": 1.355
+   "bars": 2.033
   },
-  "discipline_lead_hit_008": {
+  "discipline_lead_ph_008": {
    "sound": "lead:123",
-   "bars": 1.655
+   "bars": 1.128
   },
-  "discipline_lead_hit_009": {
+  "discipline_lead_ph_009": {
    "sound": "lead:124",
-   "bars": 3.469
+   "bars": 1.454
   },
-  "discipline_lead_hit_010": {
+  "discipline_lead_ph_010": {
    "sound": "lead:125",
-   "bars": 0.196
+   "bars": 0.59
   },
-  "discipline_lead_hit_011": {
+  "discipline_lead_ph_011": {
    "sound": "lead:126",
-   "bars": 4.049
+   "bars": 1.311
   },
-  "discipline_lead_hit_012": {
+  "discipline_lead_ph_012": {
    "sound": "lead:127",
-   "bars": 1.644
+   "bars": 1.505
   },
-  "discipline_lead_hit_013": {
+  "discipline_lead_ph_013": {
    "sound": "lead:128",
-   "bars": 1.375
+   "bars": 0.895
   },
-  "discipline_lead_hit_014": {
+  "discipline_lead_ph_014": {
    "sound": "lead:129",
-   "bars": 9.508
+   "bars": 1.179
   },
-  "discipline_lead_hit_015": {
+  "discipline_lead_ph_015": {
    "sound": "lead:130",
-   "bars": 1.639
+   "bars": 0.468
   },
-  "discipline_lead_hit_016": {
+  "discipline_lead_ph_016": {
    "sound": "lead:131",
-   "bars": 1.421
+   "bars": 0.61
   },
-  "discipline_lead_hit_017": {
+  "discipline_lead_ph_017": {
    "sound": "lead:132",
-   "bars": 1.888
+   "bars": 1.25
   },
-  "discipline_lead_hit_018": {
+  "discipline_lead_ph_018": {
    "sound": "lead:133",
-   "bars": 3.739
+   "bars": 0.793
   },
-  "discipline_lead_hit_019": {
+  "discipline_lead_ph_019": {
    "sound": "lead:134",
-   "bars": 1.406
+   "bars": 0.722
   },
-  "discipline_lead_hit_020": {
+  "discipline_lead_ph_020": {
    "sound": "lead:135",
-   "bars": 0.221
+   "bars": 0.915
   },
-  "discipline_lead_hit_021": {
+  "discipline_lead_ph_021": {
    "sound": "lead:136",
-   "bars": 1.955
+   "bars": 0.722
   },
-  "discipline_lead_hit_022": {
+  "discipline_lead_ph_022": {
    "sound": "lead:137",
-   "bars": 2.951
+   "bars": 0.854
   },
-  "discipline_lead_hit_023": {
+  "discipline_lead_ph_023": {
    "sound": "lead:138",
-   "bars": 2.265
+   "bars": 1.942
   },
-  "discipline_lead_hit_024": {
+  "discipline_lead_ph_024": {
    "sound": "lead:139",
-   "bars": 3.093
+   "bars": 1.825
   },
-  "discipline_lead_hit_025": {
+  "discipline_lead_ph_025": {
    "sound": "lead:140",
-   "bars": 4.405
+   "bars": 0.407
   },
-  "discipline_lead_hit_026": {
+  "discipline_lead_ph_026": {
    "sound": "lead:141",
-   "bars": 1.177
+   "bars": 0.671
   },
-  "discipline_lead_hit_027": {
+  "discipline_lead_ph_027": {
    "sound": "lead:142",
-   "bars": 1.888
+   "bars": 0.447
   },
-  "discipline_lead_hit_028": {
+  "discipline_lead_ph_028": {
    "sound": "lead:143",
-   "bars": 2.92
+   "bars": 0.681
   },
-  "discipline_lead_hit_029": {
+  "discipline_lead_ph_029": {
    "sound": "lead:144",
-   "bars": 6.311
+   "bars": 0.335
+  },
+  "discipline_lead_ph_030": {
+   "sound": "lead:145",
+   "bars": 0.773
+  },
+  "discipline_lead_ph_031": {
+   "sound": "lead:146",
+   "bars": 0.335
+  },
+  "discipline_lead_ph_032": {
+   "sound": "lead:147",
+   "bars": 0.742
+  },
+  "discipline_lead_ph_033": {
+   "sound": "lead:148",
+   "bars": 0.864
+  },
+  "discipline_lead_ph_034": {
+   "sound": "lead:149",
+   "bars": 0.905
+  },
+  "discipline_lead_ph_035": {
+   "sound": "lead:150",
+   "bars": 1.225
+  },
+  "discipline_lead_ph_036": {
+   "sound": "lead:151",
+   "bars": 0.305
+  },
+  "discipline_lead_ph_037": {
+   "sound": "lead:152",
+   "bars": 0.803
+  },
+  "discipline_lead_ph_038": {
+   "sound": "lead:153",
+   "bars": 1.128
+  },
+  "discipline_lead_ph_039": {
+   "sound": "lead:154",
+   "bars": 1.251
+  },
+  "discipline_lead_ph_040": {
+   "sound": "lead:155",
+   "bars": 0.783
+  },
+  "discipline_lead_ph_041": {
+   "sound": "lead:156",
+   "bars": 2.013
+  },
+  "discipline_lead_ph_042": {
+   "sound": "lead:157",
+   "bars": 0.742
+  },
+  "discipline_lead_ph_043": {
+   "sound": "lead:158",
+   "bars": 0.518
+  },
+  "discipline_lead_ph_044": {
+   "sound": "lead:159",
+   "bars": 0.681
+  },
+  "discipline_lead_ph_045": {
+   "sound": "lead:160",
+   "bars": 0.498
+  },
+  "discipline_lead_ph_046": {
+   "sound": "lead:161",
+   "bars": 0.793
+  },
+  "discipline_lead_ph_047": {
+   "sound": "lead:162",
+   "bars": 2.735
+  },
+  "discipline_lead_ph_048": {
+   "sound": "lead:163",
+   "bars": 0.417
+  },
+  "discipline_lead_ph_049": {
+   "sound": "lead:164",
+   "bars": 1.911
+  },
+  "discipline_lead_ph_050": {
+   "sound": "lead:165",
+   "bars": 2.054
+  },
+  "discipline_lead_ph_051": {
+   "sound": "lead:166",
+   "bars": 0.773
+  },
+  "discipline_lead_ph_052": {
+   "sound": "lead:167",
+   "bars": 0.905
+  },
+  "discipline_lead_ph_053": {
+   "sound": "lead:168",
+   "bars": 3.711
+  },
+  "discipline_lead_ph_054": {
+   "sound": "lead:169",
+   "bars": 0.854
+  },
+  "discipline_lead_ph_055": {
+   "sound": "lead:170",
+   "bars": 1.728
+  },
+  "discipline_lead_ph_056": {
+   "sound": "lead:171",
+   "bars": 2.267
+  },
+  "discipline_lead_ph_057": {
+   "sound": "lead:172",
+   "bars": 0.559
+  },
+  "discipline_lead_ph_058": {
+   "sound": "lead:173",
+   "bars": 3.558
+  },
+  "discipline_lead_ph_059": {
+   "sound": "lead:174",
+   "bars": 2.328
   },
   "discipline_lo_tone_l1_001": {
    "sound": "lo-tone:0",

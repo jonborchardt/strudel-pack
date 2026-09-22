@@ -1918,15 +1918,7 @@
   "lv/lv-ph-042.wav",
   "lv/lv-ph-043.wav",
   "lv/lv-ph-044.wav",
-  "lv/lv-ph-045.wav",
-  "lv/lv-ph-046.wav",
-  "lv/lv-ph-047.wav",
-  "lv/lv-ph-048.wav",
-  "lv/lv-ph-049.wav",
-  "lv/lv-ph-050.wav",
-  "lv/lv-ph-051.wav",
-  "lv/lv-ph-052.wav",
-  "lv/lv-ph-053.wav"
+  "lv/lv-ph-045.wav"
  ],
  "demon_seed_lv_l1": [
   "lv/lv-l1-001.wav",
@@ -2058,15 +2050,7 @@
   "lv/lv-ph-042.wav",
   "lv/lv-ph-043.wav",
   "lv/lv-ph-044.wav",
-  "lv/lv-ph-045.wav",
-  "lv/lv-ph-046.wav",
-  "lv/lv-ph-047.wav",
-  "lv/lv-ph-048.wav",
-  "lv/lv-ph-049.wav",
-  "lv/lv-ph-050.wav",
-  "lv/lv-ph-051.wav",
-  "lv/lv-ph-052.wav",
-  "lv/lv-ph-053.wav"
+  "lv/lv-ph-045.wav"
  ],
  "demon_seed_lv_l1_001": "lv/lv-l1-001.wav",
  "demon_seed_lv_l1_002": "lv/lv-l1-002.wav",
@@ -2192,14 +2176,6 @@
  "demon_seed_lv_ph_043": "lv/lv-ph-043.wav",
  "demon_seed_lv_ph_044": "lv/lv-ph-044.wav",
  "demon_seed_lv_ph_045": "lv/lv-ph-045.wav",
- "demon_seed_lv_ph_046": "lv/lv-ph-046.wav",
- "demon_seed_lv_ph_047": "lv/lv-ph-047.wav",
- "demon_seed_lv_ph_048": "lv/lv-ph-048.wav",
- "demon_seed_lv_ph_049": "lv/lv-ph-049.wav",
- "demon_seed_lv_ph_050": "lv/lv-ph-050.wav",
- "demon_seed_lv_ph_051": "lv/lv-ph-051.wav",
- "demon_seed_lv_ph_052": "lv/lv-ph-052.wav",
- "demon_seed_lv_ph_053": "lv/lv-ph-053.wav",
  "demon_seed_pluck_synth": [],
  "demon_seed_strings": [
   "strings/strings-l1-001.wav",

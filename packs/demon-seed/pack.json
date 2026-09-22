@@ -5,6 +5,7 @@
  "song": {
   "id": "demon-seed",
   "title": "Demon Seed",
+  "album": "The Slip",
   "bpm": 132.0,
   "beats_per_bar": 6.0,
   "markers": [
@@ -2689,7 +2690,7 @@
   },
   "demon_seed_lv_ph_007": {
    "sound": "lv:85",
-   "bars": 0.337
+   "bars": 0.33
   },
   "demon_seed_lv_ph_008": {
    "sound": "lv:86",
@@ -2705,7 +2706,7 @@
   },
   "demon_seed_lv_ph_011": {
    "sound": "lv:89",
-   "bars": 0.301
+   "bars": 0.213
   },
   "demon_seed_lv_ph_012": {
    "sound": "lv:90",
@@ -2729,151 +2730,119 @@
   },
   "demon_seed_lv_ph_017": {
    "sound": "lv:95",
-   "bars": 0.953
+   "bars": 0.719
   },
   "demon_seed_lv_ph_018": {
    "sound": "lv:96",
-   "bars": 0.374
+   "bars": 0.528
   },
   "demon_seed_lv_ph_019": {
    "sound": "lv:97",
-   "bars": 0.447
+   "bars": 0.235
   },
   "demon_seed_lv_ph_020": {
    "sound": "lv:98",
-   "bars": 0.425
+   "bars": 0.315
   },
   "demon_seed_lv_ph_021": {
    "sound": "lv:99",
-   "bars": 0.293
+   "bars": 0.396
   },
   "demon_seed_lv_ph_022": {
    "sound": "lv:100",
-   "bars": 0.418
+   "bars": 0.748
   },
   "demon_seed_lv_ph_023": {
    "sound": "lv:101",
-   "bars": 1.148
+   "bars": 0.396
   },
   "demon_seed_lv_ph_024": {
    "sound": "lv:102",
-   "bars": 0.22
+   "bars": 0.616
   },
   "demon_seed_lv_ph_025": {
    "sound": "lv:103",
-   "bars": 0.279
+   "bars": 0.55
   },
   "demon_seed_lv_ph_026": {
    "sound": "lv:104",
-   "bars": 0.55
+   "bars": 0.557
   },
   "demon_seed_lv_ph_027": {
    "sound": "lv:105",
-   "bars": 0.865
+   "bars": 0.521
   },
   "demon_seed_lv_ph_028": {
    "sound": "lv:106",
-   "bars": 0.396
+   "bars": 0.499
   },
   "demon_seed_lv_ph_029": {
    "sound": "lv:107",
-   "bars": 0.352
+   "bars": 0.359
   },
   "demon_seed_lv_ph_030": {
    "sound": "lv:108",
-   "bars": 0.396
+   "bars": 0.176
   },
   "demon_seed_lv_ph_031": {
    "sound": "lv:109",
-   "bars": 0.301
+   "bars": 0.337
   },
   "demon_seed_lv_ph_032": {
    "sound": "lv:110",
-   "bars": 0.293
+   "bars": 0.169
   },
   "demon_seed_lv_ph_033": {
    "sound": "lv:111",
-   "bars": 0.183
+   "bars": 0.073
   },
   "demon_seed_lv_ph_034": {
    "sound": "lv:112",
-   "bars": 0.345
+   "bars": 0.279
   },
   "demon_seed_lv_ph_035": {
    "sound": "lv:113",
-   "bars": 0.286
+   "bars": 0.44
   },
   "demon_seed_lv_ph_036": {
    "sound": "lv:114",
-   "bars": 0.073
+   "bars": 0.821
   },
   "demon_seed_lv_ph_037": {
    "sound": "lv:115",
-   "bars": 0.535
+   "bars": 0.264
   },
   "demon_seed_lv_ph_038": {
    "sound": "lv:116",
-   "bars": 0.293
+   "bars": 0.733
   },
   "demon_seed_lv_ph_039": {
    "sound": "lv:117",
-   "bars": 0.433
+   "bars": 0.88
   },
   "demon_seed_lv_ph_040": {
    "sound": "lv:118",
-   "bars": 0.609
+   "bars": 1.027
   },
   "demon_seed_lv_ph_041": {
    "sound": "lv:119",
-   "bars": 0.308
+   "bars": 1.555
   },
   "demon_seed_lv_ph_042": {
    "sound": "lv:120",
-   "bars": 0.249
+   "bars": 1.635
   },
   "demon_seed_lv_ph_043": {
    "sound": "lv:121",
-   "bars": 0.785
+   "bars": 0.323
   },
   "demon_seed_lv_ph_044": {
    "sound": "lv:122",
-   "bars": 0.381
+   "bars": 0.499
   },
   "demon_seed_lv_ph_045": {
    "sound": "lv:123",
-   "bars": 0.733
-  },
-  "demon_seed_lv_ph_046": {
-   "sound": "lv:124",
-   "bars": 0.374
-  },
-  "demon_seed_lv_ph_047": {
-   "sound": "lv:125",
-   "bars": 0.777
-  },
-  "demon_seed_lv_ph_048": {
-   "sound": "lv:126",
-   "bars": 1.569
-  },
-  "demon_seed_lv_ph_049": {
-   "sound": "lv:127",
-   "bars": 1.643
-  },
-  "demon_seed_lv_ph_050": {
-   "sound": "lv:128",
-   "bars": 0.161
-  },
-  "demon_seed_lv_ph_051": {
-   "sound": "lv:129",
-   "bars": 0.293
-  },
-  "demon_seed_lv_ph_052": {
-   "sound": "lv:130",
-   "bars": 0.55
-  },
-  "demon_seed_lv_ph_053": {
-   "sound": "lv:131",
-   "bars": 0.22
+   "bars": 0.11
   },
   "demon_seed_strings_l1_001": {
    "sound": "strings:0",

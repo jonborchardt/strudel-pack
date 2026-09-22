@@ -1,0 +1,1920 @@
+{
+ "deploy": false,
+ "license": "CC-BY-NC-SA-3.0",
+ "source": "Nine Inch Nails - Ghosts I-IV - 14 Ghosts II multitracks, 83 bpm, https://www.nin.com/",
+ "song": {
+  "id": "14-ghosts-ii",
+  "title": "14 Ghosts II",
+  "album": "Ghosts I-IV",
+  "bpm": 83.0,
+  "beats_per_bar": 4.0,
+  "markers": [
+   [
+    1,
+    "start bt"
+   ],
+   [
+    9,
+    "A 1"
+   ],
+   [
+    25,
+    "B"
+   ],
+   [
+    33,
+    "BFD"
+   ],
+   [
+    37,
+    "A 2"
+   ],
+   [
+    44,
+    "Adrian"
+   ],
+   [
+    49,
+    "B 2"
+   ],
+   [
+    57,
+    "Outro"
+   ],
+   [
+    65,
+    "Ruff end"
+   ]
+  ]
+ },
+ "samples": {
+  "14_ghosts_ii_ab_gtr_l1_001": {
+   "sound": "ab-gtr:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_002": {
+   "sound": "ab-gtr:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_003": {
+   "sound": "ab-gtr:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_004": {
+   "sound": "ab-gtr:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_005": {
+   "sound": "ab-gtr:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_006": {
+   "sound": "ab-gtr:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_007": {
+   "sound": "ab-gtr:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_008": {
+   "sound": "ab-gtr:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_009": {
+   "sound": "ab-gtr:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_010": {
+   "sound": "ab-gtr:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l1_011": {
+   "sound": "ab-gtr:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr_l2_001": {
+   "sound": "ab-gtr:11",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr_l2_002": {
+   "sound": "ab-gtr:12",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr_l2_003": {
+   "sound": "ab-gtr:13",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr_l4_001": {
+   "sound": "ab-gtr:14",
+   "bars": 4
+  },
+  "14_ghosts_ii_ab_gtr_l4_002": {
+   "sound": "ab-gtr:15",
+   "bars": 4
+  },
+  "14_ghosts_ii_ab_gtr2_l1_001": {
+   "sound": "ab-gtr2:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_002": {
+   "sound": "ab-gtr2:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_003": {
+   "sound": "ab-gtr2:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_004": {
+   "sound": "ab-gtr2:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_005": {
+   "sound": "ab-gtr2:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_006": {
+   "sound": "ab-gtr2:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_007": {
+   "sound": "ab-gtr2:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l1_008": {
+   "sound": "ab-gtr2:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_ab_gtr2_l2_001": {
+   "sound": "ab-gtr2:8",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr2_l2_002": {
+   "sound": "ab-gtr2:9",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr2_l2_003": {
+   "sound": "ab-gtr2:10",
+   "bars": 2
+  },
+  "14_ghosts_ii_ab_gtr2_l4_001": {
+   "sound": "ab-gtr2:11",
+   "bars": 4
+  },
+  "14_ghosts_ii_ab_gtr2_l4_002": {
+   "sound": "ab-gtr2:12",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l1_001": {
+   "sound": "ac-bass:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_002": {
+   "sound": "ac-bass:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_003": {
+   "sound": "ac-bass:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_004": {
+   "sound": "ac-bass:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_005": {
+   "sound": "ac-bass:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_006": {
+   "sound": "ac-bass:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_007": {
+   "sound": "ac-bass:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_008": {
+   "sound": "ac-bass:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_009": {
+   "sound": "ac-bass:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_010": {
+   "sound": "ac-bass:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_011": {
+   "sound": "ac-bass:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_012": {
+   "sound": "ac-bass:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_013": {
+   "sound": "ac-bass:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_014": {
+   "sound": "ac-bass:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_015": {
+   "sound": "ac-bass:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_016": {
+   "sound": "ac-bass:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_017": {
+   "sound": "ac-bass:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_018": {
+   "sound": "ac-bass:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_019": {
+   "sound": "ac-bass:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_020": {
+   "sound": "ac-bass:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_021": {
+   "sound": "ac-bass:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_022": {
+   "sound": "ac-bass:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l1_023": {
+   "sound": "ac-bass:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_l2_001": {
+   "sound": "ac-bass:23",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_002": {
+   "sound": "ac-bass:24",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_003": {
+   "sound": "ac-bass:25",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_004": {
+   "sound": "ac-bass:26",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_005": {
+   "sound": "ac-bass:27",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_006": {
+   "sound": "ac-bass:28",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_007": {
+   "sound": "ac-bass:29",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_008": {
+   "sound": "ac-bass:30",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_009": {
+   "sound": "ac-bass:31",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_010": {
+   "sound": "ac-bass:32",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_011": {
+   "sound": "ac-bass:33",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_012": {
+   "sound": "ac-bass:34",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l2_013": {
+   "sound": "ac-bass:35",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_l4_001": {
+   "sound": "ac-bass:36",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_002": {
+   "sound": "ac-bass:37",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_003": {
+   "sound": "ac-bass:38",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_004": {
+   "sound": "ac-bass:39",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_005": {
+   "sound": "ac-bass:40",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_006": {
+   "sound": "ac-bass:41",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_l4_007": {
+   "sound": "ac-bass:42",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l1_001": {
+   "sound": "ac-bass-di:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_002": {
+   "sound": "ac-bass-di:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_003": {
+   "sound": "ac-bass-di:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_004": {
+   "sound": "ac-bass-di:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_005": {
+   "sound": "ac-bass-di:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_006": {
+   "sound": "ac-bass-di:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_007": {
+   "sound": "ac-bass-di:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_008": {
+   "sound": "ac-bass-di:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_009": {
+   "sound": "ac-bass-di:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_010": {
+   "sound": "ac-bass-di:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_011": {
+   "sound": "ac-bass-di:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_012": {
+   "sound": "ac-bass-di:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_013": {
+   "sound": "ac-bass-di:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_014": {
+   "sound": "ac-bass-di:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_015": {
+   "sound": "ac-bass-di:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_016": {
+   "sound": "ac-bass-di:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_017": {
+   "sound": "ac-bass-di:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_018": {
+   "sound": "ac-bass-di:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_019": {
+   "sound": "ac-bass-di:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_020": {
+   "sound": "ac-bass-di:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_021": {
+   "sound": "ac-bass-di:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_022": {
+   "sound": "ac-bass-di:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l1_023": {
+   "sound": "ac-bass-di:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_ac_bass_di_l2_001": {
+   "sound": "ac-bass-di:23",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_002": {
+   "sound": "ac-bass-di:24",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_003": {
+   "sound": "ac-bass-di:25",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_004": {
+   "sound": "ac-bass-di:26",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_005": {
+   "sound": "ac-bass-di:27",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_006": {
+   "sound": "ac-bass-di:28",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_007": {
+   "sound": "ac-bass-di:29",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_008": {
+   "sound": "ac-bass-di:30",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_009": {
+   "sound": "ac-bass-di:31",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_010": {
+   "sound": "ac-bass-di:32",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_011": {
+   "sound": "ac-bass-di:33",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_012": {
+   "sound": "ac-bass-di:34",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l2_013": {
+   "sound": "ac-bass-di:35",
+   "bars": 2
+  },
+  "14_ghosts_ii_ac_bass_di_l4_001": {
+   "sound": "ac-bass-di:36",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_002": {
+   "sound": "ac-bass-di:37",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_003": {
+   "sound": "ac-bass-di:38",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_004": {
+   "sound": "ac-bass-di:39",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_005": {
+   "sound": "ac-bass-di:40",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_006": {
+   "sound": "ac-bass-di:41",
+   "bars": 4
+  },
+  "14_ghosts_ii_ac_bass_di_l4_007": {
+   "sound": "ac-bass-di:42",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l1_001": {
+   "sound": "drums:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_002": {
+   "sound": "drums:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_003": {
+   "sound": "drums:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_004": {
+   "sound": "drums:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_005": {
+   "sound": "drums:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_006": {
+   "sound": "drums:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_007": {
+   "sound": "drums:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_008": {
+   "sound": "drums:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_009": {
+   "sound": "drums:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_010": {
+   "sound": "drums:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_011": {
+   "sound": "drums:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_012": {
+   "sound": "drums:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_013": {
+   "sound": "drums:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_014": {
+   "sound": "drums:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_015": {
+   "sound": "drums:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_016": {
+   "sound": "drums:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_017": {
+   "sound": "drums:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_018": {
+   "sound": "drums:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_019": {
+   "sound": "drums:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_020": {
+   "sound": "drums:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_021": {
+   "sound": "drums:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_022": {
+   "sound": "drums:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_023": {
+   "sound": "drums:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_024": {
+   "sound": "drums:23",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_025": {
+   "sound": "drums:24",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_026": {
+   "sound": "drums:25",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_027": {
+   "sound": "drums:26",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_028": {
+   "sound": "drums:27",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_029": {
+   "sound": "drums:28",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_030": {
+   "sound": "drums:29",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_031": {
+   "sound": "drums:30",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l1_032": {
+   "sound": "drums:31",
+   "bars": 1
+  },
+  "14_ghosts_ii_drums_l2_001": {
+   "sound": "drums:32",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_002": {
+   "sound": "drums:33",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_003": {
+   "sound": "drums:34",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_004": {
+   "sound": "drums:35",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_005": {
+   "sound": "drums:36",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_006": {
+   "sound": "drums:37",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_007": {
+   "sound": "drums:38",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_008": {
+   "sound": "drums:39",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_009": {
+   "sound": "drums:40",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_010": {
+   "sound": "drums:41",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_011": {
+   "sound": "drums:42",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_012": {
+   "sound": "drums:43",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_013": {
+   "sound": "drums:44",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_014": {
+   "sound": "drums:45",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l2_015": {
+   "sound": "drums:46",
+   "bars": 2
+  },
+  "14_ghosts_ii_drums_l4_001": {
+   "sound": "drums:47",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_002": {
+   "sound": "drums:48",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_003": {
+   "sound": "drums:49",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_004": {
+   "sound": "drums:50",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_005": {
+   "sound": "drums:51",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_006": {
+   "sound": "drums:52",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_007": {
+   "sound": "drums:53",
+   "bars": 4
+  },
+  "14_ghosts_ii_drums_l4_008": {
+   "sound": "drums:54",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l1_001": {
+   "sound": "mando-drone:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_002": {
+   "sound": "mando-drone:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_003": {
+   "sound": "mando-drone:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_004": {
+   "sound": "mando-drone:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_005": {
+   "sound": "mando-drone:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_006": {
+   "sound": "mando-drone:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_007": {
+   "sound": "mando-drone:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_008": {
+   "sound": "mando-drone:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_009": {
+   "sound": "mando-drone:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_010": {
+   "sound": "mando-drone:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_011": {
+   "sound": "mando-drone:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_012": {
+   "sound": "mando-drone:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_013": {
+   "sound": "mando-drone:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_014": {
+   "sound": "mando-drone:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_015": {
+   "sound": "mando-drone:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_016": {
+   "sound": "mando-drone:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_017": {
+   "sound": "mando-drone:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_018": {
+   "sound": "mando-drone:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_019": {
+   "sound": "mando-drone:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_020": {
+   "sound": "mando-drone:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_021": {
+   "sound": "mando-drone:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_022": {
+   "sound": "mando-drone:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_023": {
+   "sound": "mando-drone:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_024": {
+   "sound": "mando-drone:23",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_025": {
+   "sound": "mando-drone:24",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_026": {
+   "sound": "mando-drone:25",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_027": {
+   "sound": "mando-drone:26",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l1_028": {
+   "sound": "mando-drone:27",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_drone_l2_001": {
+   "sound": "mando-drone:28",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_002": {
+   "sound": "mando-drone:29",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_003": {
+   "sound": "mando-drone:30",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_004": {
+   "sound": "mando-drone:31",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_005": {
+   "sound": "mando-drone:32",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_006": {
+   "sound": "mando-drone:33",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_007": {
+   "sound": "mando-drone:34",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_008": {
+   "sound": "mando-drone:35",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_009": {
+   "sound": "mando-drone:36",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_010": {
+   "sound": "mando-drone:37",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_011": {
+   "sound": "mando-drone:38",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l2_012": {
+   "sound": "mando-drone:39",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_drone_l4_001": {
+   "sound": "mando-drone:40",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_002": {
+   "sound": "mando-drone:41",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_003": {
+   "sound": "mando-drone:42",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_004": {
+   "sound": "mando-drone:43",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_005": {
+   "sound": "mando-drone:44",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_006": {
+   "sound": "mando-drone:45",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_drone_l4_007": {
+   "sound": "mando-drone:46",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_hi_l1_001": {
+   "sound": "mando-hi:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_hi_l1_002": {
+   "sound": "mando-hi:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_hi_l1_003": {
+   "sound": "mando-hi:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_hi_l1_004": {
+   "sound": "mando-hi:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_hi_l2_001": {
+   "sound": "mando-hi:4",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_hi_l4_001": {
+   "sound": "mando-hi:5",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_pluck_l1_001": {
+   "sound": "mando-pluck:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_002": {
+   "sound": "mando-pluck:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_003": {
+   "sound": "mando-pluck:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_004": {
+   "sound": "mando-pluck:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_005": {
+   "sound": "mando-pluck:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_006": {
+   "sound": "mando-pluck:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_007": {
+   "sound": "mando-pluck:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l1_008": {
+   "sound": "mando-pluck:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_pluck_l2_001": {
+   "sound": "mando-pluck:8",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_pluck_l2_002": {
+   "sound": "mando-pluck:9",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_pluck_l2_003": {
+   "sound": "mando-pluck:10",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_pluck_l4_001": {
+   "sound": "mando-pluck:11",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_pluck_l4_002": {
+   "sound": "mando-pluck:12",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_prog_l1_001": {
+   "sound": "mando-prog:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_002": {
+   "sound": "mando-prog:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_003": {
+   "sound": "mando-prog:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_004": {
+   "sound": "mando-prog:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_005": {
+   "sound": "mando-prog:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_006": {
+   "sound": "mando-prog:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_007": {
+   "sound": "mando-prog:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_008": {
+   "sound": "mando-prog:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_009": {
+   "sound": "mando-prog:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_010": {
+   "sound": "mando-prog:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_011": {
+   "sound": "mando-prog:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_012": {
+   "sound": "mando-prog:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_013": {
+   "sound": "mando-prog:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_014": {
+   "sound": "mando-prog:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_015": {
+   "sound": "mando-prog:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l1_016": {
+   "sound": "mando-prog:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_mando_prog_l2_001": {
+   "sound": "mando-prog:16",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l2_002": {
+   "sound": "mando-prog:17",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l2_003": {
+   "sound": "mando-prog:18",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l2_004": {
+   "sound": "mando-prog:19",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l2_005": {
+   "sound": "mando-prog:20",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l2_006": {
+   "sound": "mando-prog:21",
+   "bars": 2
+  },
+  "14_ghosts_ii_mando_prog_l4_001": {
+   "sound": "mando-prog:22",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_prog_l4_002": {
+   "sound": "mando-prog:23",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_prog_l4_003": {
+   "sound": "mando-prog:24",
+   "bars": 4
+  },
+  "14_ghosts_ii_mando_prog_l4_004": {
+   "sound": "mando-prog:25",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l1_001": {
+   "sound": "meta:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_002": {
+   "sound": "meta:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_003": {
+   "sound": "meta:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_004": {
+   "sound": "meta:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_005": {
+   "sound": "meta:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_006": {
+   "sound": "meta:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_007": {
+   "sound": "meta:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_008": {
+   "sound": "meta:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_009": {
+   "sound": "meta:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_010": {
+   "sound": "meta:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_011": {
+   "sound": "meta:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_012": {
+   "sound": "meta:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_013": {
+   "sound": "meta:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_014": {
+   "sound": "meta:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_015": {
+   "sound": "meta:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_016": {
+   "sound": "meta:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_017": {
+   "sound": "meta:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_018": {
+   "sound": "meta:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_019": {
+   "sound": "meta:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_020": {
+   "sound": "meta:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_021": {
+   "sound": "meta:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_022": {
+   "sound": "meta:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_023": {
+   "sound": "meta:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_024": {
+   "sound": "meta:23",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_025": {
+   "sound": "meta:24",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_026": {
+   "sound": "meta:25",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_027": {
+   "sound": "meta:26",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_028": {
+   "sound": "meta:27",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_029": {
+   "sound": "meta:28",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_030": {
+   "sound": "meta:29",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_031": {
+   "sound": "meta:30",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_032": {
+   "sound": "meta:31",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_033": {
+   "sound": "meta:32",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_034": {
+   "sound": "meta:33",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_035": {
+   "sound": "meta:34",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_036": {
+   "sound": "meta:35",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_037": {
+   "sound": "meta:36",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_038": {
+   "sound": "meta:37",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_039": {
+   "sound": "meta:38",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_040": {
+   "sound": "meta:39",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_041": {
+   "sound": "meta:40",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_042": {
+   "sound": "meta:41",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_043": {
+   "sound": "meta:42",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_044": {
+   "sound": "meta:43",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_045": {
+   "sound": "meta:44",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_046": {
+   "sound": "meta:45",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_047": {
+   "sound": "meta:46",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_048": {
+   "sound": "meta:47",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_049": {
+   "sound": "meta:48",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_050": {
+   "sound": "meta:49",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_051": {
+   "sound": "meta:50",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_052": {
+   "sound": "meta:51",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_053": {
+   "sound": "meta:52",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_054": {
+   "sound": "meta:53",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_055": {
+   "sound": "meta:54",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_056": {
+   "sound": "meta:55",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l1_057": {
+   "sound": "meta:56",
+   "bars": 1
+  },
+  "14_ghosts_ii_meta_l2_001": {
+   "sound": "meta:57",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_002": {
+   "sound": "meta:58",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_003": {
+   "sound": "meta:59",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_004": {
+   "sound": "meta:60",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_005": {
+   "sound": "meta:61",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_006": {
+   "sound": "meta:62",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_007": {
+   "sound": "meta:63",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_008": {
+   "sound": "meta:64",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_009": {
+   "sound": "meta:65",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_010": {
+   "sound": "meta:66",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_011": {
+   "sound": "meta:67",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_012": {
+   "sound": "meta:68",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_013": {
+   "sound": "meta:69",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_014": {
+   "sound": "meta:70",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_015": {
+   "sound": "meta:71",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_016": {
+   "sound": "meta:72",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_017": {
+   "sound": "meta:73",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_018": {
+   "sound": "meta:74",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_019": {
+   "sound": "meta:75",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_020": {
+   "sound": "meta:76",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_021": {
+   "sound": "meta:77",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_022": {
+   "sound": "meta:78",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_023": {
+   "sound": "meta:79",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_024": {
+   "sound": "meta:80",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_025": {
+   "sound": "meta:81",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_026": {
+   "sound": "meta:82",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l2_027": {
+   "sound": "meta:83",
+   "bars": 2
+  },
+  "14_ghosts_ii_meta_l4_001": {
+   "sound": "meta:84",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_002": {
+   "sound": "meta:85",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_003": {
+   "sound": "meta:86",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_004": {
+   "sound": "meta:87",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_005": {
+   "sound": "meta:88",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_006": {
+   "sound": "meta:89",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_007": {
+   "sound": "meta:90",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_008": {
+   "sound": "meta:91",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_009": {
+   "sound": "meta:92",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_010": {
+   "sound": "meta:93",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_011": {
+   "sound": "meta:94",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_012": {
+   "sound": "meta:95",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_013": {
+   "sound": "meta:96",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_l4_014": {
+   "sound": "meta:97",
+   "bars": 4
+  },
+  "14_ghosts_ii_meta_hit_001": {
+   "sound": "meta:98",
+   "bars": 31.839
+  },
+  "14_ghosts_ii_meta_hit_002": {
+   "sound": "meta:99",
+   "bars": 24.141
+  },
+  "14_ghosts_ii_meta_hit_003": {
+   "sound": "meta:100",
+   "bars": 1.14
+  },
+  "14_ghosts_ii_poly_l1_001": {
+   "sound": "poly:0",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_002": {
+   "sound": "poly:1",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_003": {
+   "sound": "poly:2",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_004": {
+   "sound": "poly:3",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_005": {
+   "sound": "poly:4",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_006": {
+   "sound": "poly:5",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_007": {
+   "sound": "poly:6",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_008": {
+   "sound": "poly:7",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_009": {
+   "sound": "poly:8",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_010": {
+   "sound": "poly:9",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_011": {
+   "sound": "poly:10",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_012": {
+   "sound": "poly:11",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_013": {
+   "sound": "poly:12",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_014": {
+   "sound": "poly:13",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_015": {
+   "sound": "poly:14",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_016": {
+   "sound": "poly:15",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_017": {
+   "sound": "poly:16",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_018": {
+   "sound": "poly:17",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_019": {
+   "sound": "poly:18",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_020": {
+   "sound": "poly:19",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_021": {
+   "sound": "poly:20",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_022": {
+   "sound": "poly:21",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_023": {
+   "sound": "poly:22",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_024": {
+   "sound": "poly:23",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_025": {
+   "sound": "poly:24",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_026": {
+   "sound": "poly:25",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_027": {
+   "sound": "poly:26",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_028": {
+   "sound": "poly:27",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_029": {
+   "sound": "poly:28",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_030": {
+   "sound": "poly:29",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_031": {
+   "sound": "poly:30",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_032": {
+   "sound": "poly:31",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_033": {
+   "sound": "poly:32",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_034": {
+   "sound": "poly:33",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_035": {
+   "sound": "poly:34",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_036": {
+   "sound": "poly:35",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_037": {
+   "sound": "poly:36",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_038": {
+   "sound": "poly:37",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_039": {
+   "sound": "poly:38",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_040": {
+   "sound": "poly:39",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_041": {
+   "sound": "poly:40",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_042": {
+   "sound": "poly:41",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_043": {
+   "sound": "poly:42",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_044": {
+   "sound": "poly:43",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_045": {
+   "sound": "poly:44",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_046": {
+   "sound": "poly:45",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_047": {
+   "sound": "poly:46",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_048": {
+   "sound": "poly:47",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_049": {
+   "sound": "poly:48",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_050": {
+   "sound": "poly:49",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_051": {
+   "sound": "poly:50",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_052": {
+   "sound": "poly:51",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_053": {
+   "sound": "poly:52",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_054": {
+   "sound": "poly:53",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_055": {
+   "sound": "poly:54",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_056": {
+   "sound": "poly:55",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_057": {
+   "sound": "poly:56",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_058": {
+   "sound": "poly:57",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_059": {
+   "sound": "poly:58",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l1_060": {
+   "sound": "poly:59",
+   "bars": 1
+  },
+  "14_ghosts_ii_poly_l2_001": {
+   "sound": "poly:60",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_002": {
+   "sound": "poly:61",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_003": {
+   "sound": "poly:62",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_004": {
+   "sound": "poly:63",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_005": {
+   "sound": "poly:64",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_006": {
+   "sound": "poly:65",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_007": {
+   "sound": "poly:66",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_008": {
+   "sound": "poly:67",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_009": {
+   "sound": "poly:68",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_010": {
+   "sound": "poly:69",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_011": {
+   "sound": "poly:70",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_012": {
+   "sound": "poly:71",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_013": {
+   "sound": "poly:72",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_014": {
+   "sound": "poly:73",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_015": {
+   "sound": "poly:74",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_016": {
+   "sound": "poly:75",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_017": {
+   "sound": "poly:76",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_018": {
+   "sound": "poly:77",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_019": {
+   "sound": "poly:78",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_020": {
+   "sound": "poly:79",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_021": {
+   "sound": "poly:80",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_022": {
+   "sound": "poly:81",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_023": {
+   "sound": "poly:82",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_024": {
+   "sound": "poly:83",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_025": {
+   "sound": "poly:84",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_026": {
+   "sound": "poly:85",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_027": {
+   "sound": "poly:86",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_028": {
+   "sound": "poly:87",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l2_029": {
+   "sound": "poly:88",
+   "bars": 2
+  },
+  "14_ghosts_ii_poly_l4_001": {
+   "sound": "poly:89",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_002": {
+   "sound": "poly:90",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_003": {
+   "sound": "poly:91",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_004": {
+   "sound": "poly:92",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_005": {
+   "sound": "poly:93",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_006": {
+   "sound": "poly:94",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_007": {
+   "sound": "poly:95",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_008": {
+   "sound": "poly:96",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_009": {
+   "sound": "poly:97",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_010": {
+   "sound": "poly:98",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_011": {
+   "sound": "poly:99",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_012": {
+   "sound": "poly:100",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_013": {
+   "sound": "poly:101",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_014": {
+   "sound": "poly:102",
+   "bars": 4
+  },
+  "14_ghosts_ii_poly_l4_015": {
+   "sound": "poly:103",
+   "bars": 4
+  }
+ }
+}
