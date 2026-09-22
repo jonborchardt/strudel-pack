@@ -49,7 +49,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
     bar = bar_seconds(song.bpm, song.beats_per_bar)
     use_voice = cfg.voice and voice.available()
     stems_out: list[dict[str, Any]] = []
-    sample_map: dict[str, Any] = {"_base": "./"}
+    sample_map: dict[str, Any] = {}  # no _base: strudel then resolves files against the JSON's own URL
     defs: dict[str, Any] = {}
 
     for stem in song.stems:
@@ -86,7 +86,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
                 end = min(ph["end"], duration)
                 add("ph", ph["start"], end, round((end - ph["start"]) / bar, 3), int(ph["start"] // bar) + 1,
                     transcript=ph["text"], words=ph["words"])
-        elif stem.role in HIT_ROLES:
+        if stem.role in HIT_ROLES and "ph" not in counters:  # wordless vocals (a "woo" track) still get their bursts
             raw = active_windows_to_regions(rms_db > cfg.threshold_db, frames, hop_frames, window_frames)
             merged = merge_regions(raw, round(sr * cfg.merge_gap_ms / 1000))
             kept, _ = partition_short_regions(merged, round(sr * cfg.minimum_region_ms / 1000))

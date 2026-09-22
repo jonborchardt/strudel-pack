@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "Packs" [ref=e3] [cursor=pointer]:
+      - /url: index.html
+    - link "Play" [ref=e4] [cursor=pointer]:
+      - /url: play.html
+    - link "INDEX.md" [ref=e5] [cursor=pointer]:
+      - /url: ../packs/INDEX.md
+  - heading "Packs" [level=1] [ref=e6]
+  - paragraph [ref=e7]: 1 packs · 1586 clips · 935 MB · built 2026-09-22T00:10:44+00:00
+  - 'textbox "filter clips: sound, role, section, transcript… (e.g. vocal ch1, drums l2)" [ref=e8]'
+  - group [ref=e10]:
+    - generic "Discipline · 122 bpm · 1586 clips · 935 MB · CC-BY-NC-SA-3.0 · 1586 shown" [ref=e11] [cursor=pointer]

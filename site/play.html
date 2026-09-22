@@ -22,7 +22,12 @@
     if (!ready) ready = initStrudel({ prebake: () => {} }); // only our packs, nothing from the strudel CDN
     await ready;
     const ticked = [...document.querySelectorAll('#packs input:checked')].map((x) => x.value);
-    for (const id of ticked) if (!loaded.has(id)) { await samples(`../packs/${id}/strudel.json`); loaded.add(id); }
+    for (const id of ticked) if (!loaded.has(id)) {
+      const base = new URL(`../packs/${id}/`, location.href).href; // explicit, so files resolve next to the JSON, not the page
+      const map = await fetch(`${base}strudel.json`).then((r) => r.json());
+      await samples(map, base);
+      loaded.add(id);
+    }
     return ticked;
   }
   async function play() {
