@@ -1,0 +1,92 @@
+"""The store counter: search packs/index.json and export chosen clips as a pack another repo can keep.
+
+An exported pack is the strudle-bench user-pack layout (one loose wav per sound, pack.json with license and
+`samples` definitions) plus a plain Strudel map (strudel.json) and the clips' index records (manifest.json).
+"""
+from __future__ import annotations
+
+import json
+import shutil
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+from . import __version__
+from .licensing import LICENSE
+
+NUMERIC = ("bpm", "bars", "seconds", "startBar", "rmsDb", "peakDb")
+COLUMNS = ("sound", "pack", "stem", "role", "kind", "bars", "seconds", "section", "rmsDb", "transcript")
+
+
+def load_index(packs_dir: Path) -> dict[str, Any]:
+    return json.loads((packs_dir / "index.json").read_text(encoding="utf-8"))
+
+
+def find(index: dict[str, Any], filters: dict[str, str], sort: str | None = None, desc: bool = False, limit: int = 0) -> list[dict[str, Any]]:
+    """Clip records matching every filter: numbers take `=`, `>x`, `<x`; text is a case-insensitive substring."""
+    def ok(c: dict[str, Any], key: str, want: str) -> bool:
+        v = c.get(key)
+        if key in NUMERIC:
+            if v is None:
+                return False
+            if want[:1] in "<>":
+                return v < float(want[1:]) if want[0] == "<" else v > float(want[1:])
+            return float(v) == float(want)
+        return want.lower() in str(v or "").lower()
+
+    out = [c for c in index["clips"] if all(ok(c, k, v) for k, v in filters.items())]
+    if sort:
+        out.sort(key=lambda c: (c.get(sort) is None, c.get(sort) if sort in NUMERIC else str(c.get(sort) or "")), reverse=desc)
+    return out[:limit] if limit else out
+
+
+def table(clips: list[dict[str, Any]], columns: tuple[str, ...] = COLUMNS) -> str:
+    rows = [columns] + [tuple("" if c.get(k) is None else str(c[k]) for k in columns) for c in clips]
+    widths = [min(max(len(r[i]) for r in rows), 60) for i in range(len(columns))]
+    return "\n".join("  ".join(v[:60].ljust(w) for v, w in zip(r, widths)).rstrip() for r in rows)
+
+
+def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, Any]], dest: Path, deploy: bool = False) -> dict[str, Any]:
+    """Copy `clips` into `dest` as one pack. Returns the manifest written there."""
+    if not clips:
+        raise ValueError("nothing to export")
+    dest.mkdir(parents=True, exist_ok=True)
+    songs = sorted({c["pack"] for c in clips})
+    packs = [p for p in index["packs"] if p["id"] in songs]
+    out_clips = []
+    for c in clips:
+        name = f"{c['sound']}.wav"
+        shutil.copyfile(packs_dir / c["file"], dest / name)
+        out_clips.append({**c, "file": name})
+    titles = ", ".join(p["title"] for p in packs)
+    pack = {
+        "deploy": deploy,
+        "license": LICENSE["license"],
+        "source": f"{LICENSE['attribution']} - {LICENSE['album']} multitracks ({titles}), {LICENSE['source_url']}; cut by strudle-pack",
+        "samples": {c["sound"]: {"bars": c["bars"]} for c in clips},
+    }
+    manifest = {
+        "packer": {"name": "strudle-pack", "version": __version__},
+        "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "license": LICENSE, "packs": packs, "clips": out_clips,
+    }
+    (dest / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8")
+    (dest / "strudel.json").write_text(json.dumps({c["sound"]: c["file"] for c in out_clips}, indent=1) + "\n", encoding="utf-8")
+    (dest / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    (dest / "LICENSE-ASSETS.md").write_text(f"""# Asset license
+
+This file covers the audio clips in this folder.
+
+- Songs: {titles}
+- Artist: {LICENSE['attribution']}
+- Album: {LICENSE['album']}
+- Source: {LICENSE['source_url']}
+- License: {LICENSE['license']} ({LICENSE['license_url']})
+- Attribution required: {LICENSE['attribution']}
+
+The clips are derivatives of the original multitrack release, cut on the bar grid or on detected activity, otherwise
+unprocessed. The source license is ShareAlike and NonCommercial: anything built from these clips carries the same terms
+and may not be used commercially. Attribute the artist. Provenance per clip (song, stem, bar, section, transcript) is in
+manifest.json.
+""", encoding="utf-8")
+    return manifest

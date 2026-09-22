@@ -40,6 +40,25 @@ def _log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
 
 
+def unchanged(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any] | None:
+    """The existing manifest when this song's pack was built from these very stems with this very config, else None.
+
+    So `build` can be re-run after dropping a new song folder into the source and only that song gets cut; the others
+    cost one sha256 pass over their stems. A changed stem, a renamed stem or a different config rebuilds the song."""
+    path = packs_dir / song.id / "manifest.json"
+    if not path.exists():
+        return None
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    if manifest.get("config") != json.loads(json.dumps(asdict(cfg))):
+        return None
+    built = {s["name"]: s["sha256"] for s in manifest.get("stems", [])}
+    if set(built) != {s.name for s in song.stems}:
+        return None
+    if any(built[s.name] != sha256(s.path) for s in song.stems):
+        return None
+    return manifest
+
+
 def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
     pack_dir = packs_dir / song.id
     if pack_dir.exists():

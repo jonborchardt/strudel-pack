@@ -1,14 +1,16 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import time
 from pathlib import Path
 
 from .index import build_index
-from .pack import BuildConfig, build_pack
+from .pack import BuildConfig, build_pack, unchanged
 from .server import serve
 from .source import find_songs
+from .store import COLUMNS, export_pack, find, load_index, table
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -20,6 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("source", type=Path, help="folder holding one subfolder per song (the NIN download)")
     b.add_argument("--out", type=Path, default=REPO / "packs")
     b.add_argument("--only", help="comma-separated song ids to build")
+    b.add_argument("--force", action="store_true", help="rebuild every song; without it a song whose stems and config match its manifest is kept")
     b.add_argument("--no-voice", action="store_true", help="skip transcription; vocal stems get hits instead of phrases")
     b.add_argument("--sizes", default="1,2,4", help="loop lengths in bars")
     b.add_argument("--threshold-db", type=float, default=-55.0)
@@ -28,6 +31,20 @@ def main(argv: list[str] | None = None) -> int:
     i.add_argument("--out", type=Path, default=REPO / "packs")
     s = sub.add_parser("serve", help="serve the repo so site/play.html can load the packs")
     s.add_argument("--port", type=int, default=8765)
+    q = sub.add_parser("find", help="search the catalog: packer find role=drums kind=l2 section=chorus --sort rmsDb --desc")
+    q.add_argument("filters", nargs="*", metavar="key=value",
+                   help=f"{', '.join(COLUMNS)}, startBar, peakDb; text is a substring, numbers take =, >x, <x")
+    q.add_argument("--sort", help="column to sort by")
+    q.add_argument("--desc", action="store_true", help="sort descending (loudest first: --sort rmsDb --desc)")
+    q.add_argument("--limit", type=int, default=50)
+    q.add_argument("--json", action="store_true", help="print the full records as JSON instead of a table")
+    q.add_argument("--packs", type=Path, default=REPO / "packs")
+    e = sub.add_parser("export", help="copy clips into a pack folder another repo can keep: packer export DEST sound... key=value...")
+    e.add_argument("dest", type=Path, help="the pack folder to write, e.g. ../strudle/samples/user/nin-slip")
+    e.add_argument("what", nargs="+", metavar="sound|key=value", help="sound names and/or find filters; all filters apply together")
+    e.add_argument("--deploy", action="store_true", help="pack.json deploy: true (ship with a strudle-bench Pages build)")
+    e.add_argument("--dry-run", action="store_true", help="list what would be copied and stop")
+    e.add_argument("--packs", type=Path, default=REPO / "packs")
     a = p.parse_args(argv)
 
     if a.cmd == "build":
@@ -44,19 +61,57 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         cfg = BuildConfig(sizes=tuple(int(x) for x in a.sizes.split(",")), threshold_db=a.threshold_db,
                           voice=not a.no_voice, whisper_model=a.whisper_model)
-        total_clips = total_bytes = 0
+        total_clips = total_bytes = built = 0
         for song in songs:
             t0 = time.time()
-            print(f"{song.id}: {song.title}, {song.bpm:g} bpm, {len(song.stems)} stems", file=sys.stderr)
-            m = build_pack(song, a.out, cfg)
+            m = None if a.force else unchanged(song, a.out, cfg)
+            if m is None:
+                print(f"{song.id}: {song.title}, {song.bpm:g} bpm, {len(song.stems)} stems", file=sys.stderr)
+                m = build_pack(song, a.out, cfg)
+                built += 1
+                print(f"{song.id}: {m['clipCount']} clips, {m['bytes'] / 1e6:.0f} MB, {time.time() - t0:.0f}s", file=sys.stderr)
+            else:
+                print(f"{song.id}: unchanged, kept ({m['clipCount']} clips)", file=sys.stderr)
             total_clips += m["clipCount"]
             total_bytes += m["bytes"]
-            print(f"{song.id}: {m['clipCount']} clips, {m['bytes'] / 1e6:.0f} MB, {time.time() - t0:.0f}s", file=sys.stderr)
         build_index(a.out)
-        print(f"total: {len(songs)} packs, {total_clips} clips, {total_bytes / 1e6:.0f} MB -> {a.out}", file=sys.stderr)
+        print(f"total: {len(songs)} packs ({built} built, {len(songs) - built} kept), {total_clips} clips, {total_bytes / 1e6:.0f} MB -> {a.out}", file=sys.stderr)
     elif a.cmd == "index":
         index = build_index(a.out)
         print(f"{len(index['packs'])} packs, {len(index['clips'])} clips -> {a.out / 'index.json'}")
     elif a.cmd == "serve":
         serve(REPO, port=a.port)
+    elif a.cmd == "find":
+        clips = find(load_index(a.packs), _filters(a.filters), a.sort, a.desc, a.limit)
+        print(json.dumps(clips, indent=1) if a.json else table(clips))
+        print(f"{len(clips)} clips" + (f" (first {a.limit})" if len(clips) == a.limit else ""), file=sys.stderr)
+    elif a.cmd == "export":
+        index = load_index(a.packs)
+        names = [w for w in a.what if "=" not in w]
+        filters = _filters([w for w in a.what if "=" in w])
+        by_name = {c["sound"]: c for c in index["clips"]}
+        missing = [n for n in names if n not in by_name]
+        if missing:
+            print(f"unknown sound(s): {', '.join(missing)}", file=sys.stderr)
+            return 2
+        clips = [by_name[n] for n in names] + (find(index, filters) if filters else [])
+        clips = list({c["sound"]: c for c in clips}.values())
+        absent = [c["sound"] for c in clips if not (a.packs / c["file"]).exists()]
+        if absent:
+            print(f"{len(absent)} clip(s) are not on disk (build the packs first, see README): {absent[0]} ...", file=sys.stderr)
+            return 2
+        mb = sum((a.packs / c["file"]).stat().st_size for c in clips) / 1e6
+        if a.dry_run:
+            print(table(clips))
+            print(f"{len(clips)} clips, {mb:.1f} MB -> {a.dest}", file=sys.stderr)
+            return 0
+        export_pack(index, a.packs, clips, a.dest, deploy=a.deploy)
+        print(f"{len(clips)} clips, {mb:.1f} MB -> {a.dest}  (pack.json, strudel.json, manifest.json, LICENSE-ASSETS.md)", file=sys.stderr)
     return 0
+
+
+def _filters(pairs: list[str]) -> dict[str, str]:
+    bad = [x for x in pairs if "=" not in x]
+    if bad:
+        raise SystemExit(f"filters look like key=value, not: {' '.join(bad)}")
+    return dict(x.split("=", 1) for x in pairs)

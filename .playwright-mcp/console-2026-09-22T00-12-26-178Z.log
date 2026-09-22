@@ -1,6 +1,0 @@
-[      68ms] [LOG] %c🌀 @strudel/core loaded 🌀 background-color: black;color:white;border-radius:15px @ https://unpkg.com/@strudel/web@1.3.0/dist/index.js:0
-[    2823ms] [LOG] %c[eval] code updated background-color: black;color:white;border-radius:15px @ https://unpkg.com/@strudel/web@1.3.0/dist/index.js:0
-[    2823ms] [LOG] %c[cyclist] start background-color: black;color:white;border-radius:15px @ https://unpkg.com/@strudel/web@1.3.0/dist/index.js:0
-[    2825ms] [LOG] %c[sampler] load sound "discipline_drums_l2:0:0".. background-color: black;color:white;border-radius:15px @ https://unpkg.com/@strudel/web@1.3.0/dist/index.js:0
-[    2841ms] [LOG] %c[sampler] load sound "discipline_drums_l2:0:0"... done! loaded 677.8 KiB in 15ms background-color: black;color:white;border-radius:15px @ https://unpkg.com/@strudel/web@1.3.0/dist/index.js:0
-[    2947ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8765/favicon.ico:0
