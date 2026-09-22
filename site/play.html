@@ -50,11 +50,17 @@ stack(
       if (ac.state !== 'running') await ac.resume();
       const ticked = await loadPacks($('code').value);
       await evaluate($('code').value);
+      master()?.setTargetAtTime(1, ac.currentTime, 0.02);
       status(`playing · audio ${ac.state} · packs: ${ticked.join(', ') || 'none'}`);
     } catch (e) { status(`error: ${e.message}`); }
   }
   $('play').onclick = play;
-  $('stop').onclick = () => { hush(); status('stopped'); };
+  // strudel.hush, not the bare hush: after the first evaluate the repl installs its own global `hush` (the one that
+  // clears `$:` patterns and returns silence) over @strudel/web's, so the bare name stops nothing.
+  // samples already triggered keep sounding after the scheduler stops (a 4-bar loop for up to 8 s), so the master gain
+  // is muted on Stop and restored on Play. superdough builds its output on the first sound, hence the optional chaining.
+  const master = () => strudel.getSuperdoughAudioController().output?.destinationGain?.gain;
+  $('stop').onclick = () => { strudel.hush(); master()?.setTargetAtTime(0, getAudioContext().currentTime, 0.02); status('stopped'); };
   $('code').addEventListener('keydown', (e) => { if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); play(); } });
   // strudel logs a hap that fails to sound ("sound x not found") as a plain line, not an error: match the text too
   document.addEventListener('strudel.log', (e) => { if (e.detail.type === 'error' || /^\[(getTrigger|cyclist)\] error/.test(e.detail.message)) status(`error: ${e.detail.message}`); });
