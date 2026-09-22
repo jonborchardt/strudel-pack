@@ -23,3 +23,6 @@ th input { width: auto; padding: 2px 4px; font-size: .85em; cursor: text; }
 td { max-width: 320px; overflow-wrap: anywhere; }
 .btn { border: 1px solid #555; padding: 2px 8px; text-decoration: none; }
 select { background: #1b1b1b; color: #eee; border: 1px solid #444; padding: 4px; font: inherit; }
+.topscroll { overflow-x: auto; overflow-y: hidden; height: 14px; }
+.topscroll > div { height: 1px; }
+.btn.riff { display: inline-block; padding: 6px 14px; white-space: nowrap; background: #2a2a2a; }

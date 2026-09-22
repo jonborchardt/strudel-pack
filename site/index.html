@@ -7,20 +7,20 @@
 <h1>Packs</h1>
 <p class="muted" id="summary">loading packs/index.json…</p>
 <p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff.</p>
-<input type="text" id="q" placeholder="search everything: e.g. vocal ch1, drums l2, or words from a lyric">
-<div class="tablewrap"><table id="t"><thead></thead><tbody></tbody></table></div>
+<div class="topscroll" id="topscroll"><div></div></div>
+<div class="tablewrap" id="wrap"><table id="t"><thead></thead><tbody></tbody></table></div>
 <p class="muted" id="more"></p>
 <script>
   const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   const $ = (id) => document.getElementById(id);
-  const COLS = ['sound', 'pack', 'title', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'startBar', 'section', 'rmsDb', 'peakDb', 'transcript', 'file'];
-  const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'startBar', 'rmsDb', 'peakDb']);
+  const COLS = ['sound', 'pack', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'section', 'rmsDb', 'peakDb', 'transcript', 'file'];
+  const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'rmsDb', 'peakDb']);
   const LIMIT = 300;
   let clips = [], sortCol = null, sortDir = 1;
   const filters = {};
 
-  $('t').tHead.innerHTML = `<tr>${COLS.map((c) => `<th data-col="${c}">${c}</th>`).join('')}<th>listen</th><th></th></tr>
-    <tr>${COLS.map((c) => `<th><input data-f="${c}" placeholder="filter" size="${NUMERIC.has(c) ? 5 : c === 'transcript' ? 18 : 8}"></th>`).join('')}<th></th><th></th></tr>`;
+  $('t').tHead.innerHTML = `<tr><th></th>${COLS.map((c) => `<th data-col="${c}">${c}</th>`).join('')}<th>listen</th></tr>
+    <tr><th></th>${COLS.map((c) => `<th><input data-f="${c}" placeholder="filter" size="${NUMERIC.has(c) ? 5 : c === 'transcript' ? 18 : 8}"></th>`).join('')}<th></th></tr>`;
 
   const match = (c, col, f) => {
     const v = c[col];
@@ -28,13 +28,7 @@
     return String(v ?? '').toLowerCase().includes(f);
   };
   function rows() {
-    const q = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
-    let out = clips.filter((c) => {
-      if (!COLS.every((col) => !filters[col] || match(c, col, filters[col]))) return false;
-      if (!q.length) return true;
-      const hay = COLS.map((col) => c[col]).join(' ').toLowerCase();
-      return q.every((w) => hay.includes(w));
-    });
+    let out = clips.filter((c) => COLS.every((col) => !filters[col] || match(c, col, filters[col])));
     if (sortCol) out = out.slice().sort((a, b) => {
       const x = a[sortCol] ?? '', y = b[sortCol] ?? '';
       return (NUMERIC.has(sortCol) ? x - y : String(x).localeCompare(String(y))) * sortDir;
@@ -43,11 +37,12 @@
   }
   function render() {
     const all = rows(), shown = all.slice(0, LIMIT);
-    $('t').tBodies[0].innerHTML = shown.map((c) => `<tr>${COLS.map((col) => `<td>${col === 'sound' ? `<code title="click to copy">${esc(c[col])}</code>` : esc(c[col])}</td>`).join('')}
-      <td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td>
-      <td><a class="btn" href="play.html#${esc(c.sound)}">riff</a></td></tr>`).join('');
+    $('t').tBodies[0].innerHTML = shown.map((c) => `<tr><td><a class="btn riff" href="play.html#${esc(c.sound)}">▶ riff</a></td>
+      ${COLS.map((col) => `<td>${col === 'sound' ? `<code title="click to copy">${esc(c[col])}</code>` : esc(c[col])}</td>`).join('')}
+      <td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td></tr>`).join('');
     $('more').textContent = all.length > LIMIT ? `showing ${LIMIT} of ${all.length} matching clips: narrow the filter to see the rest` : `${all.length} matching clips`;
     for (const th of $('t').tHead.rows[0].cells) th.className = th.dataset.col === sortCol ? (sortDir > 0 ? 'asc' : 'desc') : '';
+    $('topscroll').firstElementChild.style.width = $('t').scrollWidth + 'px';
   }
   fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
     clips = idx.clips;
@@ -55,7 +50,9 @@
     $('summary').textContent = `${idx.packs.length} packs · ${clips.length} clips · ${mb.toFixed(0)} MB · built ${idx.generatedAt} · packs: ${idx.packs.map((p) => `${p.id} (${p.bpm} bpm)`).join(', ')}`;
     render();
   }).catch((e) => ($('summary').textContent = `could not load packs/index.json: ${e.message} (run: python -m packer build …, then start.cmd)`));
-  $('q').addEventListener('input', render);
+  // a second horizontal scrollbar above the table, kept in step with the real one
+  $('topscroll').addEventListener('scroll', () => ($('wrap').scrollLeft = $('topscroll').scrollLeft));
+  $('wrap').addEventListener('scroll', () => ($('topscroll').scrollLeft = $('wrap').scrollLeft));
   $('t').tHead.addEventListener('input', (e) => { if (e.target.dataset.f) { filters[e.target.dataset.f] = e.target.value.trim().toLowerCase(); render(); } });
   $('t').tHead.addEventListener('click', (e) => { const col = e.target.dataset.col; if (!col) return; sortDir = sortCol === col ? -sortDir : 1; sortCol = col; render(); });
   document.addEventListener('click', (e) => { if (e.target.tagName === 'CODE') navigator.clipboard?.writeText(e.target.textContent); });

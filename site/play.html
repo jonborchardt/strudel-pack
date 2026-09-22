@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="site.css">
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a></nav>
 <h1>Play</h1>
-<p class="muted">Every pack is loaded when the page boots. Pick an example, edit it, press Play (Ctrl+Enter). The first line of each example is how a pack is added in plain Strudel, so the text also works pasted into strudel.cc while <code>start.cmd</code> is serving. Sound names are in <a href="index.html">Packs</a>; its <b>riff</b> buttons land here.</p>
-<p><label>example <select id="examples"></select></label> <button id="next" title="next example">next ▸</button> <span class="muted" id="packs"></span></p>
-<textarea id="code" spellcheck="false"></textarea>
+<p class="muted">Pick an example, edit it, press Play (Ctrl+Enter). Nothing is loaded until then: each example starts with one <code>samples()</code> line per pack, and only the packs it uses are uncommented. The text is plain Strudel, so it also works pasted into strudel.cc while <code>start.cmd</code> is serving. Sound names are in <a href="index.html">Packs</a>; its <b>riff</b> buttons land here.</p>
+<p><label>example <select id="examples"></select></label> <button id="next" title="next example">next ▸</button></p>
+<textarea id="code" spellcheck="false" rows="22"></textarea>
 <p><button id="play">▶ Play</button> <button id="stop">■ Stop</button></p>
 <div class="status" id="status">booting strudel…</div>
 <script src="https://unpkg.com/@strudel/web@1.3.0/dist/index.js"></script>
@@ -21,15 +21,13 @@
   let index = null, examples = [];
 
   // initStrudel must run before the first click: it arms audio on the page's next mousedown, so calling it inside the
-  // Play handler (after that mousedown) left the audio context suspended and the page silent.
-  const ready = initStrudel({
-    prebake: async () => {
-      await samples('github:tidalcycles/dirt-samples').catch((e) => status(`dirt-samples not loaded (${e.message}); packs still work`));
-      index = await fetch('../packs/index.json').then((r) => r.json());
-      await Promise.all(index.packs.map((p) => samples(packUrl(p.id), packBase(p.id)))); // every pack, so any sound name in the index plays
-      $('packs').textContent = `loaded: ${index.packs.map((p) => p.id).join(', ')}`;
-    },
-  }).then(() => { buildExamples(); status('ready · pick an example, press Play'); });
+  // Play handler (after that mousedown) left the audio context suspended and the page silent. No prebake: the code loads
+  // its own packs, so the page is ready as soon as strudel and the index are in.
+  const ready = initStrudel({ prebake: async () => { index = await fetch('../packs/index.json').then((r) => r.json()); } })
+    .then(() => { buildExamples(); status(`ready in ${(performance.now() / 1000).toFixed(1)} s · pick an example, press Play`); });
+
+  // every pack as a samples() line, only `used` ones live: the reader sees how any pack is added and what this riff needs
+  const packLines = (used) => index.packs.map((p) => `${used.includes(p.id) ? '' : '// '}await samples('${packUrl(p.id)}', '${packBase(p.id)}')`).join('\n');
 
   // A small riff for one pack: the loudest 2-bar drum, bass and guitar loops from one section, a phrase on the second bar.
   // `featured` (a sound name from the Packs page) is worked in and its section preferred, so the riff is context for it.
@@ -51,7 +49,9 @@
     const ph = !feat && (loudest('vocal', 'ph', section) || loudest('vocal', 'ph'));
     if (ph) parts.push(`s("~ ${ph.sound}").gain(.8)`);
     return `// ${p.title} (${p.bpm} bpm${feat ? `, ${feat.role} ${feat.kind} from "${feat.section || 'no section'}"` : ''})
-await samples('${packUrl(pack)}', '${packBase(pack)}')  // how a pack is added in plain Strudel: the map, then its folder (already loaded here)
+// packs: the sample map, then the folder its files are in. Uncomment the ones a pattern uses.
+${packLines([pack])}
+
 setcps(${p.bpm}/60/${p.beats_per_bar * 2})  // one cycle = two bars, and every l2 loop is exactly two bars
 stack(
   ${parts.join(',\n  ')}
@@ -59,7 +59,7 @@ stack(
   }
   function buildExamples() {
     examples = index.packs.map((p) => ({ name: `${p.id} riff`, code: riffFor(p.id) }));
-    examples.push({ name: 'dirt-samples sound check', code: `// Strudel's own samples, a sound check with no packs involved\nsetcps(0.5)\ns("bd sd [~ bd] sd, hh*8")` });
+    examples.push({ name: 'dirt-samples sound check', code: `// Strudel's own samples, a sound check with no packs involved\nawait samples('github:tidalcycles/dirt-samples')\n${packLines([])}\n\nsetcps(0.5)\ns("bd sd [~ bd] sd, hh*8")` });
     const featured = decodeURIComponent(location.hash.slice(1));
     const pack = featured && index.clips.find((c) => c.sound === featured)?.pack;
     if (pack) examples.unshift({ name: `riff around ${featured}`, code: riffFor(pack, featured) });
