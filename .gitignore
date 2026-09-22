@@ -4,3 +4,4 @@ __pycache__/
 packs/**/*.wav
 packs/**/*.npz
 .pytest_cache/
+.playwright-mcp/
