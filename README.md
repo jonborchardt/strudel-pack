@@ -49,7 +49,7 @@ packs/discipline/
 Sound names in `strudel.json`:
 
 ```js
-samples('http://127.0.0.1:8765/packs/discipline/strudel.json')
+samples('http://127.0.0.1:8765/packs/discipline/strudel.json', 'http://127.0.0.1:8765/packs/discipline/')  // the map, then its folder
 s("discipline_drums_l2_003")          // one clip
 s("discipline_drums_l2:2")            // bank of all 2-bar drum loops, by index
 s("discipline_lead_voc_ph:5")         // bank of vocal phrases

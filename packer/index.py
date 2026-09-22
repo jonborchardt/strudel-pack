@@ -10,7 +10,8 @@ CLIP_KEYS = ("sound", "kind", "bars", "seconds", "startBar", "section", "rmsDb",
 
 INTRO = """# Pack index
 
-One folder per song under `packs/`. Load a pack in Strudel with `samples('<url of packs>/<pack>/strudel.json')`,
+One folder per song under `packs/`. Load a pack in Strudel with `samples('<url>/packs/<pack>/strudel.json', '<url>/packs/<pack>/')`
+(the map, then the folder its files live in),
 then play a clip by its `sound` name: `s("discipline_drums_l2_003")`, or a bank with an index: `s("discipline_drums_l2:2")`.
 Banks: `<pack>_<stem>` (every clip of a stem), `<pack>_<stem>_<kind>`. Kinds: `l1`/`l2`/`l4` are 1/2/4-bar loops cut on the
 song's bar grid (`bars` tells Strudel how long they are at the song tempo), `hit` is a detected burst with a little tail,

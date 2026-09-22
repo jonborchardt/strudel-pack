@@ -16,3 +16,10 @@ details { margin: 1em 0; }
 summary { cursor: pointer; font-size: 1.1em; }
 .status { margin: .5em 0; color: #c3a6ff; white-space: pre-wrap; }
 .packs label { display: inline-block; margin-right: 1em; }
+.tablewrap { overflow-x: auto; }
+th { cursor: pointer; white-space: nowrap; }
+th.asc::after { content: " ▲"; } th.desc::after { content: " ▼"; }
+th input { width: auto; padding: 2px 4px; font-size: .85em; cursor: text; }
+td { max-width: 320px; overflow-wrap: anywhere; }
+.btn { border: 1px solid #555; padding: 2px 8px; text-decoration: none; }
+select { background: #1b1b1b; color: #eee; border: 1px solid #444; padding: 4px; font: inherit; }

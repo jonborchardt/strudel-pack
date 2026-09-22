@@ -5,61 +5,89 @@
 <link rel="stylesheet" href="site.css">
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a></nav>
 <h1>Play</h1>
-<p class="muted">Tick packs, type Strudel, press Play (or Ctrl+Enter). Sound names are in <a href="index.html">Packs</a>. Strudel's own dirt-samples are loaded too, so <code>s("bd sd")</code> works as a sound check.</p>
-<div class="packs" id="packs">loading packs/index.json…</div>
-<textarea id="code" spellcheck="false">// Discipline chorus at 122 bpm: one cycle is two bars, and every l2 loop is exactly two bars
-setcps(122/60/8)
-stack(
-  s("discipline_drums_l2:14").fit(),
-  s("discipline_bass_l2:6").fit(),
-  s("<discipline_riff_l2:12 discipline_riff_l2:13>").fit(),
-  s("~ discipline_bv_ph:3").gain(.8)
-)</textarea>
+<p class="muted">Every pack is loaded when the page boots. Pick an example, edit it, press Play (Ctrl+Enter). The first line of each example is how a pack is added in plain Strudel, so the text also works pasted into strudel.cc while <code>start.cmd</code> is serving. Sound names are in <a href="index.html">Packs</a>; its <b>riff</b> buttons land here.</p>
+<p><label>example <select id="examples"></select></label> <button id="next" title="next example">next ▸</button> <span class="muted" id="packs"></span></p>
+<textarea id="code" spellcheck="false"></textarea>
 <p><button id="play">▶ Play</button> <button id="stop">■ Stop</button></p>
 <div class="status" id="status">booting strudel…</div>
 <script src="https://unpkg.com/@strudel/web@1.3.0/dist/index.js"></script>
 <script>
   const $ = (id) => document.getElementById(id);
   const status = (t) => ($('status').textContent = t);
-  const loaded = new Set();
+  // strudel's samples(url) chops the file name off the url for its base and adds no slash back ("packs/disciplinedrums/…"),
+  // so the pack folder is always passed as the second argument; that is also what a strudel.cc user has to write.
+  const packBase = (id) => new URL(`../packs/${id}/`, location.href).href;
+  const packUrl = (id) => packBase(id) + 'strudel.json';
+  let index = null, examples = [];
+
   // initStrudel must run before the first click: it arms audio on the page's next mousedown, so calling it inside the
   // Play handler (after that mousedown) left the audio context suspended and the page silent.
   const ready = initStrudel({
-    prebake: () => samples('github:tidalcycles/dirt-samples').catch((e) => status(`dirt-samples not loaded (${e.message}); packs still work`)),
-  }).then(() => status('ready · tick packs, type, press Play'));
-  fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
-    $('packs').innerHTML = idx.packs.map((p) => `<label><input type="checkbox" value="${p.id}"> ${p.id} <span class="muted">${p.bpm} bpm</span></label>`).join('');
-  }).catch((e) => ($('packs').textContent = `could not load packs/index.json: ${e.message}`));
-  async function loadPacks(code) {
-    // any pack the code names is loaded and ticked, so a pattern never plays silent because a box was not ticked
-    for (const box of document.querySelectorAll('#packs input')) if (code.includes(box.value.replaceAll('-', '_') + '_')) box.checked = true;
-    const ticked = [...document.querySelectorAll('#packs input:checked')].map((x) => x.value);
-    for (const id of ticked) if (!loaded.has(id)) {
-      const base = new URL(`../packs/${id}/`, location.href).href; // explicit, so files resolve next to the JSON, not the page
-      const map = await fetch(`${base}strudel.json`).then((r) => r.json());
-      await samples(map, base);
-      loaded.add(id);
+    prebake: async () => {
+      await samples('github:tidalcycles/dirt-samples').catch((e) => status(`dirt-samples not loaded (${e.message}); packs still work`));
+      index = await fetch('../packs/index.json').then((r) => r.json());
+      await Promise.all(index.packs.map((p) => samples(packUrl(p.id), packBase(p.id)))); // every pack, so any sound name in the index plays
+      $('packs').textContent = `loaded: ${index.packs.map((p) => p.id).join(', ')}`;
+    },
+  }).then(() => { buildExamples(); status('ready · pick an example, press Play'); });
+
+  // A small riff for one pack: the loudest 2-bar drum, bass and guitar loops from one section, a phrase on the second bar.
+  // `featured` (a sound name from the Packs page) is worked in and its section preferred, so the riff is context for it.
+  function riffFor(pack, featured) {
+    const p = index.packs.find((x) => x.id === pack), clips = index.clips.filter((c) => c.pack === pack);
+    const feat = featured && clips.find((c) => c.sound === featured);
+    const loudest = (role, kind = 'l2', section) => clips.filter((c) => c.role === role && c.kind === kind && (!section || c.section === section))
+      .sort((a, b) => b.rmsDb - a.rmsDb)[0];
+    const section = feat?.section || loudest('drums')?.section || loudest('bass')?.section;
+    const parts = [];
+    const loop = (c) => c && (c.bars === 1 ? `s("${c.sound} ${c.sound}").fit()` : c.bars === 4 ? `s("${c.sound}").slow(2).fit()` : `s("${c.sound}").fit()`);
+    if (feat) parts.push(feat.kind.startsWith('l') ? loop(feat) : `s("~ ${feat.sound}")`);
+    for (const role of ['drums', 'bass', 'guitar', 'keys', 'synth']) {
+      if (feat?.role === role) continue;
+      const c = loudest(role, 'l2', section) || loudest(role, 'l2');
+      if (c) parts.push(loop(c));
+      if (parts.length >= 4) break;
     }
-    return ticked;
+    const ph = !feat && (loudest('vocal', 'ph', section) || loudest('vocal', 'ph'));
+    if (ph) parts.push(`s("~ ${ph.sound}").gain(.8)`);
+    return `// ${p.title} (${p.bpm} bpm${feat ? `, ${feat.role} ${feat.kind} from "${feat.section || 'no section'}"` : ''})
+await samples('${packUrl(pack)}', '${packBase(pack)}')  // how a pack is added in plain Strudel: the map, then its folder (already loaded here)
+setcps(${p.bpm}/60/${p.beats_per_bar * 2})  // one cycle = two bars, and every l2 loop is exactly two bars
+stack(
+  ${parts.join(',\n  ')}
+)`;
   }
+  function buildExamples() {
+    examples = index.packs.map((p) => ({ name: `${p.id} riff`, code: riffFor(p.id) }));
+    examples.push({ name: 'dirt-samples sound check', code: `// Strudel's own samples, a sound check with no packs involved\nsetcps(0.5)\ns("bd sd [~ bd] sd, hh*8")` });
+    const featured = decodeURIComponent(location.hash.slice(1));
+    const pack = featured && index.clips.find((c) => c.sound === featured)?.pack;
+    if (pack) examples.unshift({ name: `riff around ${featured}`, code: riffFor(pack, featured) });
+    $('examples').innerHTML = examples.map((e, i) => `<option value="${i}">${e.name}</option>`).join('');
+    show(0);
+  }
+  function show(i) { $('examples').value = i; $('code').value = examples[i].code; }
+  $('examples').onchange = () => show(+$('examples').value);
+  $('next').onclick = () => show((+$('examples').value + 1) % examples.length);
+  window.addEventListener('hashchange', () => { if (index) buildExamples(); });
+
+  // samples already triggered keep sounding after the scheduler stops (a 4-bar loop for up to 8 s), so the master gain
+  // is muted on Stop and restored on Play. superdough builds its output on the first sound, hence the optional chaining.
+  const master = () => strudel.getSuperdoughAudioController().output?.destinationGain?.gain;
   async function play() {
     try {
       status('loading…');
       await ready;
       const ac = getAudioContext();
       if (ac.state !== 'running') await ac.resume();
-      const ticked = await loadPacks($('code').value);
       await evaluate($('code').value);
       master()?.setTargetAtTime(1, ac.currentTime, 0.02);
-      status(`playing · audio ${ac.state} · packs: ${ticked.join(', ') || 'none'}`);
+      status(`playing · audio ${ac.state}`);
     } catch (e) { status(`error: ${e.message}`); }
   }
   $('play').onclick = play;
   // strudel.hush, not the bare hush: after the first evaluate the repl installs its own global `hush` (the one that
   // clears `$:` patterns and returns silence) over @strudel/web's, so the bare name stops nothing.
-  // samples already triggered keep sounding after the scheduler stops (a 4-bar loop for up to 8 s), so the master gain
-  // is muted on Stop and restored on Play. superdough builds its output on the first sound, hence the optional chaining.
-  const master = () => strudel.getSuperdoughAudioController().output?.destinationGain?.gain;
   $('stop').onclick = () => { strudel.hush(); master()?.setTargetAtTime(0, getAudioContext().currentTime, 0.02); status('stopped'); };
   $('code').addEventListener('keydown', (e) => { if (e.ctrlKey && e.key === 'Enter') { e.preventDefault(); play(); } });
   // strudel logs a hap that fails to sound ("sound x not found") as a plain line, not an error: match the text too

@@ -6,32 +6,57 @@
 <nav><a href="index.html">Packs</a><a href="play.html">Play</a><a href="../packs/INDEX.md">INDEX.md</a></nav>
 <h1>Packs</h1>
 <p class="muted" id="summary">loading packs/index.json…</p>
-<input type="text" id="filter" placeholder="filter clips: sound, role, section, transcript… (e.g. vocal ch1, drums l2)">
-<div id="packs"></div>
+<p class="muted">Every clip in every pack. Type in a column box to filter it (numbers take <code>&gt;20</code> or <code>&lt;-30</code>), click a header to sort, click again to flip. <b>riff</b> opens the Play page with that sound in a small riff.</p>
+<input type="text" id="q" placeholder="search everything: e.g. vocal ch1, drums l2, or words from a lyric">
+<div class="tablewrap"><table id="t"><thead></thead><tbody></tbody></table></div>
+<p class="muted" id="more"></p>
 <script>
-  const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+  const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   const $ = (id) => document.getElementById(id);
-  let index;
+  const COLS = ['sound', 'pack', 'title', 'bpm', 'stem', 'role', 'kind', 'bars', 'seconds', 'startBar', 'section', 'rmsDb', 'peakDb', 'transcript', 'file'];
+  const NUMERIC = new Set(['bpm', 'bars', 'seconds', 'startBar', 'rmsDb', 'peakDb']);
+  const LIMIT = 300;
+  let clips = [], sortCol = null, sortDir = 1;
+  const filters = {};
+
+  $('t').tHead.innerHTML = `<tr>${COLS.map((c) => `<th data-col="${c}">${c}</th>`).join('')}<th>listen</th><th></th></tr>
+    <tr>${COLS.map((c) => `<th><input data-f="${c}" placeholder="filter" size="${NUMERIC.has(c) ? 5 : c === 'transcript' ? 18 : 8}"></th>`).join('')}<th></th><th></th></tr>`;
+
+  const match = (c, col, f) => {
+    const v = c[col];
+    if (NUMERIC.has(col) && /^[<>]/.test(f)) { const n = parseFloat(f.slice(1)); return f[0] === '>' ? v > n : v < n; }
+    return String(v ?? '').toLowerCase().includes(f);
+  };
+  function rows() {
+    const q = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+    let out = clips.filter((c) => {
+      if (!COLS.every((col) => !filters[col] || match(c, col, filters[col]))) return false;
+      if (!q.length) return true;
+      const hay = COLS.map((col) => c[col]).join(' ').toLowerCase();
+      return q.every((w) => hay.includes(w));
+    });
+    if (sortCol) out = out.slice().sort((a, b) => {
+      const x = a[sortCol] ?? '', y = b[sortCol] ?? '';
+      return (NUMERIC.has(sortCol) ? x - y : String(x).localeCompare(String(y))) * sortDir;
+    });
+    return out;
+  }
   function render() {
-    const q = $('filter').value.toLowerCase().split(/\s+/).filter(Boolean);
-    const hit = (c) => q.every((w) => `${c.sound} ${c.role} ${c.section} ${c.kind} ${c.transcript ?? ''}`.toLowerCase().includes(w));
-    $('packs').innerHTML = index.packs.map((p) => {
-      const clips = index.clips.filter((c) => c.pack === p.id && hit(c));
-      const rows = clips.map((c) => `<tr><td><code title="click to copy">${esc(c.sound)}</code></td><td>${esc(c.role)}</td><td>${esc(c.kind)}</td>
-        <td>${c.bars}</td><td>${c.section ? esc(c.section) : ''}</td><td>${c.seconds.toFixed(2)}s · ${c.rmsDb} dB</td>
-        <td>${esc(c.transcript ?? '')}</td><td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td></tr>`).join('');
-      const markers = p.markers.map(([bar, name]) => `${esc(name)} @${bar}`).join(', ');
-      return `<details ${q.length ? 'open' : ''}><summary>${esc(p.title)} <span class="muted">· ${p.bpm} bpm · ${p.clipCount} clips · ${(p.bytes / 1e6).toFixed(0)} MB · ${esc(p.license)} · ${clips.length} shown</span></summary>
-        <p class="muted">load: <code>samples('${location.origin}/packs/${esc(p.id)}/strudel.json')</code> · sections: ${markers}</p>
-        <table><tr><th>sound</th><th>role</th><th>kind</th><th>bars</th><th>section</th><th>level</th><th>transcript</th><th></th></tr>${rows}</table></details>`;
-    }).join('');
+    const all = rows(), shown = all.slice(0, LIMIT);
+    $('t').tBodies[0].innerHTML = shown.map((c) => `<tr>${COLS.map((col) => `<td>${col === 'sound' ? `<code title="click to copy">${esc(c[col])}</code>` : esc(c[col])}</td>`).join('')}
+      <td><audio controls preload="none" src="../packs/${esc(c.file)}"></audio></td>
+      <td><a class="btn" href="play.html#${esc(c.sound)}">riff</a></td></tr>`).join('');
+    $('more').textContent = all.length > LIMIT ? `showing ${LIMIT} of ${all.length} matching clips: narrow the filter to see the rest` : `${all.length} matching clips`;
+    for (const th of $('t').tHead.rows[0].cells) th.className = th.dataset.col === sortCol ? (sortDir > 0 ? 'asc' : 'desc') : '';
   }
   fetch('../packs/index.json').then((r) => r.json()).then((idx) => {
-    index = idx;
+    clips = idx.clips;
     const mb = idx.packs.reduce((n, p) => n + p.bytes, 0) / 1e6;
-    $('summary').textContent = `${idx.packs.length} packs · ${idx.clips.length} clips · ${mb.toFixed(0)} MB · built ${idx.generatedAt}`;
+    $('summary').textContent = `${idx.packs.length} packs · ${clips.length} clips · ${mb.toFixed(0)} MB · built ${idx.generatedAt} · packs: ${idx.packs.map((p) => `${p.id} (${p.bpm} bpm)`).join(', ')}`;
     render();
-  }).catch((e) => ($('summary').textContent = `could not load packs/index.json: ${e.message} (run: python -m packer build …, then python -m packer serve)`));
-  $('filter').addEventListener('input', render);
+  }).catch((e) => ($('summary').textContent = `could not load packs/index.json: ${e.message} (run: python -m packer build …, then start.cmd)`));
+  $('q').addEventListener('input', render);
+  $('t').tHead.addEventListener('input', (e) => { if (e.target.dataset.f) { filters[e.target.dataset.f] = e.target.value.trim().toLowerCase(); render(); } });
+  $('t').tHead.addEventListener('click', (e) => { const col = e.target.dataset.col; if (!col) return; sortDir = sortCol === col ? -sortDir : 1; sortCol = col; render(); });
   document.addEventListener('click', (e) => { if (e.target.tagName === 'CODE') navigator.clipboard?.writeText(e.target.textContent); });
 </script>
