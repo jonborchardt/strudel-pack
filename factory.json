@@ -1,0 +1,18 @@
+{
+  "verification": {
+    "commands": [
+      {
+        "id": "test",
+        "command": "uv",
+        "args": [
+          "run",
+          "--no-project",
+          "--with-editable",
+          ".[dev]",
+          "pytest",
+          "-q"
+        ]
+      }
+    ]
+  }
+}
