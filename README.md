@@ -8,11 +8,14 @@ A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack 
 packer/     the code            python -m packer build | analyze | index | find | export | serve
 packs/      the packs           one folder per song; the audio is gitignored, the JSON is not
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
-tests/      one small test per module
+tests/      a small pytest suite; conftest.py fakes a one-song source tree
+pyproject.toml                  dependencies and the `packer` command
 .claude/skills/sound-store/     the skill an agent in another repo uses to shop here
 ```
 
 ## Install
+
+Python 3.11 or newer (CI uses 3.12).
 
 ```
 python -m venv .venv
@@ -170,6 +173,12 @@ python -m packer serve          # the same server in the foreground
 
 ```
 .venv\Scripts\pytest -q
+```
+
+This repo is run by orch, and `main` is protected (required CI check, no direct push, no force-push), so every change goes through a pull request. CI runs `pytest -q` (Ubuntu, Python 3.12) on every pull request and every push to `main`. The check an orch job must pass, in `factory.json`, is the same suite in a throwaway environment:
+
+```
+uv run --no-project --with-editable ".[dev]" pytest -q
 ```
 
 ## Origin

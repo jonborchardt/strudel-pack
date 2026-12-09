@@ -4,8 +4,8 @@ A sound store: multitrack stems in, one Strudel sample pack per song out, plus a
 
 ## What is and is not in git
 
-- Committed: `packer/`, `site/`, `tests/`, and the catalog: `packs/index.json`, `packs/INDEX.md`, every `packs/<song>/{pack,strudel,manifest}.json` and `LICENSE-ASSETS.md`.
-- Ignored: `packs/**/*.wav` (5.3 GB when built) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
+- Committed: `packer/`, `site/`, `tests/`, `pyproject.toml`, `factory.json`, `.github/workflows/ci.yml`, `start.cmd`, `stop.cmd`, `.claude/skills/sound-store/`, and the catalog: `packs/index.json`, `packs/INDEX.md`, every `packs/<song>/{pack,strudel,manifest}.json` and `LICENSE-ASSETS.md`.
+- Ignored: `packs/**/*.wav` (about 18 GB when built), `docs/` (local-only; do not add tracked files there) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
 - After any `packer build`, the catalog JSON changes (timestamps, whisper phrases). Commit it only when the build was intentional.
 - `build` keeps a pack when its stems (sha256), their roles and the config match its manifest, so editing the role keywords in source.py rebuilds exactly the packs whose stems change role on the next `build`. No `--force` needed.
 
@@ -13,15 +13,24 @@ A sound store: multitrack stems in, one Strudel sample pack per song out, plus a
 
 ```
 python -m packer build <source-dir> [--only id,id] [--no-voice] [--force]   # cut packs + rebuild catalog; unchanged songs are kept unless --force
-python -m packer analyze [--only id,id]                         # measure clips on disk into manifests (metrics), then reindex
-python -m packer index                                          # catalog only, from the manifests on disk
-python -m packer find key=value ... [--sort col] [--desc] [--limit n] [--json]
-python -m packer export DEST sound... key=value... [--dry-run] [--deploy]
-python -m packer serve                                          # http://127.0.0.1:8765 for site/
-.venv\Scripts\pytest -q
+                           [--out dir] [--sizes 1,2,4] [--threshold-db -55] [--whisper-model small]
+python -m packer analyze [--only id,id] [--out dir]             # measure clips on disk into manifests (metrics), then reindex
+python -m packer index [--out dir]                              # catalog only, from the manifests on disk
+python -m packer find key=value ... [--sort col] [--desc] [--limit n] [--json] [--packs dir]
+python -m packer export DEST sound... key=value... [--dry-run] [--deploy] [--packs dir]
+python -m packer serve [--port 8765]                            # http://127.0.0.1:8765 for site/
 ```
 
-Use the venv: `.venv\Scripts\python -m packer ...`.
+Use the venv: `.venv\Scripts\python -m packer ...`. `pip install -e .` also installs a `packer` console script (same `main`). Python 3.11+ (`requires-python` in `pyproject.toml`). `start.cmd` / `stop.cmd` run and stop `serve` in the background on port 8765 (Windows, needs `.venv`).
+
+## Validate a change
+
+```
+uv run --no-project --with-editable ".[dev]" pytest -q      # the factory.json check `test`; what orch holds a change to
+.venv\Scripts\pytest -q                                     # local shortcut, same suite
+```
+
+This repo is run by orch. `factory.json` holds the checks a job must pass (today the one above); `orch verify` runs them. CI (`.github/workflows/ci.yml`, workflow `ci`, job `test`) runs `pip install -e ".[dev]"` then `pytest -q` on Ubuntu, Python 3.12, for every PR and every push to `main`. `main` is protected: required CI check, no direct push, no force-push. Changes land by PR. Do not edit `factory.json` or the workflow to make a check pass.
 
 ## Layout
 
@@ -30,8 +39,9 @@ Use the venv: `.venv\Scripts\python -m packer ...`.
 - `packer/voice.py`: faster-whisper phrases with word times (optional dependency).
 - `packer/pack.py`: writes one pack folder. `packer/features.py`: numpy port of strudel-bench's `lib/analyze.mjs` plus pitch; `analyze_pack` writes `metrics` on each manifest clip. `packer/index.py`: folds manifests into the catalog and turns metrics into the 0..1 axes (percentile over the store), `feel` and `moods`.
 - `packer/vocab/`: strudel-bench's `descriptors.json` and `overlays.json`, copied, plus `describe` (their `describeAxes` rule) and `moods`. `AXES` there maps axis → metric. Refresh by copying the JSON again; do not edit the words here.
-- `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all.
-- `site/`: static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
+- `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all; `__main__.py` makes `python -m packer` work.
+- `packer/licensing.py`: the `LICENSE` dict and the per-pack `LICENSE-ASSETS.md` writer. `packer/models.py`: `Region`. `packer/server.py`: the CORS static server behind `serve`.
+- `site/`: `index.html` (catalog table), `play.html` (Strudel player), `site.css`. Static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
 - `.claude/skills/sound-store/`: the skill a *different* repo's agent uses to shop here. Keep it in step with `find` / `export` flags.
 
 ## Conventions
@@ -41,5 +51,5 @@ Use the venv: `.venv\Scripts\python -m packer ...`.
 - Axes are percentiles over the whole store, not per role. A build or `analyze` of one pack shifts every clip's percentile a little; that is expected.
 - Exported packs follow strudel-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudel-bench's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
 - Reuse what is here before writing a helper (audio/segmentation come from the multitrack-compiler-mvp). Clips are never normalized or resampled.
-- Every module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
+- A new or changed module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
 - License is CC BY-NC-SA 3.0, attribution Nine Inch Nails; every pack and every export carries LICENSE-ASSETS.md. Do not drop it.
