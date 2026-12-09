@@ -10,8 +10,6 @@ packs/      the packs           one folder per song; the audio is gitignored, th
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
 tests/      a small pytest suite; conftest.py fakes a one-song source tree
 pyproject.toml                  dependencies and the `packer` command
-start.cmd, stop.cmd             start / stop the local server (Windows)
-factory.json, .github/workflows/ci.yml    the checks a change must pass (see Tests)
 .claude/skills/sound-store/     the skill an agent in another repo uses to shop here
 ```
 
@@ -177,15 +175,11 @@ python -m packer serve          # the same server in the foreground
 .venv\Scripts\pytest -q
 ```
 
-CI runs `pytest -q` (Ubuntu, Python 3.12) on every pull request and every push to `main`. The orch check in `factory.json` is the same suite in a throwaway environment:
+This repo is run by orch, and `main` is protected (required CI check, no direct push, no force-push), so every change goes through a pull request. CI runs `pytest -q` (Ubuntu, Python 3.12) on every pull request and every push to `main`. The check an orch job must pass, in `factory.json`, is the same suite in a throwaway environment:
 
 ```
 uv run --no-project --with-editable ".[dev]" pytest -q
 ```
-
-## How changes land
-
-This repo is run by orch, which builds each change as a job: `factory.json` holds the checks a job must pass. `main` is protected (required CI check, no direct push, no force-push), so every change goes through a pull request.
 
 ## Origin
 

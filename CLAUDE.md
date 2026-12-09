@@ -5,7 +5,7 @@ A sound store: multitrack stems in, one Strudel sample pack per song out, plus a
 ## What is and is not in git
 
 - Committed: `packer/`, `site/`, `tests/`, `pyproject.toml`, `factory.json`, `.github/workflows/ci.yml`, `start.cmd`, `stop.cmd`, `.claude/skills/sound-store/`, and the catalog: `packs/index.json`, `packs/INDEX.md`, every `packs/<song>/{pack,strudel,manifest}.json` and `LICENSE-ASSETS.md`.
-- Ignored: `packs/**/*.wav` (about 18 GB when built: 48 packs, 25,663 clips), `docs/` (local-only; do not add tracked files there) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
+- Ignored: `packs/**/*.wav` (about 18 GB when built), `docs/` (local-only; do not add tracked files there) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
 - After any `packer build`, the catalog JSON changes (timestamps, whisper phrases). Commit it only when the build was intentional.
 - `build` keeps a pack when its stems (sha256), their roles and the config match its manifest, so editing the role keywords in source.py rebuilds exactly the packs whose stems change role on the next `build`. No `--force` needed.
 
@@ -21,7 +21,7 @@ python -m packer export DEST sound... key=value... [--dry-run] [--deploy] [--pac
 python -m packer serve [--port 8765]                            # http://127.0.0.1:8765 for site/
 ```
 
-Use the venv: `.venv\Scripts\python -m packer ...`. `pip install -e .` also installs a `packer` console script (same `main`). Python 3.11+ (`requires-python` in `pyproject.toml`). `--out` / `--packs` default to the repo's `packs/`. `start.cmd` / `stop.cmd` run and stop `serve` in the background on port 8765 (Windows, needs `.venv`).
+Use the venv: `.venv\Scripts\python -m packer ...`. `pip install -e .` also installs a `packer` console script (same `main`). Python 3.11+ (`requires-python` in `pyproject.toml`). `start.cmd` / `stop.cmd` run and stop `serve` in the background on port 8765 (Windows, needs `.venv`).
 
 ## Validate a change
 
@@ -51,5 +51,5 @@ This repo is run by orch. `factory.json` holds the checks a job must pass (today
 - Axes are percentiles over the whole store, not per role. A build or `analyze` of one pack shifts every clip's percentile a little; that is expected.
 - Exported packs follow strudel-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudel-bench's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
 - Reuse what is here before writing a helper (audio/segmentation come from the multitrack-compiler-mvp). Clips are never normalized or resampled.
-- A new or changed module gets one small test in `tests/` (today: features, index, loops, pack, segmentation, source, store, voice); the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
+- A new or changed module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
 - License is CC BY-NC-SA 3.0, attribution Nine Inch Nails; every pack and every export carries LICENSE-ASSETS.md. Do not drop it.
