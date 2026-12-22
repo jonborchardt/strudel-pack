@@ -136,7 +136,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
     manifest = {
         "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "song": song_info, "sourceDir": str(song.dir), "license": LICENSE, "config": asdict(cfg),
+        "song": song_info, "sourceDir": str(song.dir), "license": {**LICENSE, "album": song.album}, "config": asdict(cfg),
         "bytes": sum(p.stat().st_size for p in pack_dir.rglob("*.wav")),
         "clipCount": sum(len(s["clips"]) for s in stems_out),
         "stems": stems_out,
