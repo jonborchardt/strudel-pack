@@ -8,7 +8,6 @@ LICENSE = {
     "license": "CC-BY-NC-SA-3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
     "attribution": "Nine Inch Nails",
-    "album": "The Slip",
     "source_url": "https://www.nin.com/",
 }
 

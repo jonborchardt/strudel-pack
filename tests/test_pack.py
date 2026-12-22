@@ -1,9 +1,12 @@
 import json
+from dataclasses import replace
 
 import soundfile as sf
 
+from packer.index import build_index
 from packer.pack import BuildConfig, build_pack
 from packer.source import find_songs
+from packer.store import export_pack, find
 from tests.conftest import BAR, SR
 
 
@@ -29,3 +32,12 @@ def test_build_pack(nin_root, tmp_path):
     assert pj["license"] == "CC-BY-NC-SA-3.0" and pj["samples"][l1[0]["sound"]] == {"sound": "drums:0", "bars": 1}
     assert "CC-BY-NC-SA-3.0" in (pack / "LICENSE-ASSETS.md").read_text()
     assert m["clipCount"] == len(drums["clips"]) + len(perc["clips"]) and m["bytes"] > 0
+
+
+def test_license_album_is_the_songs(nin_root, tmp_path):
+    packs = tmp_path / "packs"
+    song = replace(find_songs(nin_root)[0], album="Ghosts I-IV")
+    assert build_pack(song, packs, BuildConfig(voice=False))["license"]["album"] == "Ghosts I-IV"
+    index = build_index(packs)
+    exported = export_pack(index, packs, find(index, {"kind": "l1"})[:1], tmp_path / "out")
+    assert exported["license"]["album"] == "Ghosts I-IV"

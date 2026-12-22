@@ -61,7 +61,7 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
         shutil.copyfile(packs_dir / c["file"], dest / name)
         out_clips.append({**c, "file": name})
     titles = ", ".join(p["title"] for p in packs)
-    albums = ", ".join(sorted({p.get("album", LICENSE["album"]) for p in packs}))
+    albums = ", ".join(sorted({p.get("album", "The Slip") for p in packs}))
     pack = {
         "deploy": deploy,
         "license": LICENSE["license"],
@@ -71,7 +71,7 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
     manifest = {
         "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "license": LICENSE, "packs": packs, "clips": out_clips,
+        "license": {**LICENSE, "album": albums}, "packs": packs, "clips": out_clips,
     }
     (dest / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8", newline="\n")
     (dest / "strudel.json").write_text(json.dumps({c["sound"]: c["file"] for c in out_clips}, indent=1) + "\n", encoding="utf-8", newline="\n")
