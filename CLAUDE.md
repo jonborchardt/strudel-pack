@@ -42,6 +42,7 @@ This repo is run by orch. `factory.json` holds the checks a job must pass (today
 - `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all; `__main__.py` makes `python -m packer` work.
 - `packer/licensing.py`: the `LICENSE` dict and the per-pack `LICENSE-ASSETS.md` writer. `packer/models.py`: `Region`. `packer/server.py`: the CORS static server behind `serve`.
 - `site/`: `index.html` (catalog table), `play.html` (Strudel player), `site.css`. Static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
+- `site/brand/`: the brand kit. `BRAND.md` is the guide and says how the logo is wired into the site and README; follow it when touching either. `strudel-pack-logo.svg` and `strudel-pack-favicon.svg` are the masters: never edit or redraw them. The `-black` / `-white` copies are generated, never hand-edited: `python site/brand/make_copies.py` rewrites them and `tests/test_brand.py` fails when they drift.
 - `.claude/skills/sound-store/`: the skill a *different* repo's agent uses to shop here. Keep it in step with `find` / `export` flags.
 
 ## Conventions
