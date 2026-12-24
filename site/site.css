@@ -26,9 +26,7 @@ select { background: #1b1b1b; color: #eee; border: 1px solid #444; padding: 4px;
 .topscroll { overflow-x: auto; overflow-y: hidden; height: 14px; }
 .topscroll > div { height: 1px; }
 .btn.riff { display: inline-block; padding: 6px 14px; white-space: nowrap; background: #2a2a2a; }
-/* the one place the logo's size and colour are set: white on the dark page, 240px lockup (min 192), the master SVG as a mask.
-   6px margin + the SVG's own padding clears a quarter of the crate's width above, below and right; the -6.75px left margin
-   cancels the SVG's left padding so the crate sits on the text edge, with the body's 20px padding as its clear space (site/brand/BRAND.md) */
+/* the logo's size, margin and normal colour; the -6.75px left margin cancels the SVG's left padding; forced colours are in the next rule (site/brand/BRAND.md) */
 .logo { width: 240px; aspect-ratio: 4 / 1; margin: 6px 6px 6px -6.75px; background: #FFFFFF; -webkit-mask: url(brand/strudel-pack-logo.svg) center / contain no-repeat; mask: url(brand/strudel-pack-logo.svg) center / contain no-repeat; }
 /* forced colors (Windows High Contrast) would paint the background Canvas, the page's own colour: draw the logo in the system text colour */
 @media (forced-colors: active) { .logo { forced-color-adjust: none; background-color: CanvasText; } }
