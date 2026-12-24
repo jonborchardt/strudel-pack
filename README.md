@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="site/brand/strudel-pack-logo-white.svg">
+  <img src="site/brand/strudel-pack-logo-black.svg" alt="" width="288">
+</picture>
+
 # strudel-pack
 
 A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack stems into sample packs, one per song, and keeps a catalog an AI agent (or you) can search by role, section, bar length, lyric or feel. Built for the Nine Inch Nails multitrack releases: *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0.
@@ -8,6 +13,7 @@ A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack 
 packer/     the code            python -m packer build | analyze | index | find | export | serve
 packs/      the packs           one folder per song; the audio is gitignored, the JSON is not
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
+site/brand/                     the logo, the favicon and BRAND.md, the guide to using them
 tests/      a small pytest suite; conftest.py fakes a one-song source tree
 pyproject.toml                  dependencies and the `packer` command
 .claude/skills/sound-store/     the skill an agent in another repo uses to shop here

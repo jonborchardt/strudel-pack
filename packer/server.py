@@ -6,6 +6,9 @@ from pathlib import Path
 
 
 class CorsHandler(SimpleHTTPRequestHandler):
+    # the Windows registry can hand back a wrong type for .svg, and a CSS mask or favicon needs the right one
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".svg": "image/svg+xml"}
+
     def end_headers(self) -> None:
         self.send_header("Access-Control-Allow-Origin", "*")
         self.send_header("Access-Control-Allow-Methods", "GET, HEAD, OPTIONS")
