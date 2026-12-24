@@ -12,6 +12,7 @@ BRAND = REPO / "site" / "brand"
 
 
 def test_committed_copies_match_the_masters():
+    # site/ is not a package, so the generator is loaded by path
     copies = runpy.run_path(str(BRAND / "make_copies.py"))["copies"]()
     assert len(copies) == 4
     for filename, data in copies.items():

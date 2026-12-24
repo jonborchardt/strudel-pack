@@ -104,7 +104,12 @@ The minimum dimensions and clear-space rule are recommended v1.0 usage standards
   dark (`color-scheme: dark` in `site/site.css`), so the header logo is always white
   and does not follow the OS. Its size, colour and margin are set once, in the `.logo`
   rule of `site/site.css`; the 6 px margin plus the SVG's own padding gives the clear
-  space. Neither header is tight, so the mark is not used in the navigation.
+  space above, below and to the right. The left margin is -6.75 px, which cancels the
+  SVG's left padding so the crate sits on the edge the navigation and heading hang
+  on; the page's 20 px padding is the clear space on that side. In forced colors
+  (Windows High Contrast) a rule beside it draws the logo in the system text colour,
+  `CanvasText`, because the browser would otherwise paint it the page's own colour.
+  Neither header is tight, so the mark is not used in the navigation.
 - Browser tab: both pages link `strudel-pack-favicon-black.svg` as the default icon
   and `strudel-pack-favicon-white.svg` under `media="(prefers-color-scheme: dark)"`.
   Chromium and Firefox follow the OS theme; Safari ignores `media` on an icon link

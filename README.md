@@ -13,7 +13,7 @@ A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack 
 packer/     the code            python -m packer build | analyze | index | find | export | serve
 packs/      the packs           one folder per song; the audio is gitignored, the JSON is not
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
-site/brand/                     the logo, the favicon and BRAND.md, the guide to using them
+site/brand/ the brand kit       the logo, the favicon and BRAND.md, the guide to using them
 tests/      a small pytest suite; conftest.py fakes a one-song source tree
 pyproject.toml                  dependencies and the `packer` command
 .claude/skills/sound-store/     the skill an agent in another repo uses to shop here
