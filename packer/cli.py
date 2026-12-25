@@ -11,6 +11,7 @@ from .index import build_index
 from .pack import BuildConfig, build_pack, unchanged
 from .server import serve
 from .licensing import LICENSE
+from .midi import install_maps, load_maps, write_maps
 from .source import find_songs
 from .sources import fetch, find_sources, load_sources, source_license
 from .store import COLUMNS, export_pack, find, load_index, pack_licenses, table
@@ -61,6 +62,9 @@ def main(argv: list[str] | None = None) -> int:
     f.add_argument("--dest", type=Path, help="where to put it (default stems/<id>, gitignored)")
     f.add_argument("--only", help="keep only files whose name contains this")
     f.add_argument("--dry-run", action="store_true", help="list the files and sizes and stop")
+    t = sub.add_parser("tempo", help="list the tempo maps in packer/tempo (packer tempo source=year song=vessel); --write remakes the .mid files from tempo.json")
+    t.add_argument("filters", nargs="*", metavar="key=value", help="source, song, from, key as substrings")
+    t.add_argument("--write", action="store_true", help="rewrite every .mid from tempo.json")
     a = p.parse_args(argv)
 
     if a.cmd == "build":
@@ -155,13 +159,23 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         dest = a.dest or REPO / "stems" / a.id
         files = fetch(rows[0], dest, a.only, a.dry_run)
+        mapped = [] if a.dry_run or not files else install_maps(a.id, dest)
         if not files:
             print("no files match", file=sys.stderr)
             return 2
         for x in files:
             print(f"{int(x['size']) / 1e6:8.1f} MB  {x['name']}")
         print(f"{len(files)} files, {sum(int(x['size']) for x in files) / 1e6:.0f} MB {'would go to' if a.dry_run else '->'} {dest}", file=sys.stderr)
+        if mapped:
+            print(f"tempo map added to: {', '.join(mapped)}", file=sys.stderr)
         print(f"{rows[0]['license']} ({rows[0]['use']}): {rows[0]['terms']}", file=sys.stderr)
+    elif a.cmd == "tempo":
+        if a.write:
+            print(f"{write_maps()} .mid files written", file=sys.stderr)
+        want = _filters(a.filters)
+        rows = [m for m in load_maps() if all(v.lower() in str(m.get(k, "")).lower() for k, v in want.items())]
+        print(table(rows, ("source", "song", "bpm", "beats_per_bar", "key", "from", "check", "file")))
+        print(f"{len(rows)} maps, {sum(1 for m in rows if m.get('file'))} with a .mid under packer/tempo/", file=sys.stderr)
     return 0
 
 

@@ -20,7 +20,7 @@ packer = "packer.cli:main"
 include = ["packer*"]
 
 [tool.setuptools.package-data]
-packer = ["vocab/*.json", "sources.json"]
+packer = ["vocab/*.json", "sources.json", "tempo/*.json", "tempo/*/*.mid"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
