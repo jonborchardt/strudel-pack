@@ -10,8 +10,10 @@ from .features import analyze_pack
 from .index import build_index
 from .pack import BuildConfig, build_pack, unchanged
 from .server import serve
+from .licensing import LICENSE
 from .source import find_songs
-from .store import COLUMNS, export_pack, find, load_index, table
+from .sources import fetch, find_sources, load_sources, source_license
+from .store import COLUMNS, export_pack, find, load_index, pack_licenses, table
 from .vocab import AXES
 
 REPO = Path(__file__).resolve().parent.parent
@@ -51,6 +53,14 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--deploy", action="store_true", help="pack.json deploy: true (ship with a strudel-bench Pages build)")
     e.add_argument("--dry-run", action="store_true", help="list what would be copied and stop")
     e.add_argument("--packs", type=Path, default=REPO / "packs")
+    o = sub.add_parser("sources", help="list what can be fetched and on what terms: packer sources artist=reznor use=open")
+    o.add_argument("filters", nargs="*", metavar="key=value", help="any manifest field as a substring: artist, title, use, license, kind, status")
+    o.add_argument("--json", action="store_true", help="print the full rows, with evidence, quotes and notes")
+    f = sub.add_parser("fetch", help="download one source from the manifest: packer fetch nin-year-zero --only survivalism")
+    f.add_argument("id", help="a source id from `packer sources`")
+    f.add_argument("--dest", type=Path, help="where to put it (default stems/<id>, gitignored)")
+    f.add_argument("--only", help="keep only files whose name contains this")
+    f.add_argument("--dry-run", action="store_true", help="list the files and sizes and stop")
     a = p.parse_args(argv)
 
     if a.cmd == "build":
@@ -67,13 +77,16 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         cfg = BuildConfig(sizes=tuple(int(x) for x in a.sizes.split(",")), threshold_db=a.threshold_db,
                           voice=not a.no_voice, whisper_model=a.whisper_model)
+        license = source_license(a.source) or LICENSE  # a fetched folder carries its own; the stock's otherwise
+        if license["use"] == "personal":
+            print(f"note: {license['terms']}", file=sys.stderr)
         total_clips = total_bytes = built = 0
         for song in songs:
             t0 = time.time()
             m = None if a.force else unchanged(song, a.out, cfg)
             if m is None:
                 print(f"{song.id}: {song.title}, {song.bpm:g} bpm, {len(song.stems)} stems", file=sys.stderr)
-                build_pack(song, a.out, cfg)
+                build_pack(song, a.out, cfg, license)
                 m = analyze_pack(a.out / song.id)
                 built += 1
                 print(f"{song.id}: {m['clipCount']} clips, {m['bytes'] / 1e6:.0f} MB, {time.time() - t0:.0f}s", file=sys.stderr)
@@ -121,8 +134,34 @@ def main(argv: list[str] | None = None) -> int:
             print(table(clips))
             print(f"{len(clips)} clips, {mb:.1f} MB -> {a.dest}", file=sys.stderr)
             return 0
+        closed = [lic["terms"] for lic in pack_licenses(a.packs, clips) if lic["use"] == "personal"]
+        if closed and a.deploy:
+            print("--deploy refused. " + " ".join(closed), file=sys.stderr)
+            return 2
         export_pack(index, a.packs, clips, a.dest, deploy=a.deploy)
         print(f"{len(clips)} clips, {mb:.1f} MB -> {a.dest}  (pack.json, strudel.json, manifest.json, LICENSE-ASSETS.md)", file=sys.stderr)
+        for terms in closed:
+            print(f"note: {terms}", file=sys.stderr)
+    elif a.cmd == "sources":
+        manifest = load_sources()
+        rows = find_sources(manifest, _filters(a.filters))
+        print(json.dumps(rows, indent=1) if a.json else table(rows, ("id", "artist", "title", "kind", "use", "license", "mb", "status")))
+        print(f"{len(rows)} sources, checked {manifest['checked']}; --json shows evidence and notes. Asked for, nothing to fetch: "
+              + ", ".join(k for k in manifest["nothing_to_fetch"] if k != "about"), file=sys.stderr)
+    elif a.cmd == "fetch":
+        rows = [s for s in load_sources()["sources"] if s["id"] == a.id]
+        if not rows:
+            print(f"unknown source id: {a.id} (see `packer sources`)", file=sys.stderr)
+            return 2
+        dest = a.dest or REPO / "stems" / a.id
+        files = fetch(rows[0], dest, a.only, a.dry_run)
+        if not files:
+            print("no files match", file=sys.stderr)
+            return 2
+        for x in files:
+            print(f"{int(x['size']) / 1e6:8.1f} MB  {x['name']}")
+        print(f"{len(files)} files, {sum(int(x['size']) for x in files) / 1e6:.0f} MB {'would go to' if a.dry_run else '->'} {dest}", file=sys.stderr)
+        print(f"{rows[0]['license']} ({rows[0]['use']}): {rows[0]['terms']}", file=sys.stderr)
     return 0
 
 

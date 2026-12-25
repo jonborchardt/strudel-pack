@@ -61,7 +61,7 @@ def unchanged(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any] |
     return manifest
 
 
-def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
+def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig, license: dict[str, str] = LICENSE) -> dict[str, Any]:
     pack_dir = packs_dir / song.id
     if pack_dir.exists():
         shutil.rmtree(pack_dir)  # generated output, ours to replace
@@ -136,20 +136,20 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any]:
     manifest = {
         "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "song": song_info, "sourceDir": str(song.dir), "license": {**LICENSE, "album": song.album}, "config": asdict(cfg),
+        "song": song_info, "sourceDir": str(song.dir), "license": {**license, "album": song.album}, "config": asdict(cfg),
         "bytes": sum(p.stat().st_size for p in pack_dir.rglob("*.wav")),
         "clipCount": sum(len(s["clips"]) for s in stems_out),
         "stems": stems_out,
     }
     pack = {
         "deploy": False,
-        "license": LICENSE["license"],
-        "source": f"{LICENSE['attribution']} - {song.album} - {song.title} multitracks, {song.bpm:g} bpm, {LICENSE['source_url']}",
+        "license": license["license"],
+        "source": f"{license['attribution']} - {song.album} - {song.title} multitracks, {song.bpm:g} bpm, {license['source_url']}",
         "song": song_info,
         "samples": defs,
     }
     (pack_dir / "strudel.json").write_text(json.dumps(sample_map, indent=1) + "\n", encoding="utf-8", newline="\n")
     (pack_dir / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8", newline="\n")
     (pack_dir / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8", newline="\n")
-    write_asset_license(pack_dir, song)
+    write_asset_license(pack_dir, song, license)
     return manifest

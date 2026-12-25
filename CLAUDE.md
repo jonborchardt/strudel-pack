@@ -5,7 +5,7 @@ A sound store: multitrack stems in, one Strudel sample pack per song out, plus a
 ## What is and is not in git
 
 - Committed: `packer/`, `site/`, `tests/`, `pyproject.toml`, `factory.json`, `.github/workflows/ci.yml`, `start.cmd`, `stop.cmd`, `.claude/skills/sound-store/`, and the catalog: `packs/index.json`, `packs/INDEX.md`, every `packs/<song>/{pack,strudel,manifest}.json` and `LICENSE-ASSETS.md`.
-- Ignored: `packs/**/*.wav` (about 18 GB when built), `docs/` (local-only; do not add tracked files there) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
+- Ignored: `packs/**/*.wav` (about 18 GB when built), `docs/` (local-only; do not add tracked files there), `stems/` (what `fetch` downloads) and the source stems (outside the repo, `C:\Users\Jon\Downloads\nin` on Jon's machine). Never try to commit audio. Never assume the wavs exist: `find` works on the JSON alone, `export`, `serve` and the site need a build.
 - After any `packer build`, the catalog JSON changes (timestamps, whisper phrases). Commit it only when the build was intentional.
 - `build` keeps a pack when its stems (sha256), their roles and the config match its manifest, so editing the role keywords in source.py rebuilds exactly the packs whose stems change role on the next `build`. No `--force` needed.
 
@@ -19,6 +19,8 @@ python -m packer index [--out dir]                              # catalog only, 
 python -m packer find key=value ... [--sort col] [--desc] [--limit n] [--json] [--packs dir]
 python -m packer export DEST sound... key=value... [--dry-run] [--deploy] [--packs dir]
 python -m packer serve [--port 8765]                            # http://127.0.0.1:8765 for site/
+python -m packer sources [key=value ...] [--json]               # what can be fetched and on what terms (packer/sources.json)
+python -m packer fetch <id> [--only text] [--dest dir] [--dry-run]   # download one source into stems/<id> (gitignored), then `build` that folder
 ```
 
 Use the venv: `.venv\Scripts\python -m packer ...`. `pip install -e .` also installs a `packer` console script (same `main`). Python 3.11+ (`requires-python` in `pyproject.toml`). `start.cmd` / `stop.cmd` run and stop `serve` in the background on port 8765 (Windows, needs `.venv`).
@@ -40,7 +42,8 @@ This repo is run by orch. `factory.json` holds the checks a job must pass (today
 - `packer/pack.py`: writes one pack folder. `packer/features.py`: numpy port of strudel-bench's `lib/analyze.mjs` plus pitch; `analyze_pack` writes `metrics` on each manifest clip. `packer/index.py`: folds manifests into the catalog and turns metrics into the 0..1 axes (percentile over the store), `feel` and `moods`.
 - `packer/vocab/`: strudel-bench's `descriptors.json` and `overlays.json`, copied, plus `describe` (their `describeAxes` rule) and `moods`. `AXES` there maps axis → metric. Refresh by copying the JSON again; do not edit the words here.
 - `packer/store.py`: `find` (filters over catalog clips) and `export_pack` (subset → self-contained pack folder). `cli.py` wires it all; `__main__.py` makes `python -m packer` work.
-- `packer/licensing.py`: the `LICENSE` dict and the per-pack `LICENSE-ASSETS.md` writer. `packer/models.py`: `Region`. `packer/server.py`: the CORS static server behind `serve`.
+- `packer/sources.json`: the source manifest, no audio. One row per release that can be fetched (archive.org item, which files, licence, the page the licence was read from, a quote, a note saying what was not read first-hand), plus `nothing_to_fetch` (artists asked for, with what exists and why it cannot be taken) and `rejected` (game rips, separated stems, third-party uploads of paid stems). `packer/sources.py`: `fetch` (stdlib download, checked against archive.org's sha1, zips unpacked one folder each, `SOURCE.json` left in the folder) and `source_license`, which `build` reads so the packs carry that row's licence and not the stock's.
+- `packer/licensing.py`: the `LICENSE` dict (the stock's, and the default for a folder with no `SOURCE.json`) and the per-pack `LICENSE-ASSETS.md` writer. `packer/models.py`: `Region`. `packer/server.py`: the CORS static server behind `serve`.
 - `site/`: `index.html` (catalog table), `play.html` (Strudel player), `site.css`. Static, humans only. Do not add agent-facing features there; the CLI is the agent interface.
 - `site/brand/`: the brand kit. `BRAND.md` is the guide and says how the logo is wired into the site and README; follow it when touching either. `strudel-pack-logo.svg` and `strudel-pack-favicon.svg` are the masters: never edit or redraw them. The `-black` / `-white` copies are generated, never hand-edited: `python site/brand/make_copies.py` rewrites them and `tests/test_brand.py` fails when they drift.
 - `.claude/skills/sound-store/`: the skill a *different* repo's agent uses to shop here. Keep it in step with `find` / `export` flags.
@@ -53,4 +56,7 @@ This repo is run by orch. `factory.json` holds the checks a job must pass (today
 - Exported packs follow strudel-bench's user-pack layout (`E:\github2\strudle`, `samples/user/<pack>/`): loose wav per sound, `pack.json` `{ deploy, license, source, samples }`, `samples` defs only use keys strudel-bench's `DEF_KEYS` accepts (`sound begin end bars slices stretch`). Extra metadata goes in `manifest.json`, not `pack.json`.
 - Reuse what is here before writing a helper (audio/segmentation come from the multitrack-compiler-mvp). Clips are never normalized or resampled.
 - A new or changed module gets one small test in `tests/`; the `nin_root` fixture in `conftest.py` fakes a one-song source tree.
-- License is CC BY-NC-SA 3.0, attribution Nine Inch Nails; every pack and every export carries LICENSE-ASSETS.md. Do not drop it.
+- The stock's license is CC BY-NC-SA 3.0, attribution Nine Inch Nails; every pack and every export carries LICENSE-ASSETS.md. Do not drop it.
+- A source row is `use: open` (a public licence or the public domain, read from a page named in `evidence`), `use: granted` (given away to remix, no public licence read, but Jon has said the use is covered: the three other Nine Inch Nails rows, 2026-12-24; treated as open, and only Jon moves a row into it) or `use: personal` (the artist gave it away to remix, no public licence found: work with it on this machine, never commit a clip, and `export --deploy` refuses). Each pack's licence lives in its own `manifest.json`; `export` reads it from there, so a pack built from a `personal` source stays marked through an export.
+- Adding a row: read the licence at its source and put that URL in `evidence` and the sentence in `quote`; what was not read goes in `note` in those words. Only what the rights holder gave away free gets a row. A paid release, a contest whose download is gone or a search that found nothing goes in `nothing_to_fetch` with the date, so the next request is answered without repeating the search. `fetch --dry-run` proves the `files` substrings match before committing.
+- Known ceilings: `fetch` reads archive.org only and does not unpack `.7z`; `build` reads wav stems on a MIDI tempo map, so the mp3 rows and the Byrne/Eno stems (no MIDI: 120 bpm assumed) fetch but do not build into bar-exact packs as they are.
