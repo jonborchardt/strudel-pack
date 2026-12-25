@@ -1,0 +1,2168 @@
+{
+ "about": "Tempo maps for the releases in sources.json. `from: release` is the release's own statement (its MIDI file or its readme), quoted; `from: measured` was measured from the fetched audio and says how well it fits. Every map assumes bar 1 starts at the first sample of the stems, which `check` records where it was tested against real audio. `packer tempo` writes the .mid files from this file.",
+ "maps": [
+  {
+   "source": "nin-the-slip",
+   "song": "1,000,000",
+   "bpm": 136.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Drum intro"
+    ],
+    [
+     6,
+     "Gtr Intro"
+    ],
+    [
+     14,
+     "a1"
+    ],
+    [
+     22,
+     "a1b"
+    ],
+    [
+     30,
+     "A inst"
+    ],
+    [
+     38,
+     "b1"
+    ],
+    [
+     52,
+     "a2"
+    ],
+    [
+     56,
+     "Vx in"
+    ],
+    [
+     64,
+     "Bass"
+    ],
+    [
+     72,
+     "b2"
+    ],
+    [
+     88,
+     "b3"
+    ],
+    [
+     104,
+     "Outro"
+    ],
+    [
+     112,
+     "Outro Gtr"
+    ],
+    [
+     120,
+     "Bass"
+    ],
+    [
+     128,
+     "8 Add"
+    ],
+    [
+     136,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/1-000-000/manifest.json holds them",
+   "file": "nin-the-slip/1-000-000.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "1 Ghosts I",
+   "bpm": 60.0,
+   "beats_per_bar": 3.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     18,
+     "FK 1"
+    ],
+    [
+     26,
+     "FK 2 enter"
+    ],
+    [
+     38,
+     "FK hi Melody"
+    ],
+    [
+     50,
+     "FK out"
+    ],
+    [
+     59,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/1-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/1-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "10 Ghosts II",
+   "bpm": 102.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Claps"
+    ],
+    [
+     6,
+     "Extend"
+    ],
+    [
+     14,
+     "AB Gtr Loops"
+    ],
+    [
+     46,
+     "Drop"
+    ],
+    [
+     54,
+     "Outro AB"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/10-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/10-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "11 Ghosts II",
+   "bpm": 90.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Marker 11"
+    ],
+    [
+     2,
+     "Gtr In"
+    ],
+    [
+     6,
+     "Double Bass"
+    ],
+    [
+     10,
+     "Bt"
+    ],
+    [
+     14,
+     "Classical 1"
+    ],
+    [
+     22,
+     "Dropping Bombs"
+    ],
+    [
+     26,
+     "Build"
+    ],
+    [
+     38,
+     "Piano break"
+    ],
+    [
+     46,
+     "Drop"
+    ],
+    [
+     47,
+     "Outro"
+    ],
+    [
+     55,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/11-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/11-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "12 Ghosts II",
+   "bpm": 75.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     21,
+     "Into Outro"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/12-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/12-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "13 Ghosts II",
+   "bpm": 59.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "start"
+    ],
+    [
+     10,
+     "Drum"
+    ],
+    [
+     16,
+     "Logic string"
+    ],
+    [
+     18,
+     "Drones"
+    ],
+    [
+     45,
+     "Drone out"
+    ],
+    [
+     51,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/13-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/13-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "14 Ghosts II",
+   "bpm": 83.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "start bt"
+    ],
+    [
+     9,
+     "A 1"
+    ],
+    [
+     25,
+     "B"
+    ],
+    [
+     33,
+     "BFD"
+    ],
+    [
+     37,
+     "A 2"
+    ],
+    [
+     44,
+     "Adrian"
+    ],
+    [
+     49,
+     "B 2"
+    ],
+    [
+     57,
+     "Outro"
+    ],
+    [
+     65,
+     "Ruff end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/14-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/14-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "15 Ghosts II",
+   "bpm": 101.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     50,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/15-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/15-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "16 Ghosts II",
+   "bpm": 102.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "start"
+    ],
+    [
+     30,
+     "Big Gtrs"
+    ],
+    [
+     46,
+     "Outro ish"
+    ],
+    [
+     61,
+     "At out"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/16-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/16-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "17 Ghosts II",
+   "bpm": 81.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Staart"
+    ],
+    [
+     34,
+     "Drop"
+    ],
+    [
+     42,
+     "Gtr end"
+    ],
+    [
+     48,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/17-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/17-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "18 Ghosts II",
+   "bpm": 86.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Start"
+    ],
+    [
+     9,
+     "Gtr enter"
+    ],
+    [
+     17,
+     "Bass 1"
+    ],
+    [
+     33,
+     "Gtr Riff"
+    ],
+    [
+     49,
+     "Bass 2 -Vocal"
+    ],
+    [
+     65,
+     "French Connection Moment"
+    ],
+    [
+     81,
+     "Bass New Gtr Riff"
+    ],
+    [
+     86,
+     "Vocal Build"
+    ],
+    [
+     105,
+     "Vocals Out"
+    ],
+    [
+     113,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/18-ghosts-ii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/18-ghosts-ii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "19 Ghosts III",
+   "bpm": 80.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/19-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/19-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "2 Ghosts I",
+   "bpm": 63.0,
+   "beats_per_bar": 3.0,
+   "markers": [
+    [
+     1,
+     "Start"
+    ],
+    [
+     25,
+     "Lo Piano"
+    ],
+    [
+     33,
+     "Piano Melody"
+    ],
+    [
+     77,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/2-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/2-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "20 Ghosts III",
+   "bpm": 140.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "intro"
+    ],
+    [
+     10,
+     "A"
+    ],
+    [
+     26,
+     "B"
+    ],
+    [
+     34,
+     "Apres"
+    ],
+    [
+     38,
+     "A2"
+    ],
+    [
+     54,
+     "B2"
+    ],
+    [
+     62,
+     "B2 b"
+    ],
+    [
+     78,
+     "Piano part"
+    ],
+    [
+     298,
+     "Ak Baking Track"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/20-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/20-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "21 Ghosts III",
+   "bpm": 71.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Marker 2"
+    ],
+    [
+     2,
+     "intro"
+    ],
+    [
+     16,
+     "Drms"
+    ],
+    [
+     18,
+     "Synth noiz"
+    ],
+    [
+     26,
+     "dropish"
+    ],
+    [
+     34,
+     "B sect"
+    ],
+    [
+     50,
+     "Track stop"
+    ],
+    [
+     53,
+     "end"
+    ],
+    [
+     53,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/21-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/21-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "22 Ghosts III",
+   "bpm": 120.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "in"
+    ],
+    [
+     78,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/22-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/22-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "23 Ghosts III",
+   "bpm": 73.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "intro"
+    ],
+    [
+     6,
+     "A1"
+    ],
+    [
+     14,
+     "B1"
+    ],
+    [
+     22,
+     "Apres Ch"
+    ],
+    [
+     27,
+     "A2"
+    ],
+    [
+     35,
+     "B2"
+    ],
+    [
+     43,
+     "Outro"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/23-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/23-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "24 Ghosts III",
+   "bpm": 122.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "In"
+    ],
+    [
+     6,
+     "Synth 1"
+    ],
+    [
+     14,
+     "Synth 2"
+    ],
+    [
+     38,
+     "Drop"
+    ],
+    [
+     54,
+     "Back in  Voice hook"
+    ],
+    [
+     78,
+     "Out"
+    ],
+    [
+     86,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/24-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/24-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "25 Ghosts III",
+   "bpm": 54.0,
+   "beats_per_bar": 3.0,
+   "markers": [
+    [
+     2,
+     "Intro"
+    ],
+    [
+     6,
+     "Music in"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/25-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/25-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "26 Ghosts III",
+   "bpm": 158.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     6,
+     "in"
+    ],
+    [
+     18,
+     "Riff"
+    ],
+    [
+     30,
+     "RE In"
+    ],
+    [
+     54,
+     "Outro"
+    ],
+    [
+     80,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/26-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/26-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "27 Ghosts III",
+   "bpm": 138.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Intro"
+    ],
+    [
+     8,
+     "1."
+    ],
+    [
+     9,
+     "B1"
+    ],
+    [
+     17,
+     "A.1"
+    ],
+    [
+     33,
+     "B2"
+    ],
+    [
+     49,
+     "A 2"
+    ],
+    [
+     65,
+     "B3"
+    ],
+    [
+     81,
+     "Outro"
+    ],
+    [
+     98,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/27-ghosts-iii/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/27-ghosts-iii.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "28 Ghosts IV",
+   "bpm": 60.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     5,
+     "V1"
+    ],
+    [
+     13,
+     "V1B"
+    ],
+    [
+     21,
+     "B 1"
+    ],
+    [
+     31,
+     "Drop"
+    ],
+    [
+     33,
+     "A2"
+    ],
+    [
+     41,
+     "B2"
+    ],
+    [
+     51,
+     "Marker 5"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/28-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/28-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "29 Ghosts IV",
+   "bpm": 99.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     6,
+     "Flute"
+    ],
+    [
+     10,
+     "Bass"
+    ],
+    [
+     18,
+     "Piano 1"
+    ],
+    [
+     28,
+     "Piano Hook 1"
+    ],
+    [
+     34,
+     "Bass 2"
+    ],
+    [
+     42,
+     "Piano 2"
+    ],
+    [
+     52,
+     "Piano Hook 2"
+    ],
+    [
+     58,
+     "Outro"
+    ],
+    [
+     62,
+     "Bass Out"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/29-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/29-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "3 Ghosts I",
+   "bpm": 135.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "intro"
+    ],
+    [
+     17,
+     "A1"
+    ],
+    [
+     33,
+     "A2"
+    ],
+    [
+     49,
+     "b1"
+    ],
+    [
+     65,
+     "A3"
+    ],
+    [
+     81,
+     "A4"
+    ],
+    [
+     97,
+     "B2"
+    ],
+    [
+     113,
+     "Outro"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/3-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/3-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "30 Ghosts IV",
+   "bpm": 95.0,
+   "beats_per_bar": 7.0,
+   "markers": [
+    [
+     2,
+     "Intro Bt"
+    ],
+    [
+     6,
+     "Music"
+    ],
+    [
+     10,
+     "Ultra"
+    ],
+    [
+     11,
+     "Wierd gtr"
+    ],
+    [
+     14,
+     "Wierd Melody"
+    ],
+    [
+     20,
+     "Beat Like"
+    ],
+    [
+     26,
+     "Drop"
+    ],
+    [
+     30,
+     "Back in"
+    ],
+    [
+     34,
+     "Marimba"
+    ],
+    [
+     38,
+     "Fade"
+    ],
+    [
+     42,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/30-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/30-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "31 Ghosts IV",
+   "bpm": 61.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Beat"
+    ],
+    [
+     5,
+     "Vrs 1"
+    ],
+    [
+     14,
+     "Chorus"
+    ],
+    [
+     21,
+     "v2"
+    ],
+    [
+     29,
+     "Ch 2"
+    ],
+    [
+     37,
+     "Bt"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/31-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/31-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "32 Ghosts IV",
+   "bpm": 122.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Start"
+    ],
+    [
+     9,
+     "4s"
+    ],
+    [
+     21,
+     "Mando 1"
+    ],
+    [
+     41,
+     "hi Mando"
+    ],
+    [
+     65,
+     "Drop"
+    ],
+    [
+     81,
+     "Piano Back"
+    ],
+    [
+     85,
+     "Back in"
+    ],
+    [
+     93,
+     "Full Live Bass"
+    ],
+    [
+     105,
+     "Mando Hi Back"
+    ],
+    [
+     134,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/32-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/32-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "33 Ghosts IV",
+   "bpm": 89.5,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "intro"
+    ],
+    [
+     17,
+     "V1"
+    ],
+    [
+     33,
+     "v1 b"
+    ],
+    [
+     41,
+     "Ch 1"
+    ],
+    [
+     45,
+     "Apres Ch"
+    ],
+    [
+     47,
+     "V2"
+    ],
+    [
+     55,
+     "V2b"
+    ],
+    [
+     61,
+     "Ch2"
+    ],
+    [
+     69,
+     "Apres ch 2"
+    ],
+    [
+     73,
+     "Outro 1"
+    ],
+    [
+     81,
+     "Outro 2"
+    ],
+    [
+     91,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/33-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/33-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "34 Ghosts IV",
+   "bpm": 64.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "A 1"
+    ],
+    [
+     14,
+     "A 2"
+    ],
+    [
+     22,
+     "B1"
+    ],
+    [
+     42,
+     "Drop"
+    ],
+    [
+     44,
+     "B2"
+    ],
+    [
+     98,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/34-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/34-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "35 Ghosts IV",
+   "bpm": 74.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "In"
+    ],
+    [
+     6,
+     "resonator"
+    ],
+    [
+     10,
+     "Delay"
+    ],
+    [
+     14,
+     "riff 1"
+    ],
+    [
+     18,
+     "Main Verse riff"
+    ],
+    [
+     26,
+     "Chorus"
+    ],
+    [
+     34,
+     "Drop"
+    ],
+    [
+     38,
+     "V2"
+    ],
+    [
+     46,
+     "Ch2"
+    ],
+    [
+     54,
+     "Outro"
+    ],
+    [
+     58,
+     "Outro riff"
+    ],
+    [
+     67,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/35-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/35-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "36 Ghosts IV",
+   "bpm": 64.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     3,
+     "Piano"
+    ],
+    [
+     27,
+     "B"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/36-ghosts-iv/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/36-ghosts-iv.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "37 Ghosts",
+   "bpm": 143.5,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Start"
+    ],
+    [
+     34,
+     "Bucchy Drop"
+    ],
+    [
+     38,
+     "Pluck"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/37-ghosts/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/37-ghosts.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "38 Ghosts",
+   "bpm": 132.0,
+   "beats_per_bar": 6.0,
+   "markers": [],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/38-ghosts/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/38-ghosts.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "4 Ghosts I",
+   "bpm": 72.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "In"
+    ],
+    [
+     6,
+     "Heavy 1"
+    ],
+    [
+     9,
+     "Drop 1"
+    ],
+    [
+     10,
+     "Drums"
+    ],
+    [
+     14,
+     "Heavy 2"
+    ],
+    [
+     26,
+     "Heavy 3"
+    ],
+    [
+     34,
+     "Outro"
+    ],
+    [
+     87,
+     "Marker 1"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/4-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/4-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "5 Ghosts I",
+   "bpm": 81.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     10,
+     "start"
+    ],
+    [
+     14,
+     "Gtr Pat 1"
+    ],
+    [
+     30,
+     "Gtr Pat 2"
+    ],
+    [
+     42,
+     "Gtr Pat 3 Chorus"
+    ],
+    [
+     66,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/5-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/5-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "6 Ghosts I",
+   "bpm": 61.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Idea start"
+    ],
+    [
+     5,
+     "Mtron"
+    ],
+    [
+     11,
+     "Kon start"
+    ],
+    [
+     41,
+     "further away"
+    ],
+    [
+     53,
+     "chord change back"
+    ],
+    [
+     67,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/6-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/6-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "7 Ghosts I",
+   "bpm": 98.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Bt"
+    ],
+    [
+     6,
+     "Kaoss"
+    ],
+    [
+     10,
+     "Gtr"
+    ],
+    [
+     30,
+     "Voyager"
+    ],
+    [
+     35,
+     "L"
+    ],
+    [
+     39,
+     "R"
+    ],
+    [
+     43,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/7-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/7-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "8 Ghosts I",
+   "bpm": 56.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Intro Beat"
+    ],
+    [
+     4,
+     "a 1"
+    ],
+    [
+     20,
+     "b1"
+    ],
+    [
+     28,
+     "a2"
+    ],
+    [
+     36,
+     "Outro"
+    ],
+    [
+     45,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/8-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/8-ghosts-i.mid"
+  },
+  {
+   "source": "nin-ghosts-i-iv",
+   "song": "9 Ghosts I",
+   "bpm": 80.0,
+   "beats_per_bar": 3.0,
+   "markers": [
+    [
+     1,
+     "Start"
+    ],
+    [
+     3,
+     "Bt"
+    ],
+    [
+     7,
+     "Piano"
+    ],
+    [
+     19,
+     "FK"
+    ],
+    [
+     43,
+     "Drones"
+    ],
+    [
+     59,
+     "Drm with Samp"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/9-ghosts-i/manifest.json holds them",
+   "file": "nin-ghosts-i-iv/9-ghosts-i.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "999,999",
+   "bpm": 91.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     3,
+     "top"
+    ],
+    [
+     11,
+     "insert 8 bars"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/999-999/manifest.json holds them",
+   "file": "nin-the-slip/999-999.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Corona Radiata",
+   "bpm": 55.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     4,
+     "Track 2"
+    ],
+    [
+     28,
+     "rozz"
+    ],
+    [
+     38,
+     "2.28"
+    ],
+    [
+     60,
+     "Possible end"
+    ],
+    [
+     68,
+     "Print 2 Here"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/corona-radiata/manifest.json holds them",
+   "file": "nin-the-slip/corona-radiata.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Demon Seed",
+   "bpm": 132.0,
+   "beats_per_bar": 6.0,
+   "markers": [
+    [
+     3,
+     "Start"
+    ],
+    [
+     15,
+     "Riff 1"
+    ],
+    [
+     23,
+     "Hi tone"
+    ],
+    [
+     35,
+     "riff 2"
+    ],
+    [
+     43,
+     "gtr Add"
+    ],
+    [
+     71,
+     "Mid"
+    ],
+    [
+     87,
+     "Back in"
+    ],
+    [
+     99,
+     "There is a seed"
+    ],
+    [
+     111,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/demon-seed/manifest.json holds them",
+   "file": "nin-the-slip/demon-seed.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Discipline",
+   "bpm": 122.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "intro"
+    ],
+    [
+     6,
+     "gtr"
+    ],
+    [
+     14,
+     "a1"
+    ],
+    [
+     30,
+     "Chorus 1"
+    ],
+    [
+     38,
+     "ReIntro"
+    ],
+    [
+     42,
+     "a2"
+    ],
+    [
+     58,
+     "Chorus 2"
+    ],
+    [
+     66,
+     "piano"
+    ],
+    [
+     74,
+     "Drm break"
+    ],
+    [
+     82,
+     "Piano in"
+    ],
+    [
+     90,
+     "Full vx"
+    ],
+    [
+     98,
+     "Music Back"
+    ],
+    [
+     122,
+     "Fade Start"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/discipline/manifest.json holds them",
+   "file": "nin-the-slip/discipline.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Echoplex",
+   "bpm": 124.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Intro"
+    ],
+    [
+     6,
+     "gtr Intro"
+    ],
+    [
+     10,
+     "V1"
+    ],
+    [
+     28,
+     "CH1"
+    ],
+    [
+     36,
+     "Re In"
+    ],
+    [
+     40,
+     "V2"
+    ],
+    [
+     52,
+     "CH2"
+    ],
+    [
+     68,
+     "Break"
+    ],
+    [
+     76,
+     "ch3"
+    ],
+    [
+     84,
+     "Ch 3 gtr Double+Piano"
+    ],
+    [
+     92,
+     "New Riff 1"
+    ],
+    [
+     100,
+     "Claps"
+    ],
+    [
+     108,
+     "Pluk Gtrs"
+    ],
+    [
+     116,
+     "More gtrs"
+    ],
+    [
+     132,
+     "drop"
+    ],
+    [
+     140,
+     "Drm out"
+    ],
+    [
+     148,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/echoplex/manifest.json holds them",
+   "file": "nin-the-slip/echoplex.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Head Down",
+   "bpm": 122.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Beat"
+    ],
+    [
+     6,
+     "Gtr"
+    ],
+    [
+     14,
+     "V1"
+    ],
+    [
+     30,
+     "P1"
+    ],
+    [
+     38,
+     "Ch 1"
+    ],
+    [
+     50,
+     "Marker 15"
+    ],
+    [
+     54,
+     "Drop"
+    ],
+    [
+     58,
+     "V2"
+    ],
+    [
+     74,
+     "Ch 2"
+    ],
+    [
+     90,
+     "Mid drop"
+    ],
+    [
+     107,
+     "Ch 3"
+    ],
+    [
+     122,
+     "Outro"
+    ],
+    [
+     151,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/head-down/manifest.json holds them",
+   "file": "nin-the-slip/head-down.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Letting You",
+   "bpm": 91.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     2,
+     "Intro"
+    ],
+    [
+     4,
+     "Modular 1"
+    ],
+    [
+     12,
+     "v1"
+    ],
+    [
+     16,
+     "vb1"
+    ],
+    [
+     20,
+     "ch1"
+    ],
+    [
+     28,
+     "drop"
+    ],
+    [
+     30,
+     "Modular 2"
+    ],
+    [
+     34,
+     "v2"
+    ],
+    [
+     38,
+     "vb2"
+    ],
+    [
+     42,
+     "Ch2"
+    ],
+    [
+     50,
+     "M8"
+    ],
+    [
+     54,
+     "V3"
+    ],
+    [
+     58,
+     "Ch3"
+    ],
+    [
+     66,
+     "Outro"
+    ],
+    [
+     89,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/letting-you/manifest.json holds them",
+   "file": "nin-the-slip/letting-you.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "Lights in the Sky",
+   "bpm": 55.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     1,
+     "Short Selection"
+    ],
+    [
+     2,
+     "Verse 1"
+    ],
+    [
+     18,
+     "Chorus 1"
+    ],
+    [
+     26,
+     "Verse 2"
+    ],
+    [
+     42,
+     "Chorus 2"
+    ],
+    [
+     50,
+     "End"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/lights-in-the-sky/manifest.json holds them",
+   "file": "nin-the-slip/lights-in-the-sky.mid"
+  },
+  {
+   "source": "nin-the-slip",
+   "song": "The Four of Us are Dying",
+   "bpm": 83.0,
+   "beats_per_bar": 4.0,
+   "markers": [
+    [
+     3,
+     "Top"
+    ],
+    [
+     11,
+     "Bass"
+    ],
+    [
+     19,
+     "Weird Gtrs enter"
+    ],
+    [
+     67,
+     "New Sect"
+    ],
+    [
+     75,
+     "Bass"
+    ],
+    [
+     83,
+     "Bak in"
+    ],
+    [
+     87,
+     "Riff"
+    ],
+    [
+     101,
+     "end"
+    ]
+   ],
+   "from": "release",
+   "quote": "the release's own Markers and Tempo MIDI file, first tempo and last meter, as packs/the-four-of-us-are-dying/manifest.json holds them",
+   "file": "nin-the-slip/the-four-of-us-are-dying.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Hyperpower!",
+   "from": "release",
+   "quote": "Hyperpower! Recorded at 86 BPM 4/4 and in the key of B",
+   "key": "B",
+   "bpm": 86.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/hyperpower.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "The Beginning of the End",
+   "from": "release",
+   "quote": "The Beginning of the End Recorded at 138 BPM 4/4 and in the key of D",
+   "key": "D",
+   "bpm": 138.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/the-beginning-of-the-end.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Survivalism",
+   "from": "release",
+   "quote": "Survivalism Recorded at 260 BPM 4/4 and in the key of A",
+   "key": "A",
+   "bpm": 260.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/survivalism.mid",
+   "note": "The release states 260 BPM: a bar of this map is half the bar a listener counts at 130."
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "The Good Soldier",
+   "from": "release",
+   "quote": "The Good Soldier Recorded at 87.43 BPM 4/4 and in the key of C",
+   "key": "C",
+   "bpm": 87.43,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/the-good-soldier.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Vessel",
+   "from": "release",
+   "quote": "Vessel Recorded at 91.9941 BPM 4/4 and in the key of G",
+   "key": "G",
+   "bpm": 91.9941,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/vessel.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Me, I'm Not",
+   "from": "release",
+   "quote": "Me, I'm Not Recorded at 70 BPM 4/4 and in the key of G",
+   "key": "G",
+   "bpm": 70.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/me-i-m-not.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Capital G",
+   "from": "release",
+   "quote": "Capital G Recorded at 109.0001 BPM 4/4 and in the key of E flat",
+   "key": "E flat",
+   "bpm": 109.0001,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/capital-g.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "My Violent Heart",
+   "from": "release",
+   "quote": "My Violent Heart Recorded at 106 BPM 4/4 and in the key of B flat",
+   "key": "B flat",
+   "bpm": 106.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/my-violent-heart.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "The Warning",
+   "from": "release",
+   "quote": "The Warning Recorded at 90 BPM 4/4 and in the key of A#",
+   "key": "A#",
+   "bpm": 90.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/the-warning.mid",
+   "check": "2026-12-24: clap and drum stems, 216 s. Onsets sit on the sixteenth grid from sample 0 (+3 to +7 ms, the detector's own lag) in the first, middle and last third alike."
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "God Given",
+   "from": "release",
+   "quote": "God Given Recorded at 106 BPM 4/4 and in the key of A",
+   "key": "A",
+   "bpm": 106.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/god-given.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Meet Your Master",
+   "from": "release",
+   "quote": "Meet Your Master Recorded at 83 BPM 4/4 and in the key of D#",
+   "key": "D#",
+   "bpm": 83.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/meet-your-master.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "The Greater Good",
+   "from": "release",
+   "quote": "The Greater Good Recorded at 83 BPM 4/4 and in the key of D",
+   "key": "D",
+   "bpm": 83.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/the-greater-good.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "The Great Destroyer",
+   "from": "release",
+   "quote": "The Great Destroyer Recorded at 150 BPM 4/4 and in the key of E",
+   "key": "E",
+   "bpm": 150.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/the-great-destroyer.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Another Version of the Truth",
+   "from": "release",
+   "quote": "Another Version of the Truth has two main sections. The A section was recorded at 89 BPM and is in 4/4 and in the key of A minor. The last two bars of the A section are in 3/4. The B section was recorded at 80 BPM is in 4/4 and in the key of G major.",
+   "file": null,
+   "note": "More than one tempo or meter, and the release does not say where they change: no map without the audio."
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "In This Twilight",
+   "from": "release",
+   "quote": "In This Twilight Recorded at 110 BPM 4/4 and in the key of A",
+   "key": "A",
+   "bpm": 110.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/in-this-twilight.mid"
+  },
+  {
+   "source": "nin-year-zero",
+   "song": "Zero-Sum",
+   "from": "release",
+   "quote": "Zero-Sum Recorded at 74 BPM 4/4 and in the key of A",
+   "key": "A",
+   "bpm": 74.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "nin-year-zero/zero-sum.mid"
+  },
+  {
+   "source": "reznor-ross-the-social-network",
+   "song": "In Motion",
+   "from": "release",
+   "quote": "In Motion Trent Reznor and Atticus Ross 124bpm",
+   "bpm": 124.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "reznor-ross-the-social-network/in-motion.mid",
+   "note": "The release states the tempo only; 4/4 is assumed."
+  },
+  {
+   "source": "reznor-ross-the-social-network",
+   "song": "On We March",
+   "from": "release",
+   "quote": "On We March Trent Reznor and Atticus Ross 74bpm",
+   "bpm": 74.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "reznor-ross-the-social-network/on-we-march.mid",
+   "note": "The release states the tempo only; 4/4 is assumed."
+  },
+  {
+   "source": "how-to-destroy-angels",
+   "song": "A Drowning",
+   "from": "release",
+   "quote": "How to Destroy Angels A Drowning 60BPM 4/4",
+   "bpm": 60.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "how-to-destroy-angels/a-drowning.mid"
+  },
+  {
+   "source": "how-to-destroy-angels",
+   "song": "The Space In Between",
+   "from": "release",
+   "quote": "How to Destroy Angels The Space in Between 74bpm 4/4",
+   "bpm": 74.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "how-to-destroy-angels/the-space-in-between.mid",
+   "check": "2026-12-24: drum stem, 220 s. Onsets sit on the sixteenth grid from sample 0 (-1 to -5 ms) in the first, middle and last third alike."
+  },
+  {
+   "source": "saul-williams-niggytardust",
+   "song": "Banged and Blown Through",
+   "from": "release",
+   "quote": "Banged and Blown Through Recorded at 112 BPM 4/4 and in the key of D",
+   "key": "D",
+   "bpm": 112.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "file": "saul-williams-niggytardust/banged-and-blown-through.mid"
+  },
+  {
+   "source": "saul-williams-niggytardust",
+   "song": "Break",
+   "from": "release",
+   "quote": "Break Recorded at 130 BPM. 6/4 in the verses and 5/4 in the choruses and is in the key of E",
+   "key": "E",
+   "file": null,
+   "note": "One tempo, 130, but 6/4 verses and 5/4 choruses, and the release does not say where they change: no map without the audio.",
+   "bpm": 130.0
+  },
+  {
+   "source": "nin-the-hand-that-feeds",
+   "song": "The Hand That Feeds",
+   "bpm": 128.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "from": "measured",
+   "quote": "Measured 2026-12-24 from 'THTF 14 Drum Comp.flac' (218 s): the best-fitting beat is 128.00 bpm (128.0025 found; the other candidates were its 3:2, 3:4, 5:4 and 1:2 ratios), with the onsets +4 ms off the sixteenth grid in the first, middle and last third alike. The release states no tempo; 4/4 is assumed.",
+   "check": "2026-12-24: the measurement is the check; no drift over the song.",
+   "file": "nin-the-hand-that-feeds/the-hand-that-feeds.mid"
+  },
+  {
+   "source": "nin-only",
+   "song": "Only",
+   "bpm": 112.0,
+   "beats_per_bar": 4.0,
+   "markers": [],
+   "from": "measured",
+   "quote": "Measured 2026-12-24 from 'only - Drums.flac' of the Pro Tools export (282 s): 112.00 bpm (112.0005 found), onsets -4 ms off the sixteenth grid and +1 ms off the beat in the first, middle and last third alike; the tambourine stem agrees (111.995). The release states no tempo; 4/4 is assumed.",
+   "check": "2026-12-24: the measurement is the check; no drift over the song. Measured on the Pro Tools export only: the Ableton export is arranged differently, by its uploader's note.",
+   "file": "nin-only/only.mid"
+  }
+ ]
+}

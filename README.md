@@ -7,10 +7,10 @@
 
 A sound store for [Strudel](https://strudel.cc). It cuts a folder of multitrack stems into sample packs, one per song, and keeps a catalog an AI agent (or you) can search by role, section, bar length, lyric or feel. Built for the Nine Inch Nails multitrack releases: *The Slip* (10 songs) and *Ghosts I-IV* (38 instrumentals), both CC BY-NC-SA 3.0.
 
-**What is in git:** the code, the catalog (`packs/index.json`, `packs/INDEX.md`, each pack's `pack.json` / `strudel.json` / `manifest.json`). **What is not:** the source stems and the cut audio. Clone the repo and you can browse and search everything; to hear or export anything, fabricate the packs once (below).
+**What is in git:** the code, the catalog (`packs/index.json`, `packs/INDEX.md`, each pack's `pack.json` / `strudel.json` / `manifest.json`), the list of where more stems can be fetched and on what terms (`packer/sources.json`), and a tempo map for each of their songs (`packer/tempo/`). **What is not:** the source stems and the cut audio. Clone the repo and you can browse and search everything; to hear or export anything, fabricate the packs once (below).
 
 ```
-packer/     the code            python -m packer build | analyze | index | find | export | serve
+packer/     the code            python -m packer build | analyze | index | find | export | serve | sources | fetch | tempo
 packs/      the packs           one folder per song; the audio is gitignored, the JSON is not
 site/       static pages        index.html browses the catalog, play.html plays Strudel against the packs (for humans)
 site/brand/ the brand kit       the logo, the favicon and BRAND.md, the guide to using them
@@ -187,7 +187,24 @@ Each row is one of three kinds, and the difference decides what may leave this m
 
 A pack built from a `personal` source says so in its `LICENSE-ASSETS.md`, and `export --deploy` refuses it. The same file lists the artists that were asked for and have nothing to fetch (sold stems, closed contests, app-only releases, or nothing at all), and what must never be added: game rips, stems separated from a released record, third-party uploads of paid stems.
 
-`fetch` checks every download against the sha1 archive.org publishes and unpacks zips one folder each. It does not unpack `.7z`, and `build` wants wav stems with a MIDI tempo map, so the mp3 rows and the Byrne/Eno stems download but are cut by hand.
+`fetch` checks every download against the sha1 archive.org publishes, unpacks zips one folder each, and drops the song's tempo map into any song folder that has none. It does not unpack `.7z`, and `build` wants wav stems, so the mp3 rows and the FLAC exports download but are cut by hand.
+
+## Tempo maps
+
+Most of these releases ship no tempo map, and without one a stem is just a long file. This repo keeps one per song in [packer/tempo/](packer/tempo/): a small MIDI file with the tempo, the meter and, where the release had them, the section markers on their bar lines. Drop it into a DAW beside the stems and the grid is right. The audio is yours to fetch; the map is here.
+
+```
+python -m packer tempo                      # every map: source, song, bpm, meter, key, where the number came from
+python -m packer tempo source=year song=vessel
+```
+
+`packer/tempo/tempo.json` is the record and says where each number came from:
+
+- `from: release` is the release's own word, quoted in the row: the *Markers and Tempo* MIDI file of *The Slip* and *Ghosts I-IV* (with section markers), or the readme beside the stems ("Recorded at 91.9941 BPM 4/4 and in the key of G").
+- `from: measured` was found from the fetched audio, and the row says how well it fits.
+- `check` is on a row whose map was held against real stems: the drum onsets stay on the grid from the start of the song to the end.
+
+Every map assumes bar 1 starts at the first sample of the stems, which is how these sessions were bounced and what the checks found. A song the release gives two tempos or two meters for (*Another Version of the Truth*, Saul Williams' *Break*) has a row and no map, because the release does not say where they change. *Survivalism* is stated at 260 BPM: its bars are half as long as the ones a listener counts.
 
 ## Listen (humans)
 
