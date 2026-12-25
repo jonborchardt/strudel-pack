@@ -187,7 +187,7 @@ Each row is one of three kinds, and the difference decides what may leave this m
 
 A pack built from a `personal` source says so in its `LICENSE-ASSETS.md`, and `export --deploy` refuses it. The same file lists the artists that were asked for and have nothing to fetch (sold stems, closed contests, app-only releases, or nothing at all), and what must never be added: game rips, stems separated from a released record, third-party uploads of paid stems.
 
-`fetch` checks every download against the sha1 archive.org publishes, unpacks zips one folder each, and drops the song's tempo map into any song folder that has none. It does not unpack `.7z`, and `build` wants wav stems, so the mp3 rows and the FLAC exports download but are cut by hand.
+`fetch` checks every download against the sha1 archive.org publishes, unpacks zips one folder each, and drops the song's tempo map into any song folder that has none. It does not unpack `.7z`. `build` reads wav, flac and mp3: a song folder's stems are the audio files of the one folder nearest the top that holds any, and a loose audio file (a whole mix, a recording) is a one-stem song. A song with no tempo map is cut as if 120 bpm 4/4 and `build` says so: its hits are usable, its loops are not on the song's bars.
 
 ## Tempo maps
 

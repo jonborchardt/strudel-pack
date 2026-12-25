@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .audio import read_wav
+from .audio import read_audio
 from .loops import bar_seconds
 
 FRAME, HOP = 2048, 1024
@@ -175,7 +175,7 @@ def analyze_pack(pack_dir: Path) -> dict:
     steps = int(round(song["beats_per_bar"] * 4))
     for s in m["stems"]:
         for c in s["clips"]:
-            audio, info = read_wav(pack_dir / c["file"])
+            audio, info = read_audio(pack_dir / c["file"])
             met = analyze(audio, info.samplerate, cps, steps)
             if s["role"] in TONAL:
                 p = pitch(audio, info.samplerate)

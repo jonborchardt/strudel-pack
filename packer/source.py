@@ -6,7 +6,8 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
-ROLES = ("vocal", "drums", "perc", "bass", "guitar", "keys", "strings", "winds", "drone", "synth", "other")
+from .audio import AUDIO_SUFFIXES
+
 # first match wins; two-letter abbreviations must be whole words. Tuned on The Slip and Ghosts I-IV stem names.
 _ROLE_KEYWORDS = [
     ("vocal", (r"\bvoc", r"\bvox", r"\bvx\b", r"\blv\b", r"\bbv\d?\b", r"\bwoo\b", r"voice", r"throat", r"chant", r"\btalk",
@@ -138,21 +139,39 @@ def section_at(song: Song, bar: int) -> str:
 def song_title(folder_name: str) -> tuple[str, str, str]:
     """(album, track number, title) from "Official - <Album> <NN> <Title> (...)"; the folder name itself when it is not."""
     m = re.match(r"(?:Official - )?(.+?) (\d\d) (.+?) \(", folder_name)
-    return (m.group(1), m.group(2), m.group(3)) if m else ("", "", folder_name)
+    if m:
+        return m.group(1), m.group(2), m.group(3)
+    # "Official - The Hand That Feeds - (converted - full length from garageband)" -> "The Hand That Feeds"
+    bare = re.sub(r"\(.*$", "", re.sub(r"^Official - ", "", folder_name)).strip(" -")
+    return "", "", bare or folder_name
 
 
-def find_songs(root: Path) -> list[Song]:
-    folders = [p for p in sorted(root.iterdir()) if p.is_dir() and any(p.rglob("*.wav"))]
-    parsed = [song_title(p.name) for p in folders]
-    titles = Counter(t for _, _, t in parsed)
+def _stems(folder: Path) -> list[Path]:
+    """The audio files of the one folder nearest the top that holds any: a release's extras (a subfolder of short
+    samples beside the full-length stems) are not stems."""
+    files = [p for p in folder.rglob("*") if p.suffix.lower() in AUDIO_SUFFIXES]
+    if not files:
+        return []
+    top = min((p.parent for p in files), key=lambda d: (len(d.parts), str(d)))
+    return sorted((p for p in files if p.parent == top), key=lambda p: p.name.lower())
+
+
+def find_songs(root: Path, album: str = "The Slip") -> list[Song]:
+    """One song per subfolder that holds audio, and one per loose audio file (a whole mix or a recording: one stem).
+    `album` names the songs whose folder does not."""
+    found = []
+    for p in sorted(root.iterdir()):
+        files = _stems(p) if p.is_dir() else [p] if p.suffix.lower() in AUDIO_SUFFIXES else []
+        if files:
+            found.append((p, files, song_title(p.name if p.is_dir() else p.stem)))
+    titles = Counter(t for _, _, (_, _, t) in found)
     songs = []
-    for folder, (album, number, title) in zip(folders, parsed):
-        if titles[title] > 1:  # Ghosts I-IV names nine tracks "Ghosts I": the track number makes the official title
+    for path, files, (named, number, title) in found:
+        if titles[title] > 1 and number:  # Ghosts I-IV names nine tracks "Ghosts I": the track number makes the official title
             title = f"{int(number)} {title}"
-        wavs = sorted(folder.rglob("*.wav"), key=lambda p: p.name.lower())
-        mids = sorted(folder.rglob("*.mid"))
+        mids = sorted(path.rglob("*.mid")) if path.is_dir() else []
         bpm, bpb, markers = read_midi(mids[0]) if mids else (120.0, 4.0, [])
-        names = stem_names([p.stem for p in wavs])
-        stems = [Stem(p, n, role_of(p.stem)) for p, n in zip(wavs, names)]
-        songs.append(Song(slug(title), title, folder, bpm, bpb, markers, stems, album or "The Slip"))
+        names = stem_names([p.stem for p in files])
+        stems = [Stem(p, n, role_of(p.stem)) for p, n in zip(files, names)]
+        songs.append(Song(slug(title), title, path, bpm, bpb, markers, stems, named or album))
     return songs

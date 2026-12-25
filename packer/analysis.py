@@ -2,8 +2,6 @@ from __future__ import annotations
 
 import numpy as np
 
-from .audio import amplitude_to_db
-
 
 def windowed_rms_db(
     audio: np.ndarray,

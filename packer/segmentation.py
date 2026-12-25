@@ -1,8 +1,14 @@
 from __future__ import annotations
 
+from dataclasses import dataclass
+
 import numpy as np
 
-from .models import Region
+
+@dataclass(frozen=True)
+class Region:
+    start_frame: int
+    end_frame: int
 
 
 def active_windows_to_regions(

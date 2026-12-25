@@ -1,7 +1,6 @@
 import numpy as np
 
-from packer.models import Region
-from packer.segmentation import active_windows_to_regions, merge_regions, pad_region, partition_short_regions
+from packer.segmentation import Region, active_windows_to_regions, merge_regions, pad_region, partition_short_regions
 
 
 def test_activity_merge_filter_and_padding():

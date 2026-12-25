@@ -13,7 +13,7 @@ from .server import serve
 from .licensing import LICENSE
 from .midi import install_maps, load_maps, write_maps
 from .source import find_songs
-from .sources import fetch, find_sources, load_sources, source_license
+from .sources import fetch, find_sources, license_of, load_sources, source_row
 from .store import COLUMNS, export_pack, find, load_index, pack_licenses, table
 from .vocab import AXES
 
@@ -68,7 +68,8 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
 
     if a.cmd == "build":
-        songs = find_songs(a.source)
+        row = source_row(a.source)  # a fetched folder carries its release and licence; the stock's otherwise
+        songs = find_songs(a.source, row["title"]) if row else find_songs(a.source)
         if a.only:
             wanted = set(a.only.split(","))
             songs = [x for x in songs if x.id in wanted]
@@ -81,7 +82,7 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         cfg = BuildConfig(sizes=tuple(int(x) for x in a.sizes.split(",")), threshold_db=a.threshold_db,
                           voice=not a.no_voice, whisper_model=a.whisper_model)
-        license = source_license(a.source) or LICENSE  # a fetched folder carries its own; the stock's otherwise
+        license = license_of(row) if row else LICENSE
         if license["use"] == "personal":
             print(f"note: {license['terms']}", file=sys.stderr)
         total_clips = total_bytes = built = 0
@@ -90,6 +91,9 @@ def main(argv: list[str] | None = None) -> int:
             m = None if a.force else unchanged(song, a.out, cfg)
             if m is None:
                 print(f"{song.id}: {song.title}, {song.bpm:g} bpm, {len(song.stems)} stems", file=sys.stderr)
+                if not (song.dir.is_dir() and any(song.dir.rglob("*.mid"))):
+                    print(f"{song.id}: no tempo map, so loops are cut as if 120 bpm 4/4 and are off the song's bars; "
+                          "hits and phrases are unaffected", file=sys.stderr)
                 build_pack(song, a.out, cfg, license)
                 m = analyze_pack(a.out / song.id)
                 built += 1
