@@ -6,3 +6,4 @@ packs/**/*.npz
 .pytest_cache/
 .playwright-mcp/
 /docs
+/stems/

@@ -159,6 +159,29 @@ In a [strudel-bench](https://github.com/jonborchardt/strudel-bench) repo the des
 
 An agent in another repo does this through the skill in [.claude/skills/sound-store/SKILL.md](.claude/skills/sound-store/SKILL.md): copy that folder into the other repo's `.claude/skills/` (or into `~/.claude/skills/` to have it everywhere) and tell it where this clone lives.
 
+## More sources, fetched when asked for
+
+The store does not hold other artists' stems. It holds a list of where they are and on what terms, [packer/sources.json](packer/sources.json), and downloads one when a song needs it:
+
+```
+python -m packer sources                          # every row: artist, title, kind, use, licence, MB
+python -m packer sources artist=reznor --json     # with the evidence URL, the quoted sentence and the caveats
+python -m packer fetch nin-year-zero --only survivalism --dry-run    # which files, how big
+python -m packer fetch nin-year-zero --only survivalism              # into stems/nin-year-zero/ (gitignored)
+python -m packer build stems\nin-year-zero --no-voice                # packs stamped with that row's licence
+```
+
+Each row is one of two kinds, and the difference decides what may leave this machine:
+
+| `use` | meaning | today |
+|---|---|---|
+| `open` | a public licence or the public domain, read from the page named in the row | The Slip, Ghosts I-IV, the two Byrne/Eno *Bush of Ghosts* multitracks, the Wired CD, NASA Apollo audio |
+| `personal` | the artist gave the session away to remix, and no public licence was found | Year Zero, The Hand That Feeds, Only, two *Social Network* cues, How To Destroy Angels, Saul Williams |
+
+A pack built from a `personal` source says so in its `LICENSE-ASSETS.md`, and `export --deploy` refuses it. The same file lists the artists that were asked for and have nothing to fetch (sold stems, closed contests, app-only releases, or nothing at all), and what must never be added: game rips, stems separated from a released record, third-party uploads of paid stems.
+
+`fetch` checks every download against the sha1 archive.org publishes and unpacks zips one folder each. It does not unpack `.7z`, and `build` wants wav stems with a MIDI tempo map, so the mp3 rows and the Byrne/Eno stems download but are cut by hand.
+
 ## Listen (humans)
 
 ```

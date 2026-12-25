@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from . import __version__
-from .licensing import LICENSE
+from .licensing import LICENSE, license_line
 from .vocab import AXES
 
 NUMERIC = ("bpm", "bars", "seconds", "startBar", "rmsDb", "peakDb", "pitchHz", "pitchRange", "wordsPerSec", *AXES)
@@ -48,10 +48,24 @@ def table(clips: list[dict[str, Any]], columns: tuple[str, ...] = COLUMNS) -> st
     return "\n".join("  ".join(v[:60].ljust(w) for v, w in zip(r, widths)).rstrip() for r in rows)
 
 
+def pack_licenses(packs_dir: Path, clips: list[dict[str, Any]]) -> list[dict[str, str]]:
+    """The distinct licences of the packs these clips come from, read from each pack's own manifest."""
+    out: dict[str, dict[str, str]] = {}
+    for pack in sorted({c["pack"] for c in clips}):
+        path = packs_dir / pack / "manifest.json"
+        own = json.loads(path.read_text(encoding="utf-8")).get("license", {}) if path.exists() else {}
+        lic = {**LICENSE, **{k: v for k, v in own.items() if k != "album"}}
+        out[lic["license"] + lic["source_url"]] = lic
+    return list(out.values())
+
+
 def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, Any]], dest: Path, deploy: bool = False) -> dict[str, Any]:
     """Copy `clips` into `dest` as one pack. Returns the manifest written there."""
     if not clips:
         raise ValueError("nothing to export")
+    licenses = pack_licenses(packs_dir, clips)
+    if deploy and any(lic["use"] != "open" for lic in licenses):
+        raise ValueError("deploy refused: " + " ".join(lic["terms"] for lic in licenses if lic["use"] != "open"))
     dest.mkdir(parents=True, exist_ok=True)
     songs = sorted({c["pack"] for c in clips})
     packs = [p for p in index["packs"] if p["id"] in songs]
@@ -62,16 +76,18 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
         out_clips.append({**c, "file": name})
     titles = ", ".join(p["title"] for p in packs)
     albums = ", ".join(sorted({p.get("album", "The Slip") for p in packs}))
+    artists = ", ".join(dict.fromkeys(lic["attribution"] for lic in licenses))
+    sources = ", ".join(dict.fromkeys(lic["source_url"] for lic in licenses))
     pack = {
         "deploy": deploy,
-        "license": LICENSE["license"],
-        "source": f"{LICENSE['attribution']} - {albums} multitracks ({titles}), {LICENSE['source_url']}; cut by strudel-pack",
+        "license": ", ".join(lic["license"] for lic in licenses),
+        "source": f"{artists} - {albums} multitracks ({titles}), {sources}; cut by strudel-pack",
         "samples": {c["sound"]: {"bars": c["bars"]} for c in clips},
     }
     manifest = {
         "packer": {"name": "strudel-pack", "version": __version__},
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "license": {**LICENSE, "album": albums}, "packs": packs, "clips": out_clips,
+        "license": {**licenses[0], "album": albums}, "licenses": licenses, "packs": packs, "clips": out_clips,
     }
     (dest / "pack.json").write_text(json.dumps(pack, indent=1) + "\n", encoding="utf-8", newline="\n")
     (dest / "strudel.json").write_text(json.dumps({c["sound"]: c["file"] for c in out_clips}, indent=1) + "\n", encoding="utf-8", newline="\n")
@@ -81,15 +97,14 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
 This file covers the audio clips in this folder.
 
 - Songs: {titles}
-- Artist: {LICENSE['attribution']}
+- Artist: {artists}
 - Album: {albums}
-- Source: {LICENSE['source_url']}
-- License: {LICENSE['license']} ({LICENSE['license_url']})
-- Attribution required: {LICENSE['attribution']}
+- Source: {sources}
+- License: {", ".join(license_line(lic) for lic in licenses)}
+- Attribution required: {artists}
 
 The clips are derivatives of the original multitrack release, cut on the bar grid or on detected activity, otherwise
-unprocessed. The source license is ShareAlike and NonCommercial: anything built from these clips carries the same terms
-and may not be used commercially. Attribute the artist. Provenance per clip (song, stem, bar, section, transcript) is in
+unprocessed. {" ".join(lic["terms"] for lic in licenses)} Provenance per clip (song, stem, bar, section, transcript) is in
 manifest.json.
 """, encoding="utf-8", newline="\n")
     return manifest

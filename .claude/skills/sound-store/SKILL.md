@@ -30,6 +30,24 @@ When the user's brief is in that vocabulary ("something ominous and sparse", "a 
 
 The Slip packs and tempos: 999-999 (91), 1-000-000 (136), letting-you (91), discipline (122), echoplex (124), head-down (122), lights-in-the-sky (55), corona-radiata (55), the-four-of-us-are-dying (83), demon-seed (132). Ghosts packs are `1-ghosts-i` … `36-ghosts-iv`, `37-ghosts`, `38-ghosts`; `packs/INDEX.md` lists each with its tempo, stems and sections. Loops only fit a project at (or at a clean ratio of) the song's bpm, so filter by `pack` or `bpm` first, or `album=ghosts` / `album=slip` to stay in one release.
 
+## Something the store does not stock
+
+When the user asks for another artist's voice or instruments ("get me a Reznor piano", "is there any Bowie?"), the store keeps a manifest of what can be fetched on demand and on what terms, with no audio until asked:
+
+```
+.venv\Scripts\python -m packer sources artist=<name>            # rows that match; stderr lists the artists with nothing to fetch
+.venv\Scripts\python -m packer sources --json                   # evidence URL, quoted licence sentence, caveats
+.venv\Scripts\python -m packer fetch <id> --only <song> --dry-run
+.venv\Scripts\python -m packer fetch <id> --only <song>         # into the store's stems/<id>/
+.venv\Scripts\python -m packer build stems\<id> --no-voice      # then find / export as below
+```
+
+- Read the row's `use` before anything else. `open`: export and commit under the row's terms (most are NonCommercial and ShareAlike; say so to the user). `personal`: the artist gave it away to remix but no public licence was found, so the clips stay on this machine. Do not commit them, do not `--deploy` (export refuses), do not publish a render that plays them, and tell the user that a song using them will not check clean on a fresh clone.
+- An artist listed under `nothing_to_fetch` in `packer/sources.json` has been looked for: tell the user what that line says and stop. Do not go looking for a rip, a leak, a game extraction or a separated stem; `rejected` in the same file says why.
+- Fetch one song, not a release (`--only`); a release is gigabytes.
+- `build` cuts wav stems on a MIDI tempo map. The mp3 rows and the Byrne/Eno stems (no tempo map) download but are not built: cut what you need by hand and carry the row's licence and attribution into the pack's `LICENSE-ASSETS.md` yourself.
+- A release that is in neither list: say so, and offer to look for it. A new row needs the licence read at its source (the store's CLAUDE.md, "Adding a row").
+
 ## Search
 
 ```
