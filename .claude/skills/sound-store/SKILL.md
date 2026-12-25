@@ -46,7 +46,7 @@ When the user asks for another artist's voice or instruments ("get me a Reznor p
 - An artist listed under `nothing_to_fetch` in `packer/sources.json` has been looked for: tell the user what that line says and stop. Do not go looking for a rip, a leak, a game extraction or a separated stem; `rejected` in the same file says why.
 - Fetch one song, not a release (`--only`); a release is gigabytes.
 - **Tempo maps.** `.venv\Scripts\python -m packer tempo source=<id>` lists the store's map for each song (bpm, meter, key, and whether the number is the release's own or measured); the `.mid` files are in `packer/tempo/<id>/`. `fetch` puts the map into each song folder that has none, which is what makes `build` cut on the right bars. Use the map's bpm for the song, never a guess from the audio. A song listed with no file has more than one tempo or meter: its loops are not bar-exact, take hits and phrases only.
-- `build` cuts wav stems on a MIDI tempo map. The mp3 rows, the FLAC exports (The Hand That Feeds, Only) and the Byrne/Eno stems (no tempo map) download but are not built: cut what you need by hand and carry the row's licence and attribution into the pack's `LICENSE-ASSETS.md` yourself.
+- `build` cuts wav, flac and mp3 stems on a MIDI tempo map, and a loose audio file as a one-stem song. The Wired CD, NASA and Byrne/Eno rows have no map: `build` says so and cuts them as if 120 bpm 4/4, so take their hits, not their loops, or measure a tempo and add a row to `packer/tempo/tempo.json` first.
 - A release that is in neither list: say so, and offer to look for it. A new row needs the licence read at its source (the store's CLAUDE.md, "Adding a row").
 
 ## Search

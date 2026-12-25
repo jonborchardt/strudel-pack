@@ -33,10 +33,10 @@ def license_of(row: dict[str, Any]) -> dict[str, str]:
     return {**{k: row.get(k, "") for k in LICENSE_KEYS}, "source_url": f"https://archive.org/details/{row['item']}"}
 
 
-def source_license(source_dir: Path) -> dict[str, str] | None:
-    """The licence a fetched folder carries, or None for a folder fetch did not make."""
+def source_row(source_dir: Path) -> dict[str, Any] | None:
+    """The manifest row a fetched folder carries, or None for a folder fetch did not make."""
     path = source_dir / SOURCE_FILE
-    return license_of(json.loads(path.read_text(encoding="utf-8"))) if path.exists() else None
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
 def _open(url: str):

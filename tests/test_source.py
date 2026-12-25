@@ -77,3 +77,29 @@ def test_section_at():
     song = Song(id="x", title="x", dir=Path("."), bpm=120, beats_per_bar=4, markers=[(1, "intro"), (9, "v1")], stems=[])
     assert section_at(song, 1) == "intro" and section_at(song, 8) == "intro"
     assert section_at(song, 9) == "v1" and section_at(song, 40) == "v1"
+
+
+def test_flac_and_mp3_stems_build(tmp_path):
+    import numpy as np
+    import soundfile as sf
+
+    from packer.pack import BuildConfig, build_pack
+
+    sr = 44100
+    tone = (0.3 * np.sin(2 * np.pi * 220 * np.arange(sr * 4) / sr)).astype(np.float32)  # two bars at 120
+    song = tmp_path / "Official - The Hand That Feeds - (converted - full length from garageband)"
+    (song / "original short samples").mkdir(parents=True)
+    sf.write(song / "THTF 12 Bass.flac", tone, sr, subtype="PCM_24")
+    sf.write(song / "THTF 14 Drum Comp.flac", tone, sr, subtype="PCM_24")
+    sf.write(song / "original short samples" / "THTF coco loop 1.flac", tone[:sr], sr)  # an extra, not a stem
+    sf.write(tmp_path / "Beastie_Boys_-_01_-_Now_Get_Busy.mp3", tone, sr)  # a loose file is a one-stem song
+    (tmp_path / "SOURCE.json").write_text("{}")
+    songs = find_songs(tmp_path, "Some Release")
+    assert [(s.id, s.album, [x.name for x in s.stems]) for s in songs] == [
+        ("beastie-boys-01-now-get-busy", "Some Release", ["beastie-boys-01-now-get-busy"]),
+        ("the-hand-that-feeds", "Some Release", ["12-bass", "14-drum-comp"])]
+    for s in songs:
+        m = build_pack(s, tmp_path / "packs", BuildConfig(voice=False))
+        assert m["clipCount"] and all(c["file"].endswith(".wav") for st in m["stems"] for c in st["clips"])
+    clip = next((tmp_path / "packs" / "beastie-boys-01-now-get-busy").rglob("*.wav"))
+    assert sf.info(clip).subtype == "PCM_16" and sf.info(next((tmp_path / "packs" / "the-hand-that-feeds").rglob("*.wav"))).subtype == "PCM_24"

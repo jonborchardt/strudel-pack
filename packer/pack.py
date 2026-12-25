@@ -12,7 +12,7 @@ from typing import Any
 
 from . import __version__, voice
 from .analysis import windowed_rms_db
-from .audio import read_wav, sha256, signal_stats, write_clip
+from .audio import read_audio, sha256, signal_stats, write_clip
 from .licensing import LICENSE, write_asset_license
 from .loops import bar_loops, bar_seconds
 from .segmentation import active_windows_to_regions, merge_regions, pad_region, partition_short_regions
@@ -51,6 +51,9 @@ def unchanged(song: Song, packs_dir: Path, cfg: BuildConfig) -> dict[str, Any] |
     manifest = json.loads(path.read_text(encoding="utf-8"))
     if manifest.get("config") != json.loads(json.dumps(asdict(cfg))):
         return None
+    was = manifest.get("song", {})  # a tempo map added or changed since moves every bar line
+    if (was.get("bpm"), was.get("beats_per_bar"), was.get("markers")) != (song.bpm, song.beats_per_bar, [list(m) for m in song.markers]):
+        return None
     built = {s["name"]: (s["role"], s["sha256"]) for s in manifest.get("stems", [])}
     if set(built) != {s.name for s in song.stems}:
         return None
@@ -75,7 +78,7 @@ def build_pack(song: Song, packs_dir: Path, cfg: BuildConfig, license: dict[str,
 
     for stem in song.stems:
         t0 = time.time()
-        audio, info = read_wav(stem.path)
+        audio, info = read_audio(stem.path)
         sr, frames = info.samplerate, audio.shape[0]
         duration = frames / sr
         times, rms_db, window_frames, hop_frames = windowed_rms_db(audio, sr, cfg.window_ms, cfg.hop_ms)

@@ -9,7 +9,7 @@ from packer.index import build_index
 from packer.licensing import LICENSE
 from packer.pack import BuildConfig, build_pack
 from packer.source import find_songs
-from packer.sources import LICENSE_KEYS, fetch, find_sources, license_of, load_sources, source_license
+from packer.sources import LICENSE_KEYS, fetch, find_sources, license_of, load_sources, source_row
 from packer.store import export_pack, find, load_index
 
 
@@ -42,7 +42,7 @@ def test_fetch_then_build_carries_the_row_license(nin_root, tmp_path):
     dest = tmp_path / "stems"
     assert [f["name"] for f in fetch(row, dest, dry_run=True, opener=opener)] == [name] and not dest.exists()
     fetch(row, dest, opener=opener)
-    assert source_license(dest)["use"] == "granted" and source_license(nin_root) is None  # the owner cleared the NIN rows
+    assert license_of(source_row(dest))["use"] == "granted" and source_row(nin_root) is None  # the owner cleared the NIN rows
     lic = license_of(next(s for s in load_sources()["sources"] if s["id"] == "how-to-destroy-angels"))
     assert lic["use"] == "personal" and lic["license"] == "NO-PUBLIC-LICENSE"
 

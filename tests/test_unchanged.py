@@ -16,6 +16,10 @@ def test_unchanged_skips_until_a_stem_or_the_config_changes(nin_root, tmp_path):
     song.stems[1].role = "drums"  # the keyword map moved a stem: rebuild
     assert unchanged(song, packs, cfg) is None
     song.stems[1].role = "perc"
+    song.bpm = 128.0  # a tempo map arrived: every bar line moved
+    assert unchanged(song, packs, cfg) is None
+    song.bpm = 120.0
+    assert unchanged(song, packs, cfg)
     drums = song.stems[0].path
     audio, sr = sf.read(drums, always_2d=True)
     sf.write(drums, audio * 0.5, SR, subtype="PCM_16")  # a stem changed on disk
