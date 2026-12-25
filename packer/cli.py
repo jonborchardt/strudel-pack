@@ -78,7 +78,7 @@ def main(argv: list[str] | None = None) -> int:
         cfg = BuildConfig(sizes=tuple(int(x) for x in a.sizes.split(",")), threshold_db=a.threshold_db,
                           voice=not a.no_voice, whisper_model=a.whisper_model)
         license = source_license(a.source) or LICENSE  # a fetched folder carries its own; the stock's otherwise
-        if license["use"] != "open":
+        if license["use"] == "personal":
             print(f"note: {license['terms']}", file=sys.stderr)
         total_clips = total_bytes = built = 0
         for song in songs:
@@ -134,7 +134,7 @@ def main(argv: list[str] | None = None) -> int:
             print(table(clips))
             print(f"{len(clips)} clips, {mb:.1f} MB -> {a.dest}", file=sys.stderr)
             return 0
-        closed = [lic["terms"] for lic in pack_licenses(a.packs, clips) if lic["use"] != "open"]
+        closed = [lic["terms"] for lic in pack_licenses(a.packs, clips) if lic["use"] == "personal"]
         if closed and a.deploy:
             print("--deploy refused. " + " ".join(closed), file=sys.stderr)
             return 2

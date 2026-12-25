@@ -42,8 +42,9 @@ def test_fetch_then_build_carries_the_row_license(nin_root, tmp_path):
     dest = tmp_path / "stems"
     assert [f["name"] for f in fetch(row, dest, dry_run=True, opener=opener)] == [name] and not dest.exists()
     fetch(row, dest, opener=opener)
-    lic = source_license(dest)
-    assert lic["use"] == "personal" and lic["license"] == "NO-PUBLIC-LICENSE" and source_license(nin_root) is None
+    assert source_license(dest)["use"] == "granted" and source_license(nin_root) is None  # the owner cleared the NIN rows
+    lic = license_of(next(s for s in load_sources()["sources"] if s["id"] == "how-to-destroy-angels"))
+    assert lic["use"] == "personal" and lic["license"] == "NO-PUBLIC-LICENSE"
 
     files[0]["sha1"] = "0" * 40  # a download that does not match what archive.org published is thrown away
     with pytest.raises(OSError):

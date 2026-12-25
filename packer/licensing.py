@@ -5,7 +5,7 @@ from pathlib import Path
 from .source import Song
 
 # The stock's licence, and the default for a source folder with no SOURCE.json. A fetched source carries its own
-# (sources.license_of), in this shape: `use` is "open" or "personal", `terms` the sentence a reader must not miss.
+# (sources.license_of), in this shape: `use` is "open", "granted" or "personal" (sources.json says what each allows), `terms` the sentence a reader must not miss.
 LICENSE = {
     "license": "CC-BY-NC-SA-3.0",
     "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",

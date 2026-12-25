@@ -1,6 +1,6 @@
 ---
 name: sound-store
-description: Shop for Strudel samples from the strudel-pack store (Nine Inch Nails "The Slip" stems cut into bar-exact loops, hits and transcribed vocal phrases). Use when a song, riff or Strudel project in this repo needs real drum/bass/guitar/synth loops or sung phrases, when the user mentions strudel-pack, NIN, The Slip, or "the sound store", or asks to add / export / pull in a sample pack. Searches the catalog, picks a subset, exports it as a self-contained pack folder into this repo.
+description: Shop for Strudel samples from the strudel-pack store (Nine Inch Nails "The Slip" and "Ghosts I-IV" stems cut into bar-exact loops, hits and transcribed vocal phrases), and fetch other artists' officially released stems on request with their licence known. Use when a song, riff or Strudel project in this repo needs real drum/bass/guitar/synth loops or sung phrases, when the user mentions strudel-pack, NIN, The Slip, Ghosts, or "the sound store", asks whether a named artist's stems, voice or multitracks can be had ("is there any Bowie", "get the Year Zero drums"), or asks to add / export / pull in a sample pack. Searches the catalog, picks a subset, exports it as a self-contained pack folder into this repo.
 ---
 
 # Sound store
@@ -42,7 +42,7 @@ When the user asks for another artist's voice or instruments ("get me a Reznor p
 .venv\Scripts\python -m packer build stems\<id> --no-voice      # then find / export as below
 ```
 
-- Read the row's `use` before anything else. `open`: export and commit under the row's terms (most are NonCommercial and ShareAlike; say so to the user). `personal`: the artist gave it away to remix but no public licence was found, so the clips stay on this machine. Do not commit them, do not `--deploy` (export refuses), do not publish a render that plays them, and tell the user that a song using them will not check clean on a fresh clone.
+- Read the row's `use` before anything else. `open`: export and commit under the row's terms (most are NonCommercial and ShareAlike; say so to the user). `granted` (the other Nine Inch Nails sessions): the same, on the store owner's word that the use is covered. `personal`: the artist gave it away to remix but no public licence was found, so the clips stay on this machine. Do not commit them, do not `--deploy` (export refuses), do not publish a render that plays them, and tell the user that a song using them will not check clean on a fresh clone.
 - An artist listed under `nothing_to_fetch` in `packer/sources.json` has been looked for: tell the user what that line says and stop. Do not go looking for a rip, a leak, a game extraction or a separated stem; `rejected` in the same file says why.
 - Fetch one song, not a release (`--only`); a release is gigabytes.
 - `build` cuts wav stems on a MIDI tempo map. The mp3 rows and the Byrne/Eno stems (no tempo map) download but are not built: cut what you need by hand and carry the row's licence and attribution into the pack's `LICENSE-ASSETS.md` yourself.

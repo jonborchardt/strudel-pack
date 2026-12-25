@@ -64,8 +64,8 @@ def export_pack(index: dict[str, Any], packs_dir: Path, clips: list[dict[str, An
     if not clips:
         raise ValueError("nothing to export")
     licenses = pack_licenses(packs_dir, clips)
-    if deploy and any(lic["use"] != "open" for lic in licenses):
-        raise ValueError("deploy refused: " + " ".join(lic["terms"] for lic in licenses if lic["use"] != "open"))
+    if deploy and any(lic["use"] == "personal" for lic in licenses):
+        raise ValueError("deploy refused: " + " ".join(lic["terms"] for lic in licenses if lic["use"] == "personal"))
     dest.mkdir(parents=True, exist_ok=True)
     songs = sorted({c["pack"] for c in clips})
     packs = [p for p in index["packs"] if p["id"] in songs]

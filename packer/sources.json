@@ -3,6 +3,7 @@
  "checked": "2026-12-24",
  "use": {
   "open": "A public licence or the public domain, with evidence. Clips may be exported, committed and shipped under the row's terms.",
+  "granted": "Given away by the artist to remix, no public licence read, and the owner of this repo has said the use is covered. Treated as open: clips may be exported, committed and shipped under the row's terms. The claim rests on the owner's word, dated in the row.",
   "personal": "Given away by the artist to remix, but no public licence was found. Download and work with it on this machine only: never commit a clip, never --deploy, never publish a render, until the owner of this repo decides otherwise."
  },
  "sources": [
@@ -36,9 +37,9 @@
    "id": "nin-year-zero",
    "artist": "Nine Inch Nails", "title": "Year Zero", "year": 2007, "kind": "multitrack",
    "contents": "the album's songs as 16-bit 44.1 kHz wav stems (Ableton and GarageBand sessions are in the same item)",
-   "license": "NO-PUBLIC-LICENSE", "license_url": "",
-   "attribution": "Nine Inch Nails", "use": "personal",
-   "terms": "No public licence was found for these files. The artist gave the sessions away to remix; that is not a grant to redistribute. Keep these clips on this machine: do not commit, deploy or publish them.",
+   "license": "ARTIST-REMIX-RELEASE", "license_url": "",
+   "attribution": "Nine Inch Nails", "use": "granted",
+   "terms": "Nine Inch Nails gave these sessions away to remix. No public licence was read for them; the owner of this repo has said this use is covered (2026-12-24). Noncommercial, attributed to Nine Inch Nails, as with the stock.",
    "evidence": ["https://archive.org/details/NineInchNails-YearZeroMultitracks"],
    "quote": "Official multitrack files for the Nine Inch Nails album \"Year Zero\" released by Trent Reznor. Source: ninremixes.com",
    "item": "NineInchNails-YearZeroMultitracks", "files": ["(original full length wav).zip"], "mb": 3307,
@@ -49,27 +50,27 @@
    "id": "nin-the-hand-that-feeds",
    "artist": "Nine Inch Nails", "title": "The Hand That Feeds", "year": 2005, "kind": "multitrack",
    "contents": "one song, the GarageBand session bounced to full-length files",
-   "license": "NO-PUBLIC-LICENSE", "license_url": "",
-   "attribution": "Nine Inch Nails", "use": "personal",
-   "terms": "No public licence was found for these files. The artist gave the session away to remix; that is not a grant to redistribute. Keep these clips on this machine: do not commit, deploy or publish them.",
+   "license": "ARTIST-REMIX-RELEASE", "license_url": "",
+   "attribution": "Nine Inch Nails", "use": "granted",
+   "terms": "Nine Inch Nails gave these sessions away to remix. No public licence was read for them; the owner of this repo has said this use is covered (2026-12-24). Noncommercial, attributed to Nine Inch Nails, as with the stock.",
    "evidence": ["https://archive.org/download/nineinchnails-thehandthatfeedsmultitracks/Official%20-%20The%20Hand%20That%20Feeds%20-%20READ%20ME%20FROM%20TRENT.rtf"],
    "quote": "Change the tempo. Add new loops. Chop up the vocals. ... There are some copyright issues involved, so read the notice that pops up. Giving this away is an experiment.",
    "item": "nineinchnails-thehandthatfeedsmultitracks", "files": ["(converted - full length from garageband).zip"], "mb": 196,
    "status": "available",
-   "note": "The notice the readme points at was shown by the original download and was not recovered, so the actual terms are unknown."
+   "note": "The notice the readme points at was shown by the original download and was not recovered, so the actual terms are unknown. This zip is a fan's (nympholept, 2009) export of the official GarageBand session to full-length FLAC, not the artist's own files."
   },
   {
    "id": "nin-only",
    "artist": "Nine Inch Nails", "title": "Only", "year": 2005, "kind": "multitrack",
    "contents": "one song, four sessions (Ableton, Pro Tools, two ACID) each bounced to full-length files; the Pro Tools one is unmixed and has alternate takes",
-   "license": "NO-PUBLIC-LICENSE", "license_url": "",
-   "attribution": "Nine Inch Nails", "use": "personal",
-   "terms": "No public licence was found for these files. The artist gave the session away to remix; that is not a grant to redistribute. Keep these clips on this machine: do not commit, deploy or publish them.",
+   "license": "ARTIST-REMIX-RELEASE", "license_url": "",
+   "attribution": "Nine Inch Nails", "use": "granted",
+   "terms": "Nine Inch Nails gave these sessions away to remix. No public licence was read for them; the owner of this repo has said this use is covered (2026-12-24). Noncommercial, attributed to Nine Inch Nails, as with the stock.",
    "evidence": ["https://archive.org/download/NineInchNails-OnlyMultitracks/Official%20-%20Only%20-%20read%20me%20from%20website.txt"],
    "quote": "i essentially gave away the master multitrack sessions for that song for you to remix / reinterpret / ruin ... there is no agenda here other than for you to explore, experiment, and have fun with it.",
    "item": "NineInchNails-OnlyMultitracks", "files": ["(converted - full length).zip"], "mb": 390,
    "status": "available",
-   "note": "Four zips match; narrow with --only \"pro tools\" (or ableton, nincomplete, origacid)."
+   "note": "Four zips match; narrow with --only \"pro tools\" (or ableton, nincomplete, origacid). These zips are a fan's (nympholept, 2009) exports of the official sessions to full-length FLAC, not the artist's own files."
   },
   {
    "id": "reznor-ross-the-social-network",

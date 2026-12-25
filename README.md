@@ -171,12 +171,13 @@ python -m packer fetch nin-year-zero --only survivalism              # into stem
 python -m packer build stems\nin-year-zero --no-voice                # packs stamped with that row's licence
 ```
 
-Each row is one of two kinds, and the difference decides what may leave this machine:
+Each row is one of three kinds, and the difference decides what may leave this machine:
 
 | `use` | meaning | today |
 |---|---|---|
 | `open` | a public licence or the public domain, read from the page named in the row | The Slip, Ghosts I-IV, the two Byrne/Eno *Bush of Ghosts* multitracks, the Wired CD, NASA Apollo audio |
-| `personal` | the artist gave the session away to remix, and no public licence was found | Year Zero, The Hand That Feeds, Only, two *Social Network* cues, How To Destroy Angels, Saul Williams |
+| `granted` | the artist gave the session away to remix, no public licence was read, and the owner of this repo has said the use is covered; treated as open, on that word | Nine Inch Nails: Year Zero, The Hand That Feeds, Only |
+| `personal` | the artist gave the session away to remix, and no public licence was found | two *Social Network* cues, How To Destroy Angels, Saul Williams |
 
 A pack built from a `personal` source says so in its `LICENSE-ASSETS.md`, and `export --deploy` refuses it. The same file lists the artists that were asked for and have nothing to fetch (sold stems, closed contests, app-only releases, or nothing at all), and what must never be added: game rips, stems separated from a released record, third-party uploads of paid stems.
 
